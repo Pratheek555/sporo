@@ -5,6 +5,8 @@ import { site } from "../lib/site";
 import type { Dictionary } from "../lib/i18n/dictionaries/en";
 import { format } from "../lib/i18n/text";
 import { useVisibleVideo } from "./use-visible-video";
+import { prepareMutedVideo } from "./video-playback";
+import StudioVideoPlayer from "./studio-video-player";
 
 type FilmStrings = Dictionary["studio"]["films"];
 
@@ -36,22 +38,15 @@ function FilmCard({ film, t, onSelect, previewsEnabled }: { film: Film; t: FilmS
         onFocus={() => setPreview(true)}
         onBlur={() => setPreview(false)}
       >
-        <video src={film.src} poster={film.poster} muted loop playsInline preload="none" aria-hidden="true" />
+        <video ref={prepareMutedVideo} poster={film.poster} muted loop playsInline preload="none" aria-hidden="true">
+          <source src={film.src} type="video/mp4" />
+        </video>
         <span className="studio-film__topline" aria-hidden="true"><span>ST / {film.number}</span><span>{film.duration}</span></span>
         <span className="studio-film__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="m9 5 11 7-11 7V5Z" /></svg></span>
         <span className="studio-film__watch" aria-hidden="true">{t.watchFilm} <span>↗</span></span>
       </button>
       <div className="studio-film__caption"><span>{film.number}</span><div><h3>{film.title}</h3><p>{film.note}</p></div></div>
     </article>
-  );
-}
-
-function FilmPlayer({ film, t }: { film: Film; t: FilmStrings }) {
-  const [failed, setFailed] = useState(false);
-  return failed ? (
-    <p className="studio-film-dialog__error">{t.failed} <a href={film.src}>{t.openDirectly}</a></p>
-  ) : (
-    <video src={film.src} poster={film.poster} controls autoPlay playsInline preload="metadata" aria-label={film.title} onError={() => setFailed(true)} />
   );
 }
 
@@ -66,11 +61,13 @@ export default function StudioFilmGallery({ t }: { t: FilmStrings }) {
   useEffect(() => {
     const element = dialog.current;
     if (!activeFilm || !element) return;
-    element.showModal();
+    if (typeof element.showModal === "function") element.showModal();
+    else element.setAttribute("open", "");
     const previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
     return () => {
-      element.close();
+      if (typeof element.close === "function") element.close();
+      else element.removeAttribute("open");
       document.body.style.overflow = previousOverflow;
     };
   }, [activeFilm]);
@@ -78,7 +75,9 @@ export default function StudioFilmGallery({ t }: { t: FilmStrings }) {
   return (
     <section id="films" className="studio-film-gallery" aria-labelledby="studio-films-title">
       <div ref={background} className="studio-film-gallery__ambient" aria-hidden="true">
-        <video src="/media/studio-films/ambient.mp4" poster="/media/studio-films/film-02.jpg" muted loop playsInline preload="none" />
+        <video ref={prepareMutedVideo} poster="/media/studio-films/film-02.jpg" muted loop playsInline preload="none">
+          <source src="/media/studio-films/ambient.mp4" type="video/mp4" />
+        </video>
       </div>
       <div className="studio-film-gallery__content">
         <div className="studio-film-gallery__eyebrow"><span><i /> {t.eyebrow}</span><span>{t.journal}</span></div>
@@ -91,8 +90,8 @@ export default function StudioFilmGallery({ t }: { t: FilmStrings }) {
         </div>
         <div className="studio-film-gallery__bottom"><span>{t.made}</span><button className="studio-film-gallery__motion" type="button" aria-pressed={paused} onClick={() => setPaused(!paused)}><span aria-hidden="true">{paused ? "▶" : "Ⅱ"}</span> {paused ? t.resume : t.pause}</button><a href={`mailto:${site.email}`}>{t.next} <span>↗</span></a></div>
       </div>
-      <dialog ref={dialog} className="studio-film-dialog" aria-labelledby="studio-film-dialog-title" onClose={() => setActiveFilm(null)} onClick={(event) => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
-        {activeFilm && <div className="studio-film-dialog__content"><header><div><span>{format(t.filmNumber, { number: activeFilm.number })}</span><h2 id="studio-film-dialog-title">{activeFilm.title}</h2></div><button type="button" autoFocus aria-label={t.closeFilm} onClick={() => dialog.current?.close()}>{t.close} <span aria-hidden="true">×</span></button></header><FilmPlayer key={activeFilm.number} film={activeFilm} t={t} /><p>{activeFilm.note}</p></div>}
+      <dialog ref={dialog} className="studio-film-dialog" aria-labelledby="studio-film-dialog-title" onClose={() => setActiveFilm(null)} onClick={(event) => { if (event.target === event.currentTarget) setActiveFilm(null); }}>
+        {activeFilm && <div className="studio-film-dialog__content"><header><div><span>{format(t.filmNumber, { number: activeFilm.number })}</span><h2 id="studio-film-dialog-title">{activeFilm.title}</h2></div><button type="button" autoFocus aria-label={t.closeFilm} onClick={() => setActiveFilm(null)}>{t.close} <span aria-hidden="true">×</span></button></header><StudioVideoPlayer key={activeFilm.number} src={activeFilm.src} poster={activeFilm.poster} title={activeFilm.title} playLabel={t.watchFilm} failedLabel={t.failed} openDirectlyLabel={t.openDirectly} /><p>{activeFilm.note}</p></div>}
       </dialog>
     </section>
   );

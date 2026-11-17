@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 import Link from "next/link";
 import { useGSAP } from "@gsap/react";
 import gsap from "gsap";
@@ -9,6 +9,8 @@ import { site } from "../lib/site";
 import type { Dictionary } from "../lib/i18n/dictionaries/en";
 import { useLocalePath } from "../lib/i18n/locale-context";
 import StudioFilmGallery from "./studio-film-gallery";
+import { useVisibleVideo } from "./use-visible-video";
+import { onMediaChange, prepareMutedVideo } from "./video-playback";
 import styles from "./studio-book-interaction.module.css";
 
 gsap.registerPlugin(useGSAP);
@@ -69,8 +71,8 @@ function buildArtPages(t: Dictionary["studio"]): ArtPage[] {
       // Compressed from raw-media/C0031.MP4 (not committed): rotated upright, 720x1280, 30fps, no audio.
       film: {
         sources: [
-          { src: "/media/studio-book-film.webm", type: "video/webm" },
           { src: "/media/studio-book-film.mp4", type: "video/mp4" },
+          { src: "/media/studio-book-film.webm", type: "video/webm" },
         ],
         poster: "/media/studio-book-film-poster.webp",
         alt: t.filmAlt,
@@ -87,19 +89,31 @@ function buildArtPages(t: Dictionary["studio"]): ArtPage[] {
   ];
 }
 
-function ArtMedia({ art, decorative = false }: { art: ArtPage; decorative?: boolean }) {
+function BookFilm({ film, active, playLabel }: { film: ArtFilm; active: boolean; playLabel: string }) {
+  const root = useRef<HTMLDivElement>(null);
+  const { needsPlay, play } = useVisibleVideo(root, active, {
+    mediaQuery: "(prefers-reduced-motion: no-preference)",
+  });
+
+  return (
+    <div ref={root} className="studio-book-film">
+      <video ref={prepareMutedVideo} poster={film.poster} muted loop playsInline preload="none" aria-label={film.alt}>
+        {film.sources.map((source) => <source key={source.src} src={source.src} type={source.type} />)}
+      </video>
+      {needsPlay && <button type="button" className="studio-video-play" onClick={(event) => { event.stopPropagation(); play(); }}>{playLabel} <span aria-hidden="true">▶</span></button>}
+    </div>
+  );
+}
+
+function ArtMedia({ art, decorative = false, active = false, playLabel = "" }: { art: ArtPage; decorative?: boolean; active?: boolean; playLabel?: string }) {
   const sizes = decorative ? "42vw" : "(max-width: 800px) 78vw, 42vw";
 
-  // Page-turn layers only need the still; the live page streams nothing until it is played.
+  // Rotating leaves use stills; live video stays in the flat page beneath them.
   if (art.kind === "film") {
     return decorative ? (
       <Image src={art.film.poster} alt="" fill sizes={sizes} />
     ) : (
-      <video poster={art.film.poster} muted loop playsInline preload="none" aria-label={art.film.alt}>
-        {art.film.sources.map((source) => (
-          <source key={source.src} src={source.src} type={source.type} />
-        ))}
-      </video>
+      <BookFilm film={art.film} active={active} playLabel={playLabel} />
     );
   }
 
@@ -135,45 +149,18 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
   const opened = useRef(false);
   const turning = useRef(false);
   const reducedMotion = useRef(false);
-  const filmShowing = isOpen && artPages[currentPage]?.kind === "film";
-
-  // The page film streams only while its page is open, on screen and motion is allowed.
-  useEffect(() => {
-    const video = root.current?.querySelector<HTMLVideoElement>(".studio-book-art video");
-    if (!video) return;
-    if (!filmShowing) {
-      video.pause();
-      return;
-    }
-
-    const motion = window.matchMedia("(prefers-reduced-motion: no-preference)");
-    let visible = false;
-    const update = () => {
-      if (visible && motion.matches && !document.hidden) void video.play().catch(() => undefined);
-      else video.pause();
-    };
-    const observer = new IntersectionObserver(([entry]) => {
-      visible = entry.isIntersecting;
-      update();
-    }, { threshold: 0.25 });
-
-    observer.observe(video);
-    motion.addEventListener("change", update);
-    document.addEventListener("visibilitychange", update);
-    return () => {
-      observer.disconnect();
-      motion.removeEventListener("change", update);
-      document.removeEventListener("visibilitychange", update);
-      video.pause();
-    };
-  }, [filmShowing]);
+  const supports3D = useRef(false);
 
   const { contextSafe } = useGSAP(
     () => {
       const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
       const syncMotion = () => { reducedMotion.current = preference.matches; };
       syncMotion();
-      preference.addEventListener("change", syncMotion);
+      const removeMotionListener = onMediaChange(preference, syncMotion);
+      supports3D.current = typeof CSS !== "undefined"
+        && typeof CSS.supports === "function"
+        && CSS.supports("perspective", "1000px")
+        && CSS.supports("transform-style", "preserve-3d");
 
       gsap.set(".studio-book-shell", { autoAlpha: 0, scale: 0.84, y: 34 });
       gsap.set(".studio-book-caption > *", { autoAlpha: 0, y: 18 });
@@ -301,12 +288,14 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
             "-=0.18",
           )
           .add(() => {
+            // Leave the live video under plain 2D ancestors after the entrance.
+            gsap.set(".studio-book-shell", { clearProps: "transform,opacity,visibility" });
             coverReady.current = true;
           });
       }
 
       return () => {
-        preference.removeEventListener("change", syncMotion);
+        removeMotionListener();
         coverReady.current = false;
       };
     },
@@ -341,12 +330,12 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
       opening.current = true;
       setBusy(true);
 
-      if (reducedMotion.current) {
+      if (reducedMotion.current || !supports3D.current) {
         opened.current = true;
         opening.current = false;
         gsap.set(".studio-book", { "--book-open": 1 });
         gsap.set(".studio-book > .studio-book-left", { autoAlpha: 1 });
-        gsap.set(".studio-book-cover", { rotationY: -180, autoAlpha: 0 });
+        gsap.set(".studio-book-cover", { visibility: "hidden" });
         setIsOpen(true);
         setBusy(false);
         gsap.set('.studio-book-art[data-art="0"]', { autoAlpha: 1, scale: 1 });
@@ -378,7 +367,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
           "openCover",
         )
         .set(".studio-book > .studio-book-left", { autoAlpha: 1 })
-        .set(".studio-book-cover", { autoAlpha: 0 })
+        .set(".studio-book-cover", { visibility: "hidden" })
         .to(
           '.studio-book-art[data-art="0"]',
           { scale: 1, duration: 0.82, ease: "power3.out" },
@@ -419,11 +408,11 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
     }
 
     // A full-size artwork and readable external notes suit narrow screens.
-    if (window.matchMedia("(max-width: 800px)").matches) {
+    if (!supports3D.current || window.matchMedia("(max-width: 800px)").matches) {
       gsap.timeline({ onComplete: finish })
         .to(currentArt, { autoAlpha: 0, duration: 0.16 })
-        .fromTo(nextArt, { autoAlpha: 0, x: direction === "forward" ? 12 : -12 },
-          { autoAlpha: 1, x: 0, duration: 0.3, ease: "power2.out" })
+        .fromTo(nextArt, { autoAlpha: 0 },
+          { autoAlpha: 1, duration: 0.3, ease: "power2.out" })
         .to(".studio-progress-fill", { scaleX: (next + 1) / artPages.length, duration: 0.3 }, 0);
       return;
     }
@@ -438,8 +427,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
     gsap.set(".studio-book-turn-layer", { autoAlpha: 0 });
     gsap.set([front, back], { autoAlpha: 1 });
     // Backface culling chooses the visible face; never swap it on a timer.
-    gsap.set(".studio-book-turn-front, .studio-book-turn-back", { autoAlpha: 1 });
-    gsap.set(turn, { autoAlpha: 1, rotationY: 0, z: 1, zIndex: 28 });
+    gsap.set(turn, { visibility: "visible", rotationY: 0, z: 2, zIndex: 28 });
     if (direction === "forward") {
       gsap.set(currentArt, { autoAlpha: 0 });
       gsap.set(nextArt, { autoAlpha: 1 });
@@ -455,7 +443,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
       .set(currentArt, { autoAlpha: 0 }, 1.05)
       .set(nextArt, { autoAlpha: 1 }, 1.05)
       .call(() => updatePageCopy(next), [], 1.05)
-      .set(turn, { autoAlpha: 0, rotationY: 0, z: 0, zIndex: 0 }, 1.05);
+      .set(turn, { visibility: "hidden", rotationY: 0, z: 0, zIndex: 0 }, 1.05);
     })();
   };
 
@@ -497,7 +485,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
               aria-label={t.artworkLabel}
               inert={!isOpen}
               onClick={(event) => {
-                if (event.target instanceof Element && event.target.closest("a")) return;
+                if (event.target instanceof Element && event.target.closest("a, .studio-book-film")) return;
                 turnPage("forward");
               }}
             >
@@ -516,7 +504,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                     aria-hidden={index !== currentPage}
                     inert={index !== currentPage}
                   >
-                    <ArtMedia art={art} />
+                    <ArtMedia art={art} active={isOpen && !busy && index === currentPage} playLabel={t.films.watchFilm} />
                     {index === artPages.length - 1 && (
                       <figcaption id="booking" className="studio-book-booking">
                         <span>{t.booking.label}</span>
@@ -529,95 +517,97 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
               <div className="studio-book-shadow" aria-hidden="true" />
             </section>
 
-            <div className="studio-book-turn" aria-hidden="true">
-              <div className="studio-book-turn-front">
-                {artPages.map((art, index) => (
-                  <figure
-                    key={`front-art-${art.number}`}
-                    className={`studio-book-turn-layer studio-book-turn-art ${art.className}`}
-                    data-turn-face="front"
-                    data-turn-kind="art"
-                    data-turn-index={index}
-                  >
-                    <ArtMedia art={art} decorative />
-                  </figure>
-                ))}
-                {artPages.map((art, index) => (
-                  <div
-                    key={`front-note-${art.number}`}
-                    className="studio-book-turn-layer studio-book-turn-note"
-                    data-turn-face="front"
-                    data-turn-kind="note"
-                    data-turn-index={index}
-                  >
-                    <strong>{art.title}</strong>
-                    <p>{art.note}</p>
-                    <small>{t.signature}</small>
-                  </div>
-                ))}
-              </div>
-              <div className="studio-book-turn-back">
-                {artPages.map((art, index) => (
-                  <div
-                    key={`back-note-${art.number}`}
-                    className="studio-book-turn-layer studio-book-turn-note"
-                    data-turn-face="back"
-                    data-turn-kind="note"
-                    data-turn-index={index}
-                  >
-                    <strong>{art.title}</strong>
-                    <p>{art.note}</p>
-                    <small>{t.signature}</small>
-                  </div>
-                ))}
-                {artPages.map((art, index) => (
-                  <figure
-                    key={`back-art-${art.number}`}
-                    className={`studio-book-turn-layer studio-book-turn-art ${art.className}`}
-                    data-turn-face="back"
-                    data-turn-kind="art"
-                    data-turn-index={index}
-                  >
-                    <ArtMedia art={art} decorative />
-                  </figure>
-                ))}
-              </div>
-            </div>
-
-            <div
-              className="studio-book-cover"
-              role="button"
-              tabIndex={isOpen ? -1 : 0}
-              aria-disabled={busy}
-              aria-expanded={isOpen}
-              aria-label={t.coverLabel}
-              onClick={(event) => {
-                event.stopPropagation();
-                begin();
-              }}
-              onKeyDown={(event) => {
-                if (event.key === "Enter" || event.key === " ") {
-                  event.preventDefault();
-                  begin();
-                }
-              }}
-            >
-              <div className="studio-book-cover-face">
-                <span className="studio-cover-kicker">{t.coverKicker}</span>
-                <div className="studio-cover-kali" aria-hidden="true">
-                  <Image src="/cover-kali.png" alt="" fill sizes="40vw" preload />
+            <div className="studio-book-leaves">
+              <div className="studio-book-turn" aria-hidden="true">
+                <div className="studio-book-turn-front">
+                  {artPages.map((art, index) => (
+                    <figure
+                      key={`front-art-${art.number}`}
+                      className={`studio-book-turn-layer studio-book-turn-art ${art.className}`}
+                      data-turn-face="front"
+                      data-turn-kind="art"
+                      data-turn-index={index}
+                    >
+                      <ArtMedia art={art} decorative />
+                    </figure>
+                  ))}
+                  {artPages.map((art, index) => (
+                    <div
+                      key={`front-note-${art.number}`}
+                      className="studio-book-turn-layer studio-book-turn-note"
+                      data-turn-face="front"
+                      data-turn-kind="note"
+                      data-turn-index={index}
+                    >
+                      <strong>{art.title}</strong>
+                      <p>{art.note}</p>
+                      <small>{t.signature}</small>
+                    </div>
+                  ))}
                 </div>
-                <span className="studio-cover-prompt">{t.coverPrompt} <span aria-hidden="true">↗</span></span>
+                <div className="studio-book-turn-back">
+                  {artPages.map((art, index) => (
+                    <div
+                      key={`back-note-${art.number}`}
+                      className="studio-book-turn-layer studio-book-turn-note"
+                      data-turn-face="back"
+                      data-turn-kind="note"
+                      data-turn-index={index}
+                    >
+                      <strong>{art.title}</strong>
+                      <p>{art.note}</p>
+                      <small>{t.signature}</small>
+                    </div>
+                  ))}
+                  {artPages.map((art, index) => (
+                    <figure
+                      key={`back-art-${art.number}`}
+                      className={`studio-book-turn-layer studio-book-turn-art ${art.className}`}
+                      data-turn-face="back"
+                      data-turn-kind="art"
+                      data-turn-index={index}
+                    >
+                      <ArtMedia art={art} decorative />
+                    </figure>
+                  ))}
+                </div>
               </div>
-              <div className="studio-book-cover-inside studio-book-left" aria-hidden="true">
-                <div className="studio-book-left-rule" />
-                <h2 className="studio-book-page-title">{artPages[0].title}</h2>
-                <p className="studio-book-page-note">{artPages[0].note}</p>
-                <div className="studio-book-seal"><Image src="/redpeacock.png" alt="" fill sizes="22vw" /></div>
-                <small>{t.signature}</small>
-              </div>
-            </div>
 
+              <div
+                className="studio-book-cover"
+                role="button"
+                tabIndex={isOpen ? -1 : 0}
+                aria-disabled={busy}
+                aria-expanded={isOpen}
+                aria-label={t.coverLabel}
+                onClick={(event) => {
+                  event.stopPropagation();
+                  begin();
+                }}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter" || event.key === " ") {
+                    event.preventDefault();
+                    begin();
+                  }
+                }}
+              >
+                <div className="studio-book-cover-face">
+                  <span className="studio-cover-kicker">{t.coverKicker}</span>
+                  <div className="studio-cover-kali" aria-hidden="true">
+                    <Image src="/cover-kali.png" alt="" fill sizes="40vw" preload />
+                  </div>
+                  <span className="studio-cover-prompt">{t.coverPrompt} <span aria-hidden="true">↗</span></span>
+                </div>
+                <div className="studio-book-cover-inside studio-book-left" aria-hidden="true">
+                  <div className="studio-book-left-rule" />
+                  <h2 className="studio-book-page-title">{artPages[0].title}</h2>
+                  <p className="studio-book-page-note">{artPages[0].note}</p>
+                  <div className="studio-book-seal"><Image src="/redpeacock.png" alt="" fill sizes="22vw" /></div>
+                  <small>{t.signature}</small>
+                </div>
+              </div>
+
+            </div>
             <div className="studio-book-spine" aria-hidden="true" />
           </div>
         </div>

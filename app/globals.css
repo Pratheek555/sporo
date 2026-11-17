@@ -2256,7 +2256,6 @@ a { color: inherit; text-decoration: none; }
   min-height: max(100svh, 880px);
   overflow: hidden;
   cursor: e-resize;
-  perspective: 1800px;
 }
 
 .studio-art-statement {
@@ -2371,7 +2370,6 @@ a { color: inherit; text-decoration: none; }
   left: calc(50% - var(--book-width) / 2);
   width: var(--book-width);
   height: var(--book-height);
-  perspective: 2200px;
   will-change: transform, opacity;
 }
 
@@ -2379,8 +2377,22 @@ a { color: inherit; text-decoration: none; }
   position: relative;
   width: 100%;
   height: 100%;
-  transform-style: preserve-3d;
   will-change: transform;
+}
+
+/* Only paper participates in 3D. Live video is a sibling of this scene, never
+   inside a rotated/backface-hidden surface (which can paint black in WebKit).
+   Keep clipping, opacity and filters off these intermediate 3D containers. */
+.studio-book-leaves {
+  position: absolute;
+  z-index: 20;
+  inset: 0;
+  overflow: visible;
+  -webkit-perspective: 2200px;
+  perspective: 2200px;
+  -webkit-transform-style: preserve-3d;
+  transform-style: preserve-3d;
+  pointer-events: none;
 }
 
 .studio-book::after {
@@ -2409,7 +2421,6 @@ a { color: inherit; text-decoration: none; }
     radial-gradient(circle at 10% 20%, rgba(255, 255, 255, 0.34), transparent 36%);
   color: #1a0c0f;
   box-shadow: inset 0 0 42px rgba(43, 24, 24, 0.12);
-  backface-visibility: hidden;
 }
 
 .studio-book-left {
@@ -2423,7 +2434,7 @@ a { color: inherit; text-decoration: none; }
 .studio-book-right {
   left: 50%;
   padding: clamp(15px, 2vw, 34px);
-  border-radius: 0 4px 4px 0;
+  border-radius: 0;
   border-left: 1px solid rgba(255, 255, 255, 0.26);
   cursor: e-resize;
 }
@@ -2539,6 +2550,29 @@ a { color: inherit; text-decoration: none; }
 .studio-book-art--flash img { object-position: center; }
 .studio-book-art--film video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
 .studio-book-art--film img { object-position: center 40%; }
+.studio-book-film { position: absolute; z-index: 10; inset: 0; }
+.studio-video-player { position: relative; }
+.studio-video-play {
+  position: absolute;
+  z-index: 11;
+  top: 50%;
+  left: 50%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  width: max-content;
+  max-width: 90%;
+  padding: 12px 18px;
+  border: 1px solid #eee7da99;
+  background: #170b0ee8;
+  color: #eee7da;
+  font: .8rem/1.4 var(--font-geist-mono), monospace;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.studio-video-play:focus-visible { outline: 2px solid var(--signal); outline-offset: 4px; }
 .studio-book-art--peacock { background: #0a0506; }
 .studio-book-art--peacock img { object-fit: contain; object-position: center bottom; padding: 4% 6% 0; }
 
@@ -2592,14 +2626,14 @@ a { color: inherit; text-decoration: none; }
   left: 50%;
   width: 50%;
   height: 100%;
+  -webkit-transform-style: preserve-3d;
   transform-style: preserve-3d;
-  will-change: transform, opacity;
 }
 
 .studio-book-cover {
   z-index: 30;
-  backface-visibility: hidden;
   cursor: pointer;
+  pointer-events: auto;
   outline: none;
 }
 .studio-book-turn {
@@ -2619,7 +2653,9 @@ a { color: inherit; text-decoration: none; }
 .studio-book-turn-back {
   position: absolute;
   inset: 0;
+  /* Clipping is confined to terminal faces, not the two-sided leaf. */
   overflow: hidden;
+  -webkit-backface-visibility: hidden;
   backface-visibility: hidden;
 }
 
@@ -2743,11 +2779,12 @@ a { color: inherit; text-decoration: none; }
 .studio-book-turn-front {
   border-left: 1px solid rgba(24, 10, 12, 0.24);
   background: #d7cec1;
+  transform: translateZ(1px);
 }
 
 .studio-book-turn-back {
   background: #cfc6ba;
-  transform: rotateY(180deg);
+  transform: rotateY(180deg) translateZ(1px);
 }
 
 .studio-book-turn-layer {
@@ -2932,7 +2969,7 @@ a { color: inherit; text-decoration: none; }
   will-change: auto;
 }
 .studio-book > .studio-book-left { visibility: hidden; }
-.studio-book-cover { transform-origin: left center; backface-visibility: visible; }
+.studio-book-cover { transform-origin: left center; -webkit-backface-visibility: visible; backface-visibility: visible; }
 .studio-book-cover, .studio-book-turn { will-change: auto; }
 .studio-book-cover-face { transform: translateZ(1px); }
 .studio-book-cover-inside {
@@ -2947,8 +2984,9 @@ a { color: inherit; text-decoration: none; }
 .studio-book-cover-inside .studio-book-seal img { padding: 0; opacity: 1; }
 .studio-book-art { visibility: hidden; opacity: 0; will-change: auto; }
 .studio-book-art[data-art="0"] { visibility: visible; opacity: 1; }
-.studio-book-turn { visibility: hidden; opacity: 0; }
-.studio-book-turn-back { transform: rotateY(180deg); }
+.studio-book-turn { visibility: hidden; }
+.studio-book-turn-back { transform: rotateY(180deg) translateZ(1px); }
+.studio-book-stage[data-open="true"] .studio-book { transform: none; }
 .studio-book-spine { z-index: 2; top: 0; bottom: 0; width: 8px; box-shadow: none; }
 .studio-book-right { box-shadow: 4px 3px 0 #b6ab9b, 7px 6px 0 #827769; }
 .studio-book-left, .studio-book-right { cursor: default; }

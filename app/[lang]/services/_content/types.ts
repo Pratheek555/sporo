@@ -19,7 +19,7 @@ export type ServiceArticle = {
     imageAltIdeas: string[];
   };
   /** Rendered as `<h1>{lead} <span>{accent}</span></h1>`. */
-  h1: { lead: string; accent: string };
+  h1: { lead: string; accent?: string };
   kicker: string;
   lede: string;
   facts: ServiceFact[];

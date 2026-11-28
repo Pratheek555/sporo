@@ -1,65 +1,15 @@
 "use client";
 
-import { useEffect, useId, useRef, useState, type PointerEvent as ReactPointerEvent } from "react";
+import { useEffect, useId, useRef, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { localePath, splitLocale } from "../lib/i18n/config";
 import type { Dictionary } from "../lib/i18n/dictionaries/en";
 import { useLang } from "../lib/i18n/locale-context";
-import { format } from "../lib/i18n/text";
 import LanguageSwitch from "./language-switch";
 
-const HOVER_OPEN_DELAY = 90;
-const HOVER_CLOSE_DELAY = 220;
-
-export type NavService = { slug: string; name: string };
-
-const serviceHref = (slug: string) => `/services/${slug}`;
-
-function ServiceLinks({
-  items,
-  pathname,
-  onNavigate,
-  offset = 0,
-}: {
-  items: readonly NavService[];
-  pathname: string;
-  onNavigate: () => void;
-  offset?: number;
-}) {
-  const lang = useLang();
-
-  return (
-    <ul>
-      {items.map((service, index) => {
-        const href = localePath(lang, serviceHref(service.slug));
-        return (
-          <li key={service.slug}>
-            <Link
-              href={href}
-              aria-current={pathname === href ? "page" : undefined}
-              onClick={onNavigate}
-            >
-              <small>{String(index + 1 + offset).padStart(2, "0")}</small>
-              <span>{service.name}</span>
-            </Link>
-          </li>
-        );
-      })}
-    </ul>
-  );
-}
-
-export default function SiteNavClient({
-  t,
-  tattooServices,
-  piercingServices,
-}: {
-  t: Dictionary["nav"];
-  tattooServices: readonly NavService[];
-  piercingServices: readonly NavService[];
-}) {
+export default function SiteNavClient({ t }: { t: Dictionary["nav"] }) {
   const lang = useLang();
   const pathname = usePathname();
   const { path } = splitLocale(pathname);
@@ -69,13 +19,11 @@ export default function SiteNavClient({
 
   const [navOpen, setNavOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const [mobileServicesOpen, setMobileServicesOpen] = useState(
-    () => path.startsWith("/services"),
-  );
+  const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
 
   const servicesRef = useRef<HTMLDivElement>(null);
   const triggerRef = useRef<HTMLButtonElement>(null);
-  const hoverTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const mobileTriggerRef = useRef<HTMLButtonElement>(null);
   const panelId = useId();
   const mobileServicesId = useId();
   const onServicesPage = path.startsWith("/services");
@@ -96,16 +44,16 @@ export default function SiteNavClient({
   useEffect(() => {
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key !== "Escape") return;
+      if (navOpen) mobileTriggerRef.current?.focus();
+      if (servicesOpen) triggerRef.current?.focus();
       setNavOpen(false);
-      setServicesOpen((open) => {
-        if (open) triggerRef.current?.focus();
-        return false;
-      });
+      setMobileServicesOpen(false);
+      setServicesOpen(false);
     };
 
     window.addEventListener("keydown", closeOnEscape);
     return () => window.removeEventListener("keydown", closeOnEscape);
-  }, []);
+  }, [navOpen, servicesOpen]);
 
   useEffect(() => {
     if (!servicesOpen) return;
@@ -118,30 +66,27 @@ export default function SiteNavClient({
     return () => document.removeEventListener("pointerdown", closeOnOutsidePress);
   }, [servicesOpen]);
 
-  useEffect(() => () => {
-    if (hoverTimer.current) clearTimeout(hoverTimer.current);
-  }, []);
-
-  const scheduleHover = (open: boolean, event: ReactPointerEvent) => {
-    if (event.pointerType !== "mouse") return;
-    if (hoverTimer.current) clearTimeout(hoverTimer.current);
-    hoverTimer.current = setTimeout(() => {
-      setServicesOpen(open);
-    }, open ? HOVER_OPEN_DELAY : HOVER_CLOSE_DELAY);
-  };
-
   const closeAll = () => {
     setServicesOpen(false);
+    setMobileServicesOpen(false);
     setNavOpen(false);
   };
 
-  const count = (items: readonly NavService[]) => String(items.length).padStart(2, "0");
+  const directoryLinks = [
+    { id: "tattoos", label: t.tattoos },
+    { id: "piercings", label: t.piercings },
+    { id: "service-directory", label: t.allServices },
+  ].map(({ id, label }) => (
+    <a key={id} href={href(`/services#${id}`)} onClick={closeAll}>
+      <span>{label}</span><i aria-hidden="true">↗</i>
+    </a>
+  ));
 
   return (
     <header className={`landing-nav${navOpen ? " is-open" : ""}`}>
       <Link className="landing-nav-brand" href={isHome ? "#top" : href("/")} aria-label={t.homeLabel}>
         <span className="landing-nav-logo" aria-hidden="true">
-          <Image src="/cover-kali.png" alt="" width={66} height={66} />
+          <Image src="/media/nav-kali.webp" alt="" width={66} height={66} loading="eager" unoptimized />
         </span>
         <span className="landing-nav-wordmark">
           <strong>Spiritual</strong>
@@ -157,8 +102,6 @@ export default function SiteNavClient({
         <div
           ref={servicesRef}
           className={`site-nav-services${servicesOpen ? " is-open" : ""}`}
-          onPointerEnter={(event) => scheduleHover(true, event)}
-          onPointerLeave={(event) => scheduleHover(false, event)}
           onBlur={(event) => {
             if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
               setServicesOpen(false);
@@ -184,32 +127,7 @@ export default function SiteNavClient({
           </div>
 
           <div id={panelId} className="site-nav-panel" inert={!servicesOpen}>
-            <div className="site-nav-panel-group site-nav-panel-group--tattoo">
-              <p className="site-nav-panel-heading">
-                <span>{t.tattoos}</span>
-                <small>{format(t.tattooCount, { n: count(tattooServices) })}</small>
-              </p>
-              <ServiceLinks items={tattooServices} pathname={pathname} onNavigate={closeAll} />
-            </div>
-
-            <div className="site-nav-panel-group site-nav-panel-group--piercing">
-              <p className="site-nav-panel-heading">
-                <span>{t.piercings}</span>
-                <small>{format(t.piercingCount, { n: count(piercingServices) })}</small>
-              </p>
-              <ServiceLinks items={piercingServices} pathname={pathname} onNavigate={closeAll} />
-            </div>
-
-            <aside className="site-nav-panel-aside">
-              <p>{t.asideTitle}</p>
-              <span>{t.asideText}</span>
-              <Link href={href("/services")} onClick={closeAll}>
-                {t.allServices} <i aria-hidden="true">↗</i>
-              </Link>
-              <Link href={href("/contact")} onClick={closeAll}>
-                {t.freeConsultation} <i aria-hidden="true">↗</i>
-              </Link>
-            </aside>
+            {directoryLinks}
           </div>
         </div>
 
@@ -234,11 +152,12 @@ export default function SiteNavClient({
       </Link>
 
       <button
+        ref={mobileTriggerRef}
         className="landing-nav-toggle"
         type="button"
         aria-expanded={navOpen}
         aria-controls="landing-mobile-nav"
-        onClick={() => setNavOpen((open) => !open)}
+        onClick={() => navOpen ? closeAll() : setNavOpen(true)}
       >
         <span>{navOpen ? t.close : t.menu}</span>
         <i aria-hidden="true"><b /><b /></i>
@@ -271,15 +190,7 @@ export default function SiteNavClient({
             className={`site-mobile-services${mobileServicesOpen ? " is-open" : ""}`}
             inert={!mobileServicesOpen}
           >
-            <div>
-              <p>{t.tattoos}</p>
-              <ServiceLinks items={tattooServices} pathname={pathname} onNavigate={closeAll} />
-              <p>{t.piercings}</p>
-              <ServiceLinks items={piercingServices} pathname={pathname} onNavigate={closeAll} />
-              <Link className="site-mobile-services-all" href={href("/services")} onClick={closeAll}>
-                {t.viewAllServices} <i aria-hidden="true">↗</i>
-              </Link>
-            </div>
+            <div>{directoryLinks}</div>
           </div>
           <Link href={href("/about-us")} aria-current={path === "/about-us" ? "page" : undefined} onClick={closeAll}>
             <small>02 /</small><span>{t.aboutUs}</span><i aria-hidden="true">↗</i>

@@ -52,6 +52,7 @@
 .hero h1 {
   max-width: 13ch;
   margin: 0;
+  overflow-wrap: anywhere;
   font: 700 clamp(3.6rem, 8.6vw, 9.4rem)/.84 var(--font-display), sans-serif;
   letter-spacing: -.015em;
   text-transform: uppercase;
@@ -345,8 +346,6 @@
 .hubIntro p { margin: 0 0 1.2em; color: #e8dfd4; font-size: 1rem; line-height: 1.8; }
 .hubIntro p:first-child { color: var(--paper); font: clamp(1.25rem, 1.8vw, 1.6rem)/1.5 Georgia, serif; }
 .hubIntro a { text-decoration: underline; text-decoration-color: var(--signal); text-underline-offset: 4px; }
-.hubGroup { padding: 60px 6vw; }
-.hubGroup + .hubGroup { padding-top: 20px; }
 .hubSteps { padding: 80px 6vw; background: #141214; }
 .hubSteps ol { display: grid; grid-template-columns: repeat(4, 1fr); margin: 0; padding: 0; list-style: none; border-top: 1px solid #f3eee533; }
 .hubSteps li { padding: 26px 24px 10px 0; }

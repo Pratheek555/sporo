@@ -1,5 +1,6 @@
 "use client";
 
+import { preload } from "react-dom";
 import { useRef } from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -10,24 +11,25 @@ import { useVisibleVideo } from "./use-visible-video";
 export default function LandingHero({ t }: { t: Dictionary["hero"] }) {
   const root = useRef<HTMLDivElement>(null);
   const href = useLocalePath();
-  useVisibleVideo(root);
+  preload("/media/landing-poster.avif", { as: "image", fetchPriority: "high" });
+  useVisibleVideo(root, true, { afterPageLoad: true });
 
   return (
     <>
       <div ref={root} className="landing-shell">
         <section id="top" className="hero" aria-labelledby="hero-title">
         <div className="hero-film-frame" aria-hidden="true">
-          <video data-src="/media/cover_page_video.mp4" loop muted playsInline preload="none" poster="/media/nocturne-hero.webp" />
+          <video data-src="/media/landing-film.mp4" loop muted playsInline preload="none" poster="/media/landing-poster.avif" />
           <span className="film-index">{t.filmIndex}</span>
           <span className="film-state">{t.filmState}</span>
         </div>
 
         <div className="hero-peacock" aria-hidden="true">
           <Image
-            src="/media/hero-red-art.webp"
+            src="/media/hero-art.avif"
             alt=""
             fill
-            preload
+            loading="eager"
             unoptimized
           />
         </div>

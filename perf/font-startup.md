@@ -11,9 +11,9 @@ Font isolation confirmed the cause. Replacing only Akzidenz with a system font
 removed the delay. Disabling the testimonial scroll timeline, balanced text
 wrapping, text stroke, or font hinting individually did not remove it.
 
-The web font retains the original glyph coordinates for larger contours and
+The October web font retained the original glyph coordinates for larger contours and
 removes tiny distress contours with polygon area below 32 square font units.
-It also removes hinting. Character mappings, advance widths, and kerning match
+It also removed hinting. Character mappings, advance widths, and kerning match
 the source, and every previously visible glyph still has an outline.
 
 | Measurement | Original | Web font |
@@ -31,7 +31,13 @@ performance guarantee.
 The homepage, contact navigation, studio loader and book opening, and native
 horizontal testimonial scrolling were verified. Build and lint passed.
 
-To regenerate the font, install `fonttools[woff]` in a tooling environment and
+In November 2026, the web font was reduced from 98,012 bytes to 31,564 bytes.
+The generator samples the retained outlines and simplifies each contour within
+1.25 font units. This reduces the point count from 114,577 to 23,294. Character
+mappings, advance widths and contour counts match the October version.
+
+To regenerate the current font, install `fonttools[woff]`, `fontPens` and
+`shapely` in a tooling environment and
 run `python perf/optimize-display-font.py`. The original font is preserved as
 the source. No Python tooling is needed to build or serve the application.
 

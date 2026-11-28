@@ -2,7 +2,6 @@
 // Keeping these identical everywhere (site, schema, Google Business Profile)
 // is one of the strongest local-SEO signals, so edit them here only.
 
-import { getServices, serviceHref, type ServiceCategory } from "../[lang]/services/_content/registry";
 import { localeMeta, localePath, locales, type Locale } from "./i18n/config";
 
 export const site = {
@@ -13,7 +12,7 @@ export const site = {
   owner: "Mukhilan",
   phone: "+91 81242 59830",
   phoneHref: "tel:+918124259830",
-  email: "Mukhimax26@gmail.com",
+  email: "spiritualart3@gmail.com",
   whatsappUrl: "https://wa.me/918124259830",
   instagramUrl: "https://www.instagram.com/spiritualart3/",
   // Google Maps share link for the studio's Business Profile (from spiritualart3.com).
@@ -65,7 +64,7 @@ const specialties = [
   "Body piercing",
 ];
 
-const areasServed = [
+export const areasServed = [
   "Puducherry",
   "White Town",
   "Auroville",
@@ -77,46 +76,17 @@ const areasServed = [
 ];
 
 type SchemaOptions = {
-  lang: Locale;
   /** Localized one-line description of the studio. */
   description: string;
 };
 
-function offerCatalog(lang: Locale) {
-  const all = getServices(lang);
-  const group = (category: ServiceCategory, name: string) => ({
-    "@type": "OfferCatalog",
-    name,
-    itemListElement: all
-      .filter((service) => service.category === category)
-      .map((service) => ({
-        "@type": "Offer",
-        itemOffered: {
-          "@type": "Service",
-          name: service.name,
-          description: service.blurb,
-          url: `${site.url}${localePath(lang, serviceHref(service.slug))}`,
-        },
-      })),
-  });
-
-  return {
-    "@type": "OfferCatalog",
-    name: lang === "fr" ? "Tatouages et piercings" : "Tattoos and piercings",
-    itemListElement: [
-      group("tattoo", lang === "fr" ? "Tatouages" : "Tattoos"),
-      group("piercing", lang === "fr" ? "Piercings" : "Piercings"),
-    ],
-  };
-}
-
 /** The studio, its website and its founder: emitted once on every page by the root layout. */
-export function siteJsonLd({ lang, description }: SchemaOptions) {
+export function siteJsonLd({ description }: SchemaOptions) {
   return {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": ["TattooParlor", "HealthAndBeautyBusiness"],
+        "@type": "TattooParlor",
         "@id": businessId,
         name: site.name,
         alternateName: site.shortName,
@@ -156,7 +126,6 @@ export function siteJsonLd({ lang, description }: SchemaOptions) {
         },
         currenciesAccepted: "INR",
         knowsAbout: specialties,
-        hasOfferCatalog: offerCatalog(lang),
       },
       {
         "@type": "WebSite",
@@ -227,5 +196,5 @@ export function webPageJsonLd({ url, name, description, lang, type = "WebPage", 
 }
 
 export function jsonLdScript(data: unknown) {
-  return { __html: JSON.stringify(data).replace(/</g, "\u003c") };
+  return { __html: JSON.stringify(data).replace(/</g, "\\u003c") };
 }

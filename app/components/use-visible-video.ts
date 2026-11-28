@@ -4,6 +4,7 @@ import { useCallback, useEffect, useRef, useState, type RefObject } from "react"
 import { onMediaChange, playMutedVideo, prepareMutedVideo } from "./video-playback";
 
 type VideoOptions = {
+  afterPageLoad?: boolean;
   mediaQuery?: string;
   videoSelector?: string;
 };
@@ -13,6 +14,7 @@ export function useVisibleVideo(
   root: RefObject<HTMLElement | null>,
   enabled = true,
   {
+    afterPageLoad = false,
     mediaQuery = "(min-width: 901px) and (prefers-reduced-motion: no-preference)",
     videoSelector = "video",
   }: VideoOptions = {},
@@ -33,7 +35,8 @@ export function useVisibleVideo(
     let disposed = false;
     let requested = false;
     let started = false;
-    const allowed = () => enabled && visible && (requested || media.matches) && !document.hidden;
+    const allowed = () => enabled && visible && !document.hidden
+      && (requested || (media.matches && (!afterPageLoad || document.readyState === "complete")));
     const update = () => {
       if (disposed) return;
       // Set autoPlay only while eligible, avoiding decoding hidden/disabled previews.
@@ -80,6 +83,7 @@ export function useVisibleVideo(
     document.addEventListener("visibilitychange", update);
     document.addEventListener("click", retry);
     document.addEventListener("keydown", retry);
+    if (afterPageLoad) window.addEventListener("load", update);
     window.addEventListener("pageshow", update);
     update();
     return () => {
@@ -94,11 +98,12 @@ export function useVisibleVideo(
       document.removeEventListener("visibilitychange", update);
       document.removeEventListener("click", retry);
       document.removeEventListener("keydown", retry);
+      if (afterPageLoad) window.removeEventListener("load", update);
       window.removeEventListener("pageshow", update);
       video.autoplay = false;
       video.pause();
     };
-  }, [root, enabled, mediaQuery, videoSelector]);
+  }, [root, enabled, afterPageLoad, mediaQuery, videoSelector]);
 
   return { needsPlay, play };
 }

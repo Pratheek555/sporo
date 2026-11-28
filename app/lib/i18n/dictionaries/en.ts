@@ -204,9 +204,6 @@ const en = {
     next: "Next →",
     footerInstruction: "OPEN THE COVER TO EXPLORE",
     filmsLink: "THE STUDIO IN MOTION",
-    loaderTop: ["SPIRITUAL TATTOO STUDIO / PRIVATE ARCHIVE", "EST. PONDICHERRY / INDIA"],
-    loaderYears: "Studio archive from 2018 to 2026",
-    loaderCaption: ["EIGHT YEARS OF INK", "MARKS, MEMORY AND PERMANENCE"],
     pages: [
       {
         title: "Mukhilan’s Creative Den",
@@ -299,7 +296,6 @@ const en = {
     cardTattoo: "Tattoo",
     cardPiercing: "Piercing",
     schemaOffer: "Free consultation. Walk-ins and appointments available.",
-    schemaService: "{name} in Pondicherry",
 
     hub: {
       script: "Twenty-four ways to leave Pondicherry a little changed.",

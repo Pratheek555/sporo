@@ -14,7 +14,8 @@ const { articles } = read("app/[lang]/services/_content/articles/index.ts");
 const { articlesFr } = read("app/[lang]/services/_content/articles-fr/index.ts");
 const { areas } = read("app/[lang]/tattoo-shop-near/_content/areas/index.ts");
 const { areasFr } = read("app/[lang]/tattoo-shop-near/_content/areas-fr/index.ts");
-const { services, getServices } = read("app/[lang]/services/_content/registry.ts");
+const { services, getServices, getServiceGroups } = read("app/[lang]/services/_content/registry.ts");
+const { businessId, founderId, jsonLdScript, site } = read("app/lib/site.ts");
 const { localePath, splitLocale, switchLocalePath } = read("app/lib/i18n/config.ts");
 const { frenchTypography } = read("app/lib/i18n/text.ts");
 const english = read("app/lib/i18n/dictionaries/en.ts").default;
@@ -56,7 +57,10 @@ assert.equal(getServices("fr").length, services.length);
 assert.equal(localePath("fr", "/services#faq"), "/fr/services#faq");
 assert.equal(localePath("fr", "https://example.com"), "https://example.com");
 assert.equal(frenchTypography("Une question ?"), "Une question\u00a0?");
-console.log("French dictionary, 24 services, 11 areas, links, headings and locale switching verified.");
+const scriptText = jsonLdScript({ name: "</script>" }).__html;
+assert(!scriptText.includes("<"), "JSON-LD escapes HTML tag openers");
+assert.equal(JSON.parse(scriptText).name, "</script>");
+console.log(`French dictionary, ${services.length} services, ${Object.keys(areas).length} areas, links, headings and locale switching verified.`);
 
 const base = process.argv[2];
 if (base) {
@@ -67,10 +71,56 @@ if (base) {
       const response = await fetch(new URL(localized, base));
       assert.equal(response.status, 200, `${localized}: HTTP 200`);
       const html = await response.text();
+      if (route === "/" || route === "/services") {
+        const directory = html.match(/<section id="service-directory"[\s\S]*?<\/section>/)?.[0];
+        assert(directory, `${localized}: service directory`);
+        for (const { slug } of services) {
+          assert(directory.includes(`href="${localePath(lang, `/services/${slug}`)}"`), `${localized}: directory link for ${slug}`);
+        }
+        for (const category of ["tattoos", "piercings"]) {
+          assert(html.includes(`href="${localePath(lang, `/services#${category}`)}"`), `${localized}: navigation link for ${category}`);
+          assert(directory.includes(`id="${category}"`), `${localized}: directory target for ${category}`);
+        }
+      }
       assert(html.includes(`<html lang="${lang}"`), `${localized}: document language`);
       const canonical = html.match(/<link rel="canonical" href="([^"]+)"/);
       assert(canonical, `${localized}: canonical metadata`);
       assert.equal(new URL(canonical[1]).pathname, localized, `${localized}: localized canonical`);
+      if (route.startsWith("/services")) {
+        const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+          .flatMap((match) => JSON.parse(match[1])["@graph"]);
+        const url = `${site.url}${localized}`;
+        const studio = nodes.find((node) => node["@id"] === businessId);
+        const page = nodes.find((node) => node["@id"] === `${url}#webpage`);
+        const trail = nodes.find((node) => node["@id"] === page?.breadcrumb?.["@id"]);
+        assert.equal(studio?.["@type"], "TattooParlor", `${localized}: studio type`);
+        assert.equal(page?.about?.["@id"], businessId, `${localized}: studio reference`);
+        assert.equal(trail?.itemListElement.at(-1)?.item, url, `${localized}: breadcrumb destination`);
+        if (route === "/services") {
+          assert.equal(page["@type"], "CollectionPage");
+          const list = nodes.find((node) => node["@id"] === page.mainEntity["@id"]);
+          const { tattoo, piercing } = getServiceGroups(lang);
+          assert.equal(list?.["@type"], "ItemList");
+          assert.equal(list?.numberOfItems, services.length);
+          assert.deepEqual(list.itemListElement.map(({ item }) => item.url),
+            [...tattoo, ...piercing].map(({ slug }) => `${site.url}${localePath(lang, `/services/${slug}`)}`));
+        } else {
+          const service = nodes.find((node) => node["@type"] === "Service");
+          const slug = route.split("/").at(-1);
+          if (slug === "tattoo-studio" || slug === "tattoo-artist") {
+            assert.equal(page.mainEntity["@id"], slug === "tattoo-studio" ? businessId : founderId);
+            assert.equal(service, undefined);
+          } else if (["maori-tattoos", "permanent-makeup", "tattoo-aftercare", "temporary-tattoos"].includes(slug)) {
+            assert.equal(service, undefined);
+          } else {
+            assert.equal(service?.["@id"], `${site.url}${route}#service`);
+            assert.equal(page.mainEntity["@id"], service["@id"]);
+            assert.equal(service.provider["@id"], businessId);
+            assert.equal(service.url, url);
+            assert.equal(service.offers, undefined);
+          }
+        }
+      }
       assert(html.includes('hrefLang="fr"') || html.includes('hreflang="fr"'), `${localized}: French alternate`);
       assert(!html.includes('This article hasn’t been translated yet') && !html.includes('Cet article n’a pas encore été traduit'), `${localized}: no English article fallback`);
     }
@@ -82,5 +132,5 @@ if (base) {
   for (const route of ["/fr/services/unknown-service", "/fr/tattoo-shop-near/unknown-area", "/unknown-page"]) {
     assert.equal((await fetch(new URL(route, base))).status, 404, `${route}: genuine 404`);
   }
-  console.log("All 78 public pages, localized metadata, English redirects and unknown-route 404s verified over HTTP.");
+  console.log(`All ${routes.length * 2} public pages, localized metadata, English redirects and unknown-route 404s verified over HTTP.`);
 }

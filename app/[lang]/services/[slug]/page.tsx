@@ -8,15 +8,18 @@ import SiteNav from "../../../components/site-nav";
 import { defaultLocale, isLocale, localeMeta, localePath, pageAlternates } from "../../../lib/i18n/config";
 import { getDictionaryFor } from "../../../lib/i18n/get-dictionary";
 import { format } from "../../../lib/i18n/text";
-import { businessId, founderId, jsonLdScript, site, websiteId } from "../../../lib/site";
+import { areasServed, businessId, founderId, jsonLdScript, site, webPageJsonLd } from "../../../lib/site";
 import { articles } from "../_content/articles";
 import { getArticle } from "../_content/get-article";
 import { getServiceSummary, serviceHref } from "../_content/registry";
-import { extractHeadings, renderInline, renderMarkdown, stripInline } from "../_lib/markdown";
+import { extractHeadings, renderInline, renderMarkdown } from "../_lib/markdown";
 import VisitBlock, { whatsappLink } from "../_lib/visit-block";
 import styles from "../services.module.css";
 
 export const dynamicParams = false;
+
+// These pages offer guidance or invite availability enquiries.
+const informationPages = new Set(["maori-tattoos", "permanent-makeup", "tattoo-aftercare", "temporary-tattoos"]);
 
 export function generateStaticParams() {
   return Object.keys(articles).map((slug) => ({ slug }));
@@ -75,52 +78,39 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
   // Only mark the article body's language when it differs from the page (untranslated fallback).
   const bodyLang = translated ? undefined : contentLang;
 
+  const serviceId = `${site.url}${serviceHref(slug)}#service`;
+  const mainEntity = slug === "tattoo-studio" ? businessId
+    : slug === "tattoo-artist" ? founderId
+      : informationPages.has(slug) ? undefined : serviceId;
+
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": `${url}#webpage`,
+      ...webPageJsonLd({
         url,
         name: article.seo.title,
         description: article.seo.description,
-        inLanguage: localeMeta[contentLang].schema,
-        isPartOf: { "@id": websiteId },
-        about: { "@id": businessId },
-        // The artist page is about Mukhilan; every other article is about its service.
-        mainEntity: { "@id": slug === "tattoo-artist" ? founderId : `${url}#service` },
-        breadcrumb: { "@id": `${url}#breadcrumb` },
-        primaryImageOfPage: `${site.url}/media/studio-gallery/studio-gallery-2.png`,
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${url}#breadcrumb`,
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: d.home, item: `${site.url}${localePath(lang, "/")}` },
-          { "@type": "ListItem", position: 2, name: dictionary.nav.services, item: `${site.url}${localePath(lang, "/services")}` },
-          { "@type": "ListItem", position: 3, name: summary.name, item: url },
-        ],
-      },
-      {
+        lang,
+        mainEntity,
+        crumbs: {
+          home: d.home,
+          trail: [
+            [dictionary.nav.services, `${site.url}${localePath(lang, "/services")}`],
+            [summary.name, url],
+          ],
+        },
+      }),
+      ...(mainEntity === serviceId ? [{
         "@type": "Service",
-        "@id": `${url}#service`,
-        name: format(d.schemaService, { name: summary.name }),
+        "@id": serviceId,
+        name: summary.name,
         serviceType: summary.name,
+        category: categoryLabel,
         description: article.seo.description,
         url,
         provider: { "@id": businessId },
-        areaServed: ["Puducherry", "White Town", "Auroville", "Lawspet", "Kottakuppam"].map((name) => ({ "@type": "Place", name })),
-        offers: { "@type": "Offer", description: d.schemaOffer },
-      },
-      {
-        "@type": "FAQPage",
-        "@id": `${url}#faq`,
-        mainEntity: article.faqs.map((faq) => ({
-          "@type": "Question",
-          name: faq.q,
-          acceptedAnswer: { "@type": "Answer", text: stripInline(faq.a) },
-        })),
-      },
+        areaServed: areasServed.map((name) => ({ "@type": "Place", name })),
+      }] : []),
     ],
   };
 
@@ -153,12 +143,12 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
           </nav>
 
           <div className={styles.heroArt} aria-hidden="true">
-            <Image src="/media/hero-red-art.webp" alt="" fill sizes="(max-width: 700px) 90vw, 46vw" priority />
+            <Image src="/media/hero-art.avif" alt="" fill unoptimized preload />
           </div>
 
           <div className={styles.heroCopy} lang={bodyLang}>
             <p className={styles.script}>{article.kicker}</p>
-            <h1>{article.h1.lead} <span>{article.h1.accent}</span></h1>
+            <h1>{article.h1.lead}{article.h1.accent && <> <span>{article.h1.accent}</span></>}</h1>
             <p className={styles.lede}>{renderInline(article.lede, "lede", contentLang)}</p>
             <div className={styles.heroActions} lang={lang}>
               <a className={styles.buttonInk} href={whatsappLink(dictionary.whatsapp, summary.name)} target="_blank" rel="noreferrer">

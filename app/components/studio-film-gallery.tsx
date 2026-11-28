@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { site } from "../lib/site";
 import type { Dictionary } from "../lib/i18n/dictionaries/en";
 import { format } from "../lib/i18n/text";
+import { useVideoPosters } from "./use-video-posters";
 import { useVisibleVideo } from "./use-visible-video";
 import { prepareMutedVideo } from "./video-playback";
 import StudioVideoPlayer from "./studio-video-player";
@@ -38,7 +39,7 @@ function FilmCard({ film, t, onSelect, previewsEnabled }: { film: Film; t: FilmS
         onFocus={() => setPreview(true)}
         onBlur={() => setPreview(false)}
       >
-        <video ref={prepareMutedVideo} poster={film.poster} muted loop playsInline preload="none" aria-hidden="true">
+        <video ref={prepareMutedVideo} data-poster={film.poster} muted loop playsInline preload="none" aria-hidden="true">
           <source src={film.src} type="video/mp4" />
         </video>
         <span className="studio-film__topline" aria-hidden="true"><span>ST / {film.number}</span><span>{film.duration}</span></span>
@@ -52,6 +53,8 @@ function FilmCard({ film, t, onSelect, previewsEnabled }: { film: Film; t: FilmS
 
 export default function StudioFilmGallery({ t }: { t: FilmStrings }) {
   const films: Film[] = filmMedia.map((media, index) => ({ ...media, ...t.items[index] }));
+  const gallery = useRef<HTMLElement>(null);
+  useVideoPosters(gallery);
   const background = useRef<HTMLDivElement>(null);
   const dialog = useRef<HTMLDialogElement>(null);
   const [paused, setPaused] = useState(false);
@@ -73,9 +76,9 @@ export default function StudioFilmGallery({ t }: { t: FilmStrings }) {
   }, [activeFilm]);
 
   return (
-    <section id="films" className="studio-film-gallery" aria-labelledby="studio-films-title">
+    <section ref={gallery} id="films" className="studio-film-gallery" aria-labelledby="studio-films-title">
       <div ref={background} className="studio-film-gallery__ambient" aria-hidden="true">
-        <video ref={prepareMutedVideo} poster="/media/studio-films/film-02.jpg" muted loop playsInline preload="none">
+        <video ref={prepareMutedVideo} data-poster="/media/studio-films/film-02.jpg" muted loop playsInline preload="none">
           <source src="/media/studio-films/ambient.mp4" type="video/mp4" />
         </video>
       </div>

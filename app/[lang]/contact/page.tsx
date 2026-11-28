@@ -1,6 +1,8 @@
+import ServiceDirectory from "../../components/service-directory";
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import DeferredMap from "../../components/deferred-map";
 import SiteNav from "../../components/site-nav";
 import { isLocale, localePath, pageAlternates } from "../../lib/i18n/config";
 import { getDictionaryFor, getLang } from "../../lib/i18n/get-dictionary";
@@ -72,7 +74,7 @@ export default async function ContactPage() {
         <section className={styles.hero} aria-labelledby="contact-title">
           <div className={styles.heroIndex}><span>{t.index}</span><span>{t.place}</span></div>
           <div className={styles.art} aria-hidden="true">
-            <Image src="/media/hero-red-art.webp" alt="" fill sizes="(max-width: 700px) 90vw, 48vw" priority />
+            <Image src="/media/hero-art.avif" alt="" fill unoptimized preload />
           </div>
           <div className={styles.heroCopy}>
             <p className={styles.script}>{t.script}</p>
@@ -125,20 +127,13 @@ export default async function ContactPage() {
           </div>
           <div className={styles.map}>
             <div className={styles.mapCaption}><span>{t.mapCaption[0]}</span><span>{t.mapCaption[1]}</span></div>
-            <div className="landing-location-map">
-              <iframe
-                src={`${directionsUrl}&output=embed`}
-                title={t.mapTitle}
-                loading="lazy"
-                allowFullScreen
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
+            <DeferredMap src={`${directionsUrl}&output=embed`} title={t.mapTitle} />
             <p>{t.mapTagline}</p>
           </div>
         </section>
       </main>
 
+      <ServiceDirectory lang={lang} />
       <footer className={styles.footer}>
         <p>{t.footerLine[0]}<br /><em>{t.footerLine[1]}</em></p>
         <Link href={localePath(lang, "/studio")} prefetch={false}>{t.footerLink} <span aria-hidden="true">↗</span></Link>

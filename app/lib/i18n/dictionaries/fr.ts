@@ -205,9 +205,6 @@ const fr: Dictionary = {
     next: "Suivant →",
     footerInstruction: "OUVREZ LA COUVERTURE POUR EXPLORER",
     filmsLink: "LE STUDIO EN MOUVEMENT",
-    loaderTop: ["SPIRITUAL TATTOO STUDIO / ARCHIVE PRIVÉE", "FONDÉ À PONDICHÉRY / INDE"],
-    loaderYears: "Archives du studio de 2018 à 2026",
-    loaderCaption: ["HUIT ANS D’ENCRE", "MARQUES, MÉMOIRE ET PERMANENCE"],
     pages: [
       {
         title: "L’antre créatif de Mukhilan",
@@ -300,7 +297,6 @@ const fr: Dictionary = {
     cardTattoo: "Tatouage",
     cardPiercing: "Piercing",
     schemaOffer: "Consultation gratuite. Accueil sans rendez-vous et sur rendez-vous.",
-    schemaService: "{name} à Pondichéry",
 
     hub: {
       script: "Vingt-quatre façons de ne pas quitter Pondichéry tout à fait le même.",

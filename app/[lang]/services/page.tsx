@@ -4,13 +4,13 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import LandingFooter from "../../components/landing-footer";
+import ServiceDirectory from "../../components/service-directory";
 import SiteNav from "../../components/site-nav";
-import { isLocale, localeMeta, localePath, pageAlternates, type Locale } from "../../lib/i18n/config";
-import type { Dictionary } from "../../lib/i18n/dictionaries/en";
+import { isLocale, localeMeta, localePath, pageAlternates } from "../../lib/i18n/config";
 import { getDictionaryFor } from "../../lib/i18n/get-dictionary";
 import { format } from "../../lib/i18n/text";
-import { businessId, jsonLdScript, site, websiteId } from "../../lib/site";
-import { getServices, serviceHref, type ServiceSummary } from "./_content/registry";
+import { jsonLdScript, site, webPageJsonLd } from "../../lib/site";
+import { getServiceGroups, serviceHref } from "./_content/registry";
 import VisitBlock, { whatsappLink } from "./_lib/visit-block";
 import { renderInline } from "./_lib/markdown";
 import styles from "./services.module.css";
@@ -38,33 +38,6 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/services">
   };
 }
 
-function ServiceGrid({
-  items,
-  lang,
-  labels,
-  offset = 0,
-}: {
-  items: readonly ServiceSummary[];
-  lang: Locale;
-  labels: Dictionary["services"];
-  offset?: number;
-}) {
-  return (
-    <ul>
-      {items.map((item, index) => (
-        <li key={item.slug}>
-          <Link href={localePath(lang, serviceHref(item.slug))}>
-            <small>{String(index + 1 + offset).padStart(2, "0")} / {item.category === "tattoo" ? labels.cardTattoo : labels.cardPiercing}</small>
-            <strong>{item.name}</strong>
-            <span>{item.blurb}</span>
-            <i aria-hidden="true">↗</i>
-          </Link>
-        </li>
-      ))}
-    </ul>
-  );
-}
-
 export default async function ServicesPage({ params }: PageProps<"/[lang]/services">) {
   const { lang } = await params;
   if (!isLocale(lang)) notFound();
@@ -73,48 +46,37 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
   const d = dictionary.services;
   const hub = d.hub;
 
-  const services = getServices(lang);
-  const tattooServices = services.filter((service) => service.category === "tattoo");
-  const piercingServices = services.filter((service) => service.category === "piercing");
+  const { tattoo: tattooServices, piercing: piercingServices } = getServiceGroups(lang);
+  const services = [...tattooServices, ...piercingServices];
 
   const url = `${site.url}${localePath(lang, "/services")}`;
   const jsonLd = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "CollectionPage",
-        "@id": `${url}#webpage`,
+      ...webPageJsonLd({
+        type: "CollectionPage",
         url,
         name: d.meta.title,
         description: d.meta.description,
-        inLanguage: localeMeta[lang].schema,
-        isPartOf: { "@id": websiteId },
-        about: { "@id": businessId },
-        breadcrumb: { "@id": `${url}#breadcrumb` },
-        mainEntity: { "@id": `${url}#services` },
-      },
-      {
-        "@type": "BreadcrumbList",
-        "@id": `${url}#breadcrumb`,
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: d.home, item: `${site.url}${localePath(lang, "/")}` },
-          { "@type": "ListItem", position: 2, name: dictionary.nav.services, item: url },
-        ],
-      },
+        lang,
+        mainEntity: `${url}#service-directory`,
+        crumbs: { home: d.home, trail: [[dictionary.nav.services, url]] },
+      }),
       {
         "@type": "ItemList",
-        "@id": `${url}#services`,
-        itemListElement: services.map((service, index) => ({
-          "@type": "ListItem",
-          position: index + 1,
-          name: service.name,
-          url: `${site.url}${localePath(lang, serviceHref(service.slug))}`,
-        })),
+        "@id": `${url}#service-directory`,
+        numberOfItems: services.length,
+        itemListElement: services.map((service, index) => {
+          const itemUrl = `${site.url}${localePath(lang, serviceHref(service.slug))}`;
+          return {
+            "@type": "ListItem",
+            position: index + 1,
+            item: { "@id": `${itemUrl}#webpage`, name: service.name, url: itemUrl },
+          };
+        }),
       },
     ],
   };
-
-  const counts = (key: "tattooLabel" | "piercingLabel", n: number) => format(hub[key], { n });
 
   return (
     <div className={styles.page}>
@@ -131,7 +93,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
           </nav>
 
           <div className={styles.heroArt} aria-hidden="true">
-            <Image src="/media/hero-red-art.webp" alt="" fill sizes="(max-width: 700px) 90vw, 46vw" priority />
+            <Image src="/media/hero-art.avif" alt="" fill unoptimized preload />
           </div>
 
           <div className={styles.heroCopy}>
@@ -142,7 +104,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
               <a className={styles.buttonInk} href={whatsappLink(dictionary.whatsapp)} target="_blank" rel="noreferrer">
                 {hub.consultation} <span aria-hidden="true">↗</span>
               </a>
-              <a className={styles.buttonLine} href="#tattoos">
+              <a className={styles.buttonLine} href="#service-directory">
                 {hub.browse} <span aria-hidden="true">↓</span>
               </a>
             </div>
@@ -166,22 +128,6 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
           ))}
         </section>
 
-        <section id="tattoos" className={`${styles.related} ${styles.hubGroup}`} aria-labelledby="tattoo-services-title">
-          <div className={styles.sectionLabel}>
-            <h2 id="tattoo-services-title">{hub.tattooHeading[0]}<span>{hub.tattooHeading[1]}</span></h2>
-            <span>{counts("tattooLabel", tattooServices.length)}</span>
-          </div>
-          <ServiceGrid items={tattooServices} lang={lang} labels={d} />
-        </section>
-
-        <section id="piercings" className={`${styles.related} ${styles.hubGroup}`} aria-labelledby="piercing-services-title">
-          <div className={styles.sectionLabel}>
-            <h2 id="piercing-services-title">{hub.piercingHeading[0]}<span>{hub.piercingHeading[1]}</span></h2>
-            <span>{counts("piercingLabel", piercingServices.length)}</span>
-          </div>
-          <ServiceGrid items={piercingServices} lang={lang} labels={d} />
-        </section>
-
         <section className={styles.hubSteps} aria-labelledby="how-it-works-title">
           <div className={styles.sectionLabel}>
             <h2 id="how-it-works-title">{hub.stepsHeading[0]}<span>{hub.stepsHeading[1]}</span></h2>
@@ -200,9 +146,10 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
 
         <AreaDirectory lang={lang} />
         <VisitBlock />
+        <ServiceDirectory lang={lang} showDescriptions />
       </main>
 
-      <LandingFooter />
+      <LandingFooter showDirectory={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(jsonLd)} />
     </div>

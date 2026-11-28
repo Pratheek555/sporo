@@ -4,6 +4,7 @@
 
 import { defaultLocale, type Locale } from "../../../lib/i18n/config";
 import { frenchTypography } from "../../../lib/i18n/text";
+import { catalog, serviceAliases } from "./catalog";
 import { serviceCopyFr } from "./registry-fr";
 
 export type ServiceCategory = "tattoo" | "piercing";
@@ -13,9 +14,10 @@ export type ServiceSummary = {
   name: string;
   category: ServiceCategory;
   blurb: string;
+  aliases?: string;
 };
 
-export const services: readonly ServiceSummary[] = [
+export const services = ([
   { slug: "tattoo-studio", name: "Tattoo Studio", category: "tattoo", blurb: "What a safe, art-first studio visit in White Town looks like." },
   { slug: "tattoo-artist", name: "Tattoo Artists", category: "tattoo", blurb: "Meet Mukhilan and how he approaches every piece." },
   { slug: "custom-tattoo-design", name: "Tattoo Design", category: "tattoo", blurb: "From a story or a sketch to a one-of-one design." },
@@ -40,16 +42,28 @@ export const services: readonly ServiceSummary[] = [
   { slug: "septum-piercing", name: "Septum Piercing", category: "piercing", blurb: "The sweet spot, found precisely and flippable." },
   { slug: "conch-piercing", name: "Conch Piercing", category: "piercing", blurb: "Inner or outer conch, studs or hoops later." },
   { slug: "daith-piercing", name: "Daith Piercing", category: "piercing", blurb: "The inner fold, fitted to your ear's shape." },
-];
+  ...catalog.map(({ entry: [slug, , [name, blurb]], category }) => ({ slug, name, blurb, category })),
+] satisfies ServiceSummary[]).map((service) => ({ ...service, aliases: serviceAliases[service.slug] }));
 
 const localizedCopy: Partial<Record<Locale, Record<string, Pick<ServiceSummary, "name" | "blurb">>>> = {
-  fr: frenchTypography(serviceCopyFr),
+  fr: frenchTypography({
+    ...serviceCopyFr,
+    ...Object.fromEntries(catalog.map(({ entry: [slug, , , [name, blurb]] }) => [slug, { name, blurb }])),
+  }),
 };
 
 export function getServices(lang: Locale = defaultLocale): readonly ServiceSummary[] {
   const copy = localizedCopy[lang];
   if (!copy) return services;
   return services.map((service) => ({ ...service, ...copy[service.slug] }));
+}
+
+export function getServiceGroups(lang: Locale) {
+  const all = [...getServices(lang)].sort((a, b) => a.name.localeCompare(b.name, lang));
+  return {
+    tattoo: all.filter((service) => service.category === "tattoo"),
+    piercing: all.filter((service) => service.category === "piercing"),
+  };
 }
 
 export const tattooServices = services.filter((service) => service.category === "tattoo");

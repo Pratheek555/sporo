@@ -147,7 +147,7 @@ export default async function AreaPage({ params }: PageProps<"/[lang]/tattoo-sho
           </nav>
 
           <div className={styles.heroArt} aria-hidden="true">
-            <Image src="/media/hero-red-art.webp" alt="" fill sizes="(max-width: 700px) 90vw, 46vw" priority />
+            <Image src="/media/hero-art.avif" alt="" fill unoptimized preload />
           </div>
 
           <div className={styles.heroCopy}>

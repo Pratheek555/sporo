@@ -3,11 +3,12 @@ import Link from "next/link";
 import { localePath } from "../lib/i18n/config";
 import { getDictionaryFor, getLang } from "../lib/i18n/get-dictionary";
 import { site } from "../lib/site";
+import ServiceDirectory from "./service-directory";
 
 const studioAddress =
   "34 Law De Lauriston Street, White Town, Puducherry 605001";
 
-export default async function LandingFooter() {
+export default async function LandingFooter({ showDirectory = true }: { showDirectory?: boolean }) {
   const lang = await getLang();
   const t = (await getDictionaryFor(lang)).footer;
 
@@ -18,6 +19,8 @@ export default async function LandingFooter() {
   ];
 
   return (
+    <>
+    {showDirectory && <ServiceDirectory lang={lang} />}
     <footer className="landing-footer" aria-labelledby="landing-footer-title">
       <div className="landing-footer-grid">
         <div className="landing-footer-contact">
@@ -73,5 +76,6 @@ export default async function LandingFooter() {
         <span>{t.index[1]}</span>
       </div>
     </footer>
+    </>
   );
 }

@@ -26,7 +26,7 @@ export default function LandingAbout({ t }: { t: Dictionary["about"] }) {
     <section id="philosophy" ref={root} className="landing-about" aria-labelledby="about-title">
       <div className="landing-about-stage">
         <div className="landing-about-bg" aria-hidden="true">
-          <video data-src="/media/landing-ambient.mp4" loop muted playsInline preload="none" poster="/media/nocturne-hero.webp" />
+          <video data-src="/media/landing-ambient.mp4" loop muted playsInline preload="none" poster="/media/landing-poster.avif" />
           <div className="landing-about-shade" />
         </div>
 

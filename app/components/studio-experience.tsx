@@ -45,8 +45,6 @@ const studioGallerySources = [
   "/media/studio-gallery/studio-gallery-4.png",
 ] as const;
 
-const archiveYears = Array.from({ length: 9 }, (_, index) => 2018 + index);
-
 // Images, layout classes and page order are fixed; titles, notes and alt text come from the dictionary.
 function buildArtPages(t: Dictionary["studio"]): ArtPage[] {
   const [first, second, third] = t.pages;
@@ -139,12 +137,11 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
   const artPages = buildArtPages(t);
   const href = useLocalePath();
   const root = useRef<HTMLDivElement>(null);
-  const count = useRef<HTMLSpanElement>(null);
   const [isOpen, setIsOpen] = useState(false);
   const [currentPage, setCurrentPage] = useState(0);
   const [busy, setBusy] = useState(false);
+  const showInside = isOpen || busy;
   const page = useRef(0);
-  const coverReady = useRef(false);
   const opening = useRef(false);
   const opened = useRef(false);
   const turning = useRef(false);
@@ -162,142 +159,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
         && CSS.supports("perspective", "1000px")
         && CSS.supports("transform-style", "preserve-3d");
 
-      gsap.set(".studio-book-shell", { autoAlpha: 0, scale: 0.84, y: 34 });
-      gsap.set(".studio-book-caption > *", { autoAlpha: 0, y: 18 });
-
-      if (reducedMotion.current) {
-        if (count.current) count.current.textContent = "100";
-        gsap.set(".studio-loader-progress", { scaleX: 1 });
-        gsap.set(".studio-loader", { display: "none" });
-        gsap.set(".studio-book-shell", { autoAlpha: 1, scale: 1, y: 0 });
-        gsap.set(".studio-book-caption > *", { autoAlpha: 1, y: 0 });
-        coverReady.current = true;
-      } else {
-        const counter = { value: 0 };
-        const loader = gsap.timeline({ defaults: { ease: "power3.inOut" } });
-
-        const yearStart = 0.38;
-        const yearStep = 0.36;
-        const finalYearStart = yearStart + (archiveYears.length - 1) * yearStep;
-        const progressDuration = (archiveYears.length - 1) * yearStep + 0.22;
-
-        loader
-          .set(".studio-loader-year-track", { y: 0 })
-          .set(".studio-loader-caption > *", { autoAlpha: 0, y: 12 })
-          .from(
-            ".studio-loader-meta--top > *",
-            { autoAlpha: 0, y: -10, duration: 0.42, stagger: 0.06 },
-            0.08,
-          )
-          .fromTo(
-            ".studio-loader-caption > *",
-            { autoAlpha: 0, y: 12 },
-            {
-              autoAlpha: 1,
-              y: 0,
-              duration: 0.44,
-              stagger: 0.06,
-              ease: "power3.out",
-              immediateRender: false,
-            },
-            0.24,
-          )
-          .to(
-            counter,
-            {
-              value: 100,
-              duration: progressDuration,
-              ease: "none",
-              onUpdate: () => {
-                if (count.current) {
-                  count.current.textContent = Math.round(counter.value).toString();
-                }
-              },
-            },
-            yearStart,
-          )
-          .to(
-            ".studio-loader-progress",
-            { scaleX: 1, duration: progressDuration, ease: "none" },
-            yearStart,
-          );
-
-        archiveYears.slice(1).forEach((_, index) => {
-          const yearIndex = index + 1;
-          const position = yearStart + index * yearStep;
-
-          loader.to(
-            ".studio-loader-year-track",
-            {
-              y: () => {
-                const yearWindow = root.current?.querySelector<HTMLElement>(
-                  ".studio-loader-years",
-                );
-                return -(yearWindow?.clientHeight ?? 0) * yearIndex;
-              },
-              duration: 0.22,
-              ease: "power4.inOut",
-            },
-            position + yearStep,
-          );
-        });
-
-        loader
-          .to(
-            ".studio-loader-years",
-            { scale: 1.035, duration: 0.58, ease: "power2.inOut" },
-            finalYearStart + 0.2,
-          )
-          .to(
-            ".studio-loader-meta, .studio-loader-caption",
-            { autoAlpha: 0, duration: 0.28, ease: "power2.out" },
-            finalYearStart + 0.62,
-          )
-          .to(
-            ".studio-loader-years",
-            { autoAlpha: 0, yPercent: -8, duration: 0.34, ease: "power3.in" },
-            finalYearStart + 0.66,
-          )
-          .to(
-            ".studio-loader",
-            { yPercent: -101, duration: 0.92, ease: "power4.inOut" },
-            finalYearStart + 0.86,
-          )
-          .set(".studio-loader", { display: "none" })
-          .to(
-            ".studio-book-shell",
-            { autoAlpha: 1, scale: 1, y: 0, duration: 0.84, ease: "power3.out" },
-            "-=0.58",
-          )
-          .fromTo(
-            ".studio-book-cover-face > *",
-            { autoAlpha: 0, y: 14 },
-            {
-              autoAlpha: 1,
-              y: 0,
-              duration: 0.56,
-              stagger: 0.06,
-              ease: "power3.out",
-              immediateRender: false,
-            },
-            "-=0.28",
-          )
-          .to(
-            ".studio-book-caption > *",
-            { autoAlpha: 1, y: 0, duration: 0.5, stagger: 0.07, ease: "power3.out" },
-            "-=0.18",
-          )
-          .add(() => {
-            // Leave the live video under plain 2D ancestors after the entrance.
-            gsap.set(".studio-book-shell", { clearProps: "transform,opacity,visibility" });
-            coverReady.current = true;
-          });
-      }
-
-      return () => {
-        removeMotionListener();
-        coverReady.current = false;
-      };
+      return removeMotionListener;
     },
     { scope: root },
   );
@@ -325,7 +187,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
 
   const begin = () => {
     contextSafe(() => {
-      if (!coverReady.current || opening.current || opened.current) return;
+      if (opening.current || opened.current) return;
 
       opening.current = true;
       setBusy(true);
@@ -475,7 +337,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                 {artPages[0].note}
               </p>
               <div className="studio-book-seal" aria-hidden="true">
-                <Image src="/redpeacock.png" alt="" fill sizes="22vw" />
+                {showInside && <Image src="/redpeacock.png" alt="" fill sizes="22vw" />}
               </div>
               <small>{t.signature}</small>
             </section>
@@ -504,7 +366,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                     aria-hidden={index !== currentPage}
                     inert={index !== currentPage}
                   >
-                    <ArtMedia art={art} active={isOpen && !busy && index === currentPage} playLabel={t.films.watchFilm} />
+                    {showInside && <ArtMedia art={art} active={isOpen && !busy && index === currentPage} playLabel={t.films.watchFilm} />}
                     {index === artPages.length - 1 && (
                       <figcaption id="booking" className="studio-book-booking">
                         <span>{t.booking.label}</span>
@@ -528,7 +390,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                       data-turn-kind="art"
                       data-turn-index={index}
                     >
-                      <ArtMedia art={art} decorative />
+                      {showInside && <ArtMedia art={art} decorative />}
                     </figure>
                   ))}
                   {artPages.map((art, index) => (
@@ -567,7 +429,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                       data-turn-kind="art"
                       data-turn-index={index}
                     >
-                      <ArtMedia art={art} decorative />
+                      {showInside && <ArtMedia art={art} decorative />}
                     </figure>
                   ))}
                 </div>
@@ -602,7 +464,7 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
                   <div className="studio-book-left-rule" />
                   <h2 className="studio-book-page-title">{artPages[0].title}</h2>
                   <p className="studio-book-page-note">{artPages[0].note}</p>
-                  <div className="studio-book-seal"><Image src="/redpeacock.png" alt="" fill sizes="22vw" /></div>
+                  <div className="studio-book-seal">{showInside && <Image src="/redpeacock.png" alt="" fill sizes="22vw" />}</div>
                   <small>{t.signature}</small>
                 </div>
               </div>
@@ -638,36 +500,6 @@ export default function StudioExperience({ t }: { t: Dictionary["studio"] }) {
       </main>
 
       <StudioFilmGallery t={t.films} />
-
-      <div className="studio-loader">
-        <div className="studio-loader-field" aria-hidden="true" />
-        <div className="studio-loader-meta studio-loader-meta--top">
-          <span>{t.loaderTop[0]}</span>
-          <span>{t.loaderTop[1]}</span>
-        </div>
-
-        <div className="studio-loader-years" aria-label={t.loaderYears}>
-          <div className="studio-loader-year-track" aria-hidden="true">
-            {archiveYears.map((year) => (
-              <span className="studio-loader-year" key={year}>
-                {year}
-              </span>
-            ))}
-          </div>
-        </div>
-
-        <div className="studio-loader-caption">
-          <span>{t.loaderCaption[0]}</span>
-          <small>{t.loaderCaption[1]}</small>
-        </div>
-
-        <div className="studio-loader-meta studio-loader-meta--bottom">
-          <span className="studio-loader-percentage"><b ref={count}>0</b>%</span>
-          <i><b className="studio-loader-progress" /></i>
-          <span>2018 — 2026</span>
-        </div>
-      </div>
-
     </div>
   );
 }

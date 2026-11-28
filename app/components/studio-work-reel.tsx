@@ -5,6 +5,7 @@ import Link from "next/link";
 import type { Dictionary } from "../lib/i18n/dictionaries/en";
 import { useLocalePath } from "../lib/i18n/locale-context";
 import { format } from "../lib/i18n/text";
+import { useVideoPosters } from "./use-video-posters";
 import { useVisibleVideo } from "./use-visible-video";
 import { prepareMutedVideo } from "./video-playback";
 import StudioVideoPlayer from "./studio-video-player";
@@ -30,6 +31,7 @@ export default function StudioWorkReel({ t }: { t: ReelStrings }) {
   const reel: Clip[] = clips.map((clip, index) => ({ ...clip, number: pad(index + 1), ...t.items[index] }));
 
   const strip = useRef<HTMLOListElement>(null);
+  useVideoPosters(strip);
   const videos = useRef<(HTMLVideoElement | null)[]>([]);
   const dialog = useRef<HTMLDialogElement>(null);
   const scrollTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -179,7 +181,7 @@ export default function StudioWorkReel({ t }: { t: ReelStrings }) {
                 ref={(element) => { prepareMutedVideo(element); videos.current[index] = element; }}
                 data-src={clip.src}
                 data-clip={index}
-                poster={clip.poster}
+                data-poster={clip.poster}
                 muted
                 playsInline
                 loop={held && index === active}

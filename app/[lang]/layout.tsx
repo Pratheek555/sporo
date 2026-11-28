@@ -9,6 +9,7 @@ import { jsonLdScript, site, siteJsonLd } from "../lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
+  preload: false,
   subsets: ["latin"],
 });
 
@@ -62,9 +63,14 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
       lang={lang}
       className={`${geistSans.variable} ${geistMono.variable} ${lang === "fr" ? frenchDisplay.variable : ""} h-full antialiased`}
     >
+      <head>
+        {lang === "en" && (
+          <link rel="preload" href="/fonts/AkzidenzFreena-BoldCondense-web.woff2" as="font" type="font/woff2" crossOrigin="anonymous" />
+        )}
+      </head>
       <body>
         <LocaleProvider lang={lang}>{children}</LocaleProvider>
-        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(siteJsonLd({ lang, description: meta.description }))} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(siteJsonLd({ description: meta.description }))} />
       </body>
     </html>
   );

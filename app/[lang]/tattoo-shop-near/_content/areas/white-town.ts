@@ -47,7 +47,7 @@ export const whiteTown: AreaPage = {
     { label: "Address", value: "34, Law De Lauriston St" },
     { label: "Landmark", value: "Near Central Bank of India" },
     { label: "Visits", value: "Walk-ins & appointments" },
-    { label: "Open late", value: "Till 9 pm, Friday – Sunday" },
+    { label: "Open late", value: "10 am – 10 pm daily" },
   ],
   body: `
 White Town runs on its own clock. Mornings belong to walkers on the Promenade and the smell of fresh bread. Afternoons go quiet behind shuttered windows and bougainvillea. Evenings bring the whole town out to the sea. The French laid out these streets in a neat grid, the canal still marks the old boundary, and most street signs still carry their French names. It's a neighbourhood built for slow walks and long looks.
@@ -150,7 +150,7 @@ If you get turned around among the yellow walls (everyone does once), [open the 
 
 ## Plan a White Town visit without guessing
 
-The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
+The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
 
 White Town is a grid, but street names and one-way traffic can still make the last part of a trip confusing. Use the Central Bank landmark and the live map link rather than relying on a claimed walking time. Your route changes with your starting street, road closures, weather and traffic. If you arrive early, keep the skin shaded and avoid turning the wait into a beach stop before the session.
 
@@ -181,7 +181,7 @@ Want a closer look first? [Step inside the studio](/studio) or [read more about 
     },
     {
       q: "Can I walk in after an evening on the Promenade?",
-      a: "Walk-ins are welcome during our hours, until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed.",
+      a: "Walk-ins are welcome during our hours, from 10 am to 10 pm every day. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed.",
     },
     {
       q: "Can you design a tattoo inspired by White Town's architecture?",

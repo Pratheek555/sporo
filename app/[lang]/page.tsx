@@ -27,6 +27,7 @@ export default async function Home() {
       description: meta.description,
       lang,
       mainEntity: businessId,
+      image: `${site.url}/media/landing-poster.avif`,
     }),
   };
 

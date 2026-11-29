@@ -43,7 +43,7 @@ export const serenityBeach: AreaPage = {
     { label: "Location", value: "One studio in White Town, Puducherry" },
     { label: "Artist", value: "Mukhilan, 8+ years of experience" },
     { label: "Visits", value: "Walk-ins and appointments" },
-    { label: "Hours", value: "Mon to Thu, 10 AM to 8 PM; Fri to Sun, 10 AM to 9 PM" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `## Put the tattoo after the beach part of your trip
 
@@ -148,7 +148,7 @@ Watch for worsening redness, heat, swelling, pain, discharge or fever. Seek heal
 
 Use the full address when planning the visit: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
 
-The studio is open from **10 AM to 8 PM Monday through Thursday** and from **10 AM to 9 PM Friday through Sunday**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
+The studio is open from **10 am to 10 pm every day**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
 
 If you are staying only briefly, contact the studio early and describe the design honestly. The artist can tell you what can reasonably be discussed or completed during your available window. Do not squeeze a complex piece between a surf session and a departure.
 
@@ -168,7 +168,7 @@ Walk in, message the studio, or use the [contact page](/contact) to book. You ca
     { q: "Can I cover a new tattoo and go into the sea?", a: "Do not swim until the tattoo is fully healed. A makeshift covering does not turn a fresh tattoo into a surf-ready one." },
     { q: "Can I use sunscreen on a fresh tattoo?", a: "No sunscreen on healing skin. Protect it with clean loose clothing and shade. Use sunscreen only after it has fully healed." },
     { q: "What infection symptoms need medical attention?", a: "Seek healthcare for worsening redness, heat, swelling, pain, discharge, fever or feeling unwell." },
-    { q: "When is the studio open?", a: "Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM." },
+    { q: "When is the studio open?", a: "Every day from 10 am to 10 pm." },
   ],
   related: ["custom-tattoo-design", "fine-line-tattoo", "small-tattoo", "tattoo-artist"],
 };

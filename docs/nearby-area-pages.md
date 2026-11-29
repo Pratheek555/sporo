@@ -129,7 +129,7 @@ If you get turned around among the yellow walls (everyone does once), [open the 
 
 ## Plan a White Town visit without guessing
 
-The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
+The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
 
 White Town is a grid, but street names and one-way traffic can still make the last part of a trip confusing. Use the Central Bank landmark and the live map link rather than relying on a claimed walking time. Your route changes with your starting street, road closures, weather and traffic. If you arrive early, keep the skin shaded and avoid turning the wait into a beach stop before the session.
 
@@ -160,7 +160,7 @@ Yes. We're at No. 34, Law De Lauriston Street, near Central Bank of India, White
 
 ### Can I walk in after an evening on the Promenade?
 
-Walk-ins are welcome during our hours, until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed.
+Walk-ins are welcome during our hours, from 10 am to 10 pm every day. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed.
 
 ### Can you design a tattoo inspired by White Town's architecture?
 
@@ -231,7 +231,7 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
       "name": "Can I walk in after an evening on the Promenade?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Walk-ins are welcome during our hours, until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed."
+        "text": "Walk-ins are welcome during our hours, from 10 am to 10 pm every day. Ask about current availability before expecting a tattoo that evening. Custom design, preparation and the approved piece determine how much time is needed."
       }
     },
     {
@@ -283,21 +283,25 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -307,7 +311,11 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "White Town"
@@ -319,21 +327,33 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -350,11 +370,17 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near White Town",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/white-town"
     }
@@ -390,7 +416,7 @@ Auroville's official visitor information places the township in Tamil Nadu, nort
 
 Use official Auroville information for your stay and transport choices, then contact us about the tattoo. Bring your itinerary into that conversation so we can discuss a suitable date. A session needs enough time for discussion, design and aftercare, while the days after it may call for changes to swimming, sun exposure, clothing or strenuous activities.
 
-Our opening hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. Availability and session length depend on the day and the design, so ask rather than building your itinerary around an assumed slot. The free consultation can help you decide whether the work fits this visit or deserves more time later.
+Our opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Availability and session length depend on the day and the design, so ask rather than building your itinerary around an assumed slot. The free consultation can help you decide whether the work fits this visit or deserves more time later.
 
 ## Choosing a studio for considered personal artwork
 
@@ -489,7 +515,7 @@ The destination is **Spiritual Tattoo Art Studio, No. 34, Law De Lauriston Stree
 
 Auroville's official information places it roughly 10 to 15 kilometres north of Puducherry town, but that distance is not a travel-time promise. Your starting point, transport choice and current conditions determine the trip. Check a live route for the White Town address and leave a practical margin for a consultation or appointment. Use official Auroville sources for transport and visitor questions related to Auroville itself.
 
-When you contact the tattoo studio, ask about current availability. We open 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday. Walk-ins can begin with a conversation. An appointment can help when your stay has fixed dates. Detailed work may need more planning than one message can settle.
+When you contact the tattoo studio, ask about current availability. We are open 10 am to 10 pm every day. Walk-ins can begin with a conversation. An appointment can help when your stay has fixed dates. Detailed work may need more planning than one message can settle.
 
 ## Give the idea a real conversation
 
@@ -652,21 +678,25 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -676,7 +706,11 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Auroville"
@@ -688,21 +722,33 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -719,11 +765,17 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Auroville",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/auroville"
     }
@@ -866,7 +918,7 @@ Lost among the yellow walls? It happens to everyone. [Open the map](https://www.
 
 Spiritual Tattoo Art Studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
 
-The studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
+The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
 
 Table: Fit the visit around travel
 | Travel detail | Discuss before booking | Practical plan |
@@ -1020,21 +1072,25 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -1044,7 +1100,11 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "French Quarter"
@@ -1056,21 +1116,33 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -1087,11 +1159,17 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near French Quarter",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/french-quarter"
     }
@@ -1103,7 +1181,7 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
 
 ## Quick Strategy Summary
 
-An active-routine planning page tied to Goubert Avenue, the seafront road also called Beach Road in official records. Cover movement, friction, sweat, swimming only after full healing, and route guidance without fixed walking times. Publish only the confirmed 10 am opening time.
+An active-routine planning page tied to Goubert Avenue, the seafront road also called Beach Road in official records. Cover movement, friction, sweat, swimming only after full healing, and route guidance without fixed walking times. Use the confirmed daily studio hours.
 
 ## Outline
 
@@ -1226,7 +1304,7 @@ This is a general guide, not a medical rule. Everyone heals differently. If you 
 
 Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
 
-The studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
+The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
 
 Table: Movement questions for the consultation
 | Your routine | What to explain | What to plan |
@@ -1367,21 +1445,25 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -1391,7 +1473,11 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Goubert Avenue"
@@ -1403,21 +1489,33 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -1434,11 +1532,17 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Goubert Avenue",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/goubert-avenue"
     }
@@ -1572,7 +1676,7 @@ Watch the area and how you feel. Worsening redness, heat, swelling, pain, discha
 
 The one studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
 
-Opening hours are **10 AM to 8 PM Monday through Thursday** and **10 AM to 9 PM Friday through Sunday**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
+Opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
 
 For a detailed portrait, cover up, sleeve or large custom piece, contact the studio before travelling. These projects often need more design discussion than a quick walk-in allows. The artist will tell you what your specific idea requires.
 
@@ -1624,7 +1728,7 @@ Seek healthcare promptly for worsening redness, heat, swelling, pain, discharge,
 
 ### What are the studio hours?
 
-Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM.
+Every day from 10 am to 10 pm.
 
 ## SEO Elements
 
@@ -1743,7 +1847,7 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
       "name": "What are the studio hours?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM."
+        "text": "Every day from 10 am to 10 pm."
       }
     }
   ]
@@ -1755,21 +1859,25 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -1779,7 +1887,11 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Kottakuppam"
@@ -1791,21 +1903,33 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -1822,11 +1946,17 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Kottakuppam",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/kottakuppam"
     }
@@ -1961,7 +2091,7 @@ White Town is south-east of Lawspet, between the canal and the sea.
 
 The studio has one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
 
-Spiritual Tattoo Art Studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
+Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
 
 Table: First-tattoo decisions to make slowly
 | Decision | Ask at consultation | Avoid assuming |
@@ -2101,21 +2231,25 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -2125,7 +2259,11 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Lawspet"
@@ -2137,21 +2275,33 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -2168,11 +2318,17 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Lawspet",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/lawspet"
     }
@@ -2299,7 +2455,7 @@ Mission Street sits west of the canal, and White Town sits east of it, between t
 
 Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
 
-Spiritual Tattoo Art Studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
+Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
 
 Table: Bring the right reference
 | Request | Bring | Check before approving the stencil |
@@ -2441,21 +2597,25 @@ Feeling nervous is understandable. Bring your questions to the free consultation
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -2465,7 +2625,11 @@ Feeling nervous is understandable. Bring your questions to the free consultation
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Mission Street"
@@ -2477,21 +2641,33 @@ Feeling nervous is understandable. Bring your questions to the free consultation
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -2508,11 +2684,17 @@ Feeling nervous is understandable. Bring your questions to the free consultation
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Mission Street",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/mission-street"
     }
@@ -2571,7 +2753,7 @@ The studio maintains high sterilization standards and uses premium equipment. We
 
 ### One address and clear hours
 
-The White Town address is the only studio location. Walk-ins and appointments are welcome. Opening hours are **10 AM to 8 PM Monday through Thursday** and **10 AM to 9 PM Friday through Sunday**. An appointment is useful when you need a particular time around work, class or a family commitment. A walk-in works well when your day is flexible, though design and artist availability can vary.
+The White Town address is the only studio location. Walk-ins and appointments are welcome. Opening hours are **10 am to 10 pm every day**. An appointment is useful when you need a particular time around work, class or a family commitment. A walk-in works well when your day is flexible, though design and artist availability can vary.
 
 ## Tattoo styles for different ideas and placements
 
@@ -2693,7 +2875,7 @@ Seek healthcare promptly for worsening redness, heat, swelling, pain, discharge,
 
 ### What are the opening hours?
 
-The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM.
+The studio is open daily from 10 am to 10 pm.
 
 ## SEO Elements
 
@@ -2812,7 +2994,7 @@ The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday throug
       "name": "What are the opening hours?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM."
+        "text": "The studio is open daily from 10 am to 10 pm."
       }
     }
   ]
@@ -2824,21 +3006,25 @@ The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday throug
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -2848,7 +3034,11 @@ The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday throug
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Muthialpet"
@@ -2860,21 +3050,33 @@ The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday throug
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -2891,11 +3093,17 @@ The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday throug
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Muthialpet",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/muthialpet"
     }
@@ -3035,7 +3243,7 @@ Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [ope
 
 Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
 
-The hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
+The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
 
 Table: Beach plans and a healing tattoo
 | Plan | Before the tattoo | While the skin heals |
@@ -3076,7 +3284,7 @@ Gentle walking may fit your written aftercare. Keep the tattoo shaded with loose
 
 ### Can I come in during my evening walk?
 
-The studio is open until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options.
+The studio is open from 10 am to 10 pm every day. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options.
 
 ### Can you tattoo the Old Lighthouse or another Promenade landmark?
 
@@ -3089,7 +3297,7 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
 ## SEO Elements
 
 - SEO Title: Tattoo Shop near Promenade Beach, Pondicherry | Spiritual Tattoo Art Studio
-- Meta Description: Custom tattoo studio near Promenade Beach in White Town. Free consultations, walk-ins and appointments; open until 9 pm Friday through Sunday.
+- Meta Description: Custom tattoo studio near Promenade Beach in White Town. Free consultations, walk-ins and appointments; open daily from 10 am to 10 pm.
 - Suggested URL Slug: /tattoo-shop-near/promenade-beach
 - H1: Tattoo shop near Promenade Beach
 
@@ -3151,7 +3359,7 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
       "name": "Can I come in during my evening walk?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The studio is open until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options."
+        "text": "The studio is open from 10 am to 10 pm every day. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options."
       }
     },
     {
@@ -3179,21 +3387,25 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -3203,7 +3415,11 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Promenade Beach"
@@ -3215,21 +3431,33 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -3246,11 +3474,17 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Promenade Beach",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/promenade-beach"
     }
@@ -3285,7 +3519,7 @@ Life around Reddiarpalayam rarely leaves a whole day empty. Work, errands and fa
 
 Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
 
-For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We open from **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
+For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We are open from **10 am to 10 pm every day**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
 
 ## Choosing a tattoo studio when you live in Reddiarpalayam
 
@@ -3346,7 +3580,7 @@ A little planning keeps your appointment from competing with the rest of your da
 - **Plan for the real session.** Do not promise a return time based on another person's tattoo. Detail, placement and changes to the drawing can affect the schedule. Ask what can be confirmed once your design is understood.
 - **Think about the next few days.** A fresh tattoo may affect fitted uniforms, safety gear, outdoor work, exercise and chores that cause rubbing or heavy sweating. Mention those conditions during the consultation.
 
-If weekdays are crowded, the Friday through Sunday closing time is 9 pm rather than 8 pm. That extra opening hour does not guarantee a same-day session. Contact the studio to ask about availability, especially for detailed custom work. Walk-ins remain welcome during opening hours.
+If weekdays are crowded, you can also visit in the evening. We’re open until 10 pm every day. Contact the studio to ask about availability, especially for detailed custom work. Walk-ins remain welcome during opening hours.
 
 ## Coastal Puducherry aftercare
 
@@ -3386,7 +3620,7 @@ No. The studio has one location at No. 34, Law De Lauriston Street, near Central
 
 ### Can I visit after work without an appointment?
 
-Walk-ins are welcome. The studio is open 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion.
+Walk-ins are welcome. The studio is open 10 am to 10 pm every day. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion.
 
 ### How long does the trip from Reddiarpalayam take?
 
@@ -3466,7 +3700,7 @@ Get medical help for possible infection symptoms such as spreading redness, mark
       "name": "Can I visit after work without an appointment?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Walk-ins are welcome. The studio is open 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion."
+        "text": "Walk-ins are welcome. The studio is open 10 am to 10 pm every day. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion."
       }
     },
     {
@@ -3534,21 +3768,25 @@ Get medical help for possible infection symptoms such as spreading redness, mark
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -3558,7 +3796,11 @@ Get medical help for possible infection symptoms such as spreading redness, mark
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Reddiarpalayam"
@@ -3570,21 +3812,33 @@ Get medical help for possible infection symptoms such as spreading redness, mark
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -3601,11 +3855,17 @@ Get medical help for possible infection symptoms such as spreading redness, mark
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Reddiarpalayam",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/reddiarpalayam"
     }
@@ -3739,7 +3999,7 @@ Watch for worsening redness, heat, swelling, pain, discharge or fever. Seek heal
 
 Use the full address when planning the visit: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
 
-The studio is open from **10 AM to 8 PM Monday through Thursday** and from **10 AM to 9 PM Friday through Sunday**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
+The studio is open from **10 am to 10 pm every day**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
 
 If you are staying only briefly, contact the studio early and describe the design honestly. The artist can tell you what can reasonably be discussed or completed during your available window. Do not squeeze a complex piece between a surf session and a departure.
 
@@ -3789,7 +4049,7 @@ Seek healthcare for worsening redness, heat, swelling, pain, discharge, fever or
 
 ### When is the studio open?
 
-Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM.
+Every day from 10 am to 10 pm.
 
 ## SEO Elements
 
@@ -3908,7 +4168,7 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
       "name": "When is the studio open?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM."
+        "text": "Every day from 10 am to 10 pm."
       }
     }
   ]
@@ -3920,21 +4180,25 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
 ```json
 {
   "@context": "https://schema.org",
-  "@type": [
-    "TattooParlor",
-    "HealthAndBeautyBusiness"
-  ],
+  "@type": "TattooParlor",
   "@id": "https://www.spiritualtattooart.com/#studio",
   "name": "Spiritual Tattoo Art Studio",
+  "alternateName": "Spiritual Tattoo Art",
+  "description": "Original blackwork, fine-line, large-scale, and cover-up tattoos created at our studio in Pondicherry.",
+  "slogan": "Where Art Meets You",
   "url": "https://www.spiritualtattooart.com",
   "telephone": "+91 81242 59830",
   "email": "spiritualart3@gmail.com",
-  "image": "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+  "image": [
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-1.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-2.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-3.png",
+    "https://www.spiritualtattooart.com/media/studio-gallery/studio-gallery-4.png"
+  ],
   "logo": "https://www.spiritualtattooart.com/cover-kali.png",
-  "foundingDate": "2018",
+  "foundingDate": "2013",
   "founder": {
-    "@type": "Person",
-    "name": "Mukhilan"
+    "@id": "https://www.spiritualtattooart.com/#mukhilan"
   },
   "address": {
     "@type": "PostalAddress",
@@ -3944,7 +4208,11 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
     "postalCode": "605001",
     "addressCountry": "IN"
   },
-  "hasMap": "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
+  "hasMap": "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
+  "sameAs": [
+    "https://www.instagram.com/spiritualart3/",
+    "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8"
+  ],
   "areaServed": {
     "@type": "Place",
     "name": "Serenity Beach"
@@ -3956,21 +4224,33 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
         "Monday",
         "Tuesday",
         "Wednesday",
-        "Thursday"
-      ],
-      "opens": "10:00",
-      "closes": "20:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
+        "Thursday",
         "Friday",
         "Saturday",
         "Sunday"
       ],
       "opens": "10:00",
-      "closes": "21:00"
+      "closes": "22:00"
     }
+  ],
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+91 81242 59830",
+    "email": "spiritualart3@gmail.com",
+    "url": "https://wa.me/918124259830",
+    "availableLanguage": [
+      "English"
+    ]
+  },
+  "currenciesAccepted": "INR",
+  "knowsAbout": [
+    "Spiritual and sacred art tattoos",
+    "Traditional tattoos",
+    "Custom tattoo design",
+    "Sketch art",
+    "Hand poke tattoos",
+    "Body piercing"
   ]
 }
 ```
@@ -3987,11 +4267,17 @@ Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM
       "@type": "ListItem",
       "position": 1,
       "name": "Home",
-      "item": "https://www.spiritualtattooart.com"
+      "item": "https://www.spiritualtattooart.com/"
     },
     {
       "@type": "ListItem",
       "position": 2,
+      "name": "Areas we serve",
+      "item": "https://www.spiritualtattooart.com/tattoo-shop-near"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
       "name": "Tattoo shop near Serenity Beach",
       "item": "https://www.spiritualtattooart.com/tattoo-shop-near/serenity-beach"
     }

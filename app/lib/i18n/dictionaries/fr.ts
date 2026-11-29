@@ -20,10 +20,7 @@ const fr: Dictionary = {
     ],
   },
 
-  hours: [
-    { label: "Lundi – Jeudi", time: "10 h – 20 h" },
-    { label: "Vendredi – Dimanche", time: "10 h – 21 h" },
-  ],
+  hours: [{ label: "Tous les jours", time: "10 h – 22 h" }],
 
   whatsapp: {
     message: "Bonjour Spiritual Tattoo Art ! Je souhaiterais une consultation gratuite.",

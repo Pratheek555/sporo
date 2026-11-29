@@ -4,7 +4,7 @@ export const goubertAvenue: AreaPage = {
   slug: "goubert-avenue",
   area: "Goubert Avenue",
   strategy:
-    "An active-routine planning page tied to Goubert Avenue, the seafront road also called Beach Road in official records. Cover movement, friction, sweat, swimming only after full healing, and route guidance without fixed walking times. Publish only the confirmed 10 am opening time.",
+    "An active-routine planning page tied to Goubert Avenue, the seafront road also called Beach Road in official records. Cover movement, friction, sweat, swimming only after full healing, and route guidance without fixed walking times. Use the confirmed daily studio hours.",
   outline: [
     "H2 What active visitors can ask at consultation",
     "H3 Hygiene first, last and in between",
@@ -150,7 +150,7 @@ This is a general guide, not a medical rule. Everyone heals differently. If you 
 
 Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
 
-The studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
+The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
 
 Table: Movement questions for the consultation
 | Your routine | What to explain | What to plan |

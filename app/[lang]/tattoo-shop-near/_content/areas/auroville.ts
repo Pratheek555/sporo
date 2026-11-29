@@ -44,14 +44,14 @@ export const auroville: AreaPage = {
     { label: "Location", value: "One studio in White Town, Puducherry" },
     { label: "Artist", value: "Mukhilan, 8+ years' experience" },
     { label: "Visits", value: "Walk-ins and appointments" },
-    { label: "Hours", value: "Mon-Thu 10 AM-8 PM; Fri-Sun 10 AM-9 PM" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `
 Auroville's official visitor information places the township in Tamil Nadu, north of Puducherry, and helps guests arrange visits and stays through its own services. Spiritual Tattoo Art Studio is separate from those services. We are not an Auroville unit, do not operate a branch there and cannot advise on access to Auroville sites. We are a tattoo studio in White Town, Puducherry, for people who choose to include a custom tattoo in their own plans.
 
 Use official Auroville information for your stay and transport choices, then contact us about the tattoo. Bring your itinerary into that conversation so we can discuss a suitable date. A session needs enough time for discussion, design and aftercare, while the days after it may call for changes to swimming, sun exposure, clothing or strenuous activities.
 
-Our opening hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. Availability and session length depend on the day and the design, so ask rather than building your itinerary around an assumed slot. The free consultation can help you decide whether the work fits this visit or deserves more time later.
+Our opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Availability and session length depend on the day and the design, so ask rather than building your itinerary around an assumed slot. The free consultation can help you decide whether the work fits this visit or deserves more time later.
 
 ## Choosing a studio for considered personal artwork
 
@@ -150,7 +150,7 @@ The destination is **Spiritual Tattoo Art Studio, No. 34, Law De Lauriston Stree
 
 Auroville's official information places it roughly 10 to 15 kilometres north of Puducherry town, but that distance is not a travel-time promise. Your starting point, transport choice and current conditions determine the trip. Check a live route for the White Town address and leave a practical margin for a consultation or appointment. Use official Auroville sources for transport and visitor questions related to Auroville itself.
 
-When you contact the tattoo studio, ask about current availability. We open 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday. Walk-ins can begin with a conversation. An appointment can help when your stay has fixed dates. Detailed work may need more planning than one message can settle.
+When you contact the tattoo studio, ask about current availability. We are open 10 am to 10 pm every day. Walk-ins can begin with a conversation. An appointment can help when your stay has fixed dates. Detailed work may need more planning than one message can settle.
 
 ## Give the idea a real conversation
 

@@ -156,7 +156,7 @@ Whether you're a local planning your first piece or a traveller who just fell in
     },
     {
       q: "What are your opening hours?",
-      a: "Monday to Thursday, 10 am to 8 pm, and Friday to Sunday, 10 am to 9 pm.",
+      a: "Every day from 10 am to 10 pm.",
     },
     {
       q: "How much does a tattoo cost?",

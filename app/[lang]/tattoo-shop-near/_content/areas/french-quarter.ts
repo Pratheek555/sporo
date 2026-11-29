@@ -158,7 +158,7 @@ Lost among the yellow walls? It happens to everyone. [Open the map](https://www.
 
 Spiritual Tattoo Art Studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
 
-The studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
+The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
 
 Table: Fit the visit around travel
 | Travel detail | Discuss before booking | Practical plan |

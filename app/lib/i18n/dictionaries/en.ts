@@ -21,10 +21,7 @@ const en = {
     ],
   },
 
-  hours: [
-    { label: "Monday – Thursday", time: "10 am – 8 pm" },
-    { label: "Friday – Sunday", time: "10 am – 9 pm" },
-  ],
+  hours: [{ label: "Every day", time: "10 am – 10 pm" }],
 
   whatsapp: {
     message: "Hi Spiritual Tattoo Art! I'd like a free consultation.",

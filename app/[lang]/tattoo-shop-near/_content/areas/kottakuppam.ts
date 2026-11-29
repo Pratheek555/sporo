@@ -43,7 +43,7 @@ export const kottakuppam: AreaPage = {
     { label: "Studio address", value: "No. 34, Law De Lauriston Street, near Central Bank of India" },
     { label: "From Kottakuppam", value: "Visit the single Puducherry location" },
     { label: "Consultation", value: "Free" },
-    { label: "Hours", value: "Mon to Thu, 10 AM to 8 PM; Fri to Sun, 10 AM to 9 PM" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `## A White Town studio for clients from Kottakuppam
 
@@ -148,7 +148,7 @@ Watch the area and how you feel. Worsening redness, heat, swelling, pain, discha
 
 The one studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
 
-Opening hours are **10 AM to 8 PM Monday through Thursday** and **10 AM to 9 PM Friday through Sunday**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
+Opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
 
 For a detailed portrait, cover up, sleeve or large custom piece, contact the studio before travelling. These projects often need more design discussion than a quick walk-in allows. The artist will tell you what your specific idea requires.
 
@@ -170,7 +170,7 @@ Walk in during opening hours, message the studio, or use the [contact page](/con
     { q: "Can I ride home after the tattoo?", a: "Discuss the placement and your transport during consultation. Plan around clothing, helmet and bag straps that may rub the area, and follow the artist's directions." },
     { q: "Can I swim on the Kottakuppam coast after tattooing?", a: "Do not swim in the sea or other shared water until the tattoo is fully healed." },
     { q: "When should I get medical help?", a: "Seek healthcare promptly for worsening redness, heat, swelling, pain, discharge, fever or other signs of infection." },
-    { q: "What are the studio hours?", a: "Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM." },
+    { q: "What are the studio hours?", a: "Every day from 10 am to 10 pm." },
   ],
   related: ["tattoo-studio", "tattoo-artist", "custom-tattoo-design", "cover-up-tattoo"],
 };

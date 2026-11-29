@@ -150,7 +150,7 @@ White Town is south-east of Lawspet, between the canal and the sea.
 
 The studio has one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
 
-Spiritual Tattoo Art Studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
+Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
 
 Table: First-tattoo decisions to make slowly
 | Decision | Ask at consultation | Avoid assuming |

@@ -62,7 +62,7 @@ export default async function ContactPage() {
       type: "ContactPage",
       crumbs: { home: dictionary.services.home, trail: [[dictionary.nav.contact, url]] },
       mainEntity: businessId,
-      image: `${site.url}/media/hero-red-art.webp`,
+      image: `${site.url}/media/hero-art.avif`,
     }),
   };
 

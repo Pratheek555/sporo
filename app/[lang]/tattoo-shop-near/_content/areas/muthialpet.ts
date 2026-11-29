@@ -43,7 +43,7 @@ export const muthialpet: AreaPage = {
     { label: "Studio", value: "No. 34, Law De Lauriston Street, near Central Bank of India" },
     { label: "Artist", value: "Mukhilan, 8+ years of experience" },
     { label: "Consultation", value: "Free" },
-    { label: "Hours", value: "Mon to Thu, 10 AM to 8 PM; Fri to Sun, 10 AM to 9 PM" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `## A tattoo appointment that fits a Muthialpet day
 
@@ -73,7 +73,7 @@ The studio maintains high sterilization standards and uses premium equipment. We
 
 ### One address and clear hours
 
-The White Town address is the only studio location. Walk-ins and appointments are welcome. Opening hours are **10 AM to 8 PM Monday through Thursday** and **10 AM to 9 PM Friday through Sunday**. An appointment is useful when you need a particular time around work, class or a family commitment. A walk-in works well when your day is flexible, though design and artist availability can vary.
+The White Town address is the only studio location. Walk-ins and appointments are welcome. Opening hours are **10 am to 10 pm every day**. An appointment is useful when you need a particular time around work, class or a family commitment. A walk-in works well when your day is flexible, though design and artist availability can vary.
 
 ## Tattoo styles for different ideas and placements
 
@@ -194,7 +194,7 @@ Mukhilan will help you test the design against the placement, simplify what need
     },
     {
       q: "What are the opening hours?",
-      a: "The studio is open Monday through Thursday from 10 AM to 8 PM, and Friday through Sunday from 10 AM to 9 PM.",
+      a: "The studio is open daily from 10 am to 10 pm.",
     },
   ],
   related: ["tattoo-studio", "tattoo-artist", "custom-tattoo-design", "forearm-tattoo"],

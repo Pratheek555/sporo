@@ -47,7 +47,7 @@ export const missionStreet: AreaPage = {
     { label: "From Mission Street", value: "A short auto ride or a longer walk" },
     { label: "Good for", value: "Names, cover-ups, first tattoos" },
     { label: "Consultation", value: "Free, honest, no pressure" },
-    { label: "Hours", value: "10 am – 8 pm (9 pm Fri – Sun)" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `
 Mission Street doesn't do quiet. Textile shops spill bright fabric onto the pavement, mobile shops blast music, sweet stalls tempt you with fresh jangiri, and somewhere a two-wheeler horn is having a conversation with another two-wheeler horn. The Immaculate Conception Cathedral watches over it all, and Nehru Street cuts across it carrying half of Puducherry's shoppers.
@@ -142,7 +142,7 @@ Mission Street sits west of the canal, and White Town sits east of it, between t
 
 Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
 
-Spiritual Tattoo Art Studio opens **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
+Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
 
 Table: Bring the right reference
 | Request | Bring | Check before approving the stencil |

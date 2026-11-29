@@ -22,7 +22,7 @@ export const promenadeBeach: AreaPage = {
   seo: {
     title: "Tattoo Shop near Promenade Beach, Pondicherry | Spiritual Tattoo Art Studio",
     description:
-      "Custom tattoo studio near Promenade Beach in White Town. Free consultations, walk-ins and appointments; open until 9 pm Friday through Sunday.",
+      "Custom tattoo studio near Promenade Beach in White Town. Free consultations, walk-ins and appointments; open daily from 10 am to 10 pm.",
     keywords: [
       "tattoo shop near Promenade Beach",
       "best tattoo studio near Promenade Beach Pondicherry",
@@ -45,7 +45,7 @@ export const promenadeBeach: AreaPage = {
     "Spiritual Tattoo Art Studio is inland from Promenade Beach on Law De Lauriston Street in White Town. The studio offers custom tattoos, a free consultation and clear planning for sun, sand and swimming.",
   facts: [
     { label: "From the Promenade", value: "Check your live route" },
-    { label: "Evenings", value: "Open till 8 pm (9 pm Fri – Sun)" },
+    { label: "Evenings", value: "10 am – 10 pm daily" },
     { label: "Consultation", value: "Free, no obligation" },
     { label: "Hygiene", value: "Extremely high sterilisation standards" },
   ],
@@ -155,7 +155,7 @@ Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [ope
 
 Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
 
-The hours are **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
+The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
 
 Table: Beach plans and a healing tattoo
 | Plan | Before the tattoo | While the skin heals |
@@ -196,7 +196,7 @@ Want a look inside first? [Visit the studio page](/studio) or [meet Mukhilan](/s
     },
     {
       q: "Can I come in during my evening walk?",
-      a: "The studio is open until 8 pm Monday to Thursday and 9 pm Friday to Sunday. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options.",
+      a: "The studio is open from 10 am to 10 pm every day. Walk-ins are welcome, subject to availability. Contact the studio before expecting a same-evening tattoo so you can discuss design time and the appointment options.",
     },
     {
       q: "Can you tattoo the Old Lighthouse or another Promenade landmark?",

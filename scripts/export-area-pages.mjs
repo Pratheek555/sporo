@@ -1,18 +1,19 @@
 import fs from "node:fs";
 import path from "node:path";
-import vm from "node:vm";
+import { createRequire } from "node:module";
 import ts from "typescript";
 
-function readModule(file) {
-  const source = fs.readFileSync(file, "utf8");
-  const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
-  const exports = {};
-  vm.runInNewContext(compiled, { exports }, { filename: file });
-  return exports;
-}
+const readModule = createRequire(import.meta.url);
+readModule.extensions[".ts"] = (module, filename) => {
+  const source = fs.readFileSync(filename, "utf8");
+  const { outputText } = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } });
+  module._compile(outputText, filename);
+};
 
 const directory = path.resolve("app/[lang]/tattoo-shop-near/_content/areas");
-const { site, businessId, localBusinessJsonLd } = readModule(path.resolve("app/lib/site.ts"));
+const { site, businessId, siteJsonLd } = readModule(path.resolve("app/lib/site.ts"));
+const { meta } = readModule(path.resolve("app/lib/i18n/dictionaries/en.ts")).default;
+const studio = siteJsonLd({ description: meta.description })["@graph"].find((node) => node["@id"] === businessId);
 const pages = fs.readdirSync(directory).filter((name) => name.endsWith(".ts") && name !== "index.ts")
   .flatMap((name) => Object.values(readModule(path.join(directory, name))));
 pages.sort((a, b) => a.slug === "white-town" ? -1 : b.slug === "white-town" ? 1 : a.area.localeCompare(b.area));
@@ -26,12 +27,13 @@ for (const page of pages) {
     "@context": "https://schema.org", "@type": "FAQPage", "@id": `${url}#faq`,
     mainEntity: page.faqs.map((faq) => ({ "@type": "Question", name: faq.q, acceptedAnswer: { "@type": "Answer", text: plain(faq.a) } })),
   };
-  const businessSchema = { ...localBusinessJsonLd(), "@id": businessId, areaServed: { "@type": "Place", name: page.area } };
+  const businessSchema = { "@context": "https://schema.org", ...studio, areaServed: { "@type": "Place", name: page.area } };
   const breadcrumbSchema = {
     "@context": "https://schema.org", "@type": "BreadcrumbList", "@id": `${url}#breadcrumb`,
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: site.url },
-      { "@type": "ListItem", position: 2, name: `Tattoo shop near ${page.area}`, item: url },
+      { "@type": "ListItem", position: 1, name: "Home", item: `${site.url}/` },
+      { "@type": "ListItem", position: 2, name: "Areas we serve", item: `${site.url}/tattoo-shop-near` },
+      { "@type": "ListItem", position: 3, name: `Tattoo shop near ${page.area}`, item: url },
     ],
   };
   sections.push(

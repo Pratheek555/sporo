@@ -11,7 +11,7 @@ Checked on 22 October 2026.
 The user supplied the studio facts used across these drafts:
 
 - Spiritual Tattoo Art Studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
-- Hours are 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday.
+- Hours are 10 am to 10 pm every day.
 - Walk-ins and appointments are welcome.
 - The consultation is free, friendly and comfortable.
 - The studio is art-centric and makes custom work.

@@ -43,14 +43,14 @@ export const reddiarpalayam: AreaPage = {
     { label: "Studio", value: "No. 34, Law De Lauriston Street, White Town" },
     { label: "Landmark", value: "Near Central Bank of India" },
     { label: "Consultation", value: "Free" },
-    { label: "Hours", value: "Mon-Thu 10 AM-8 PM; Fri-Sun 10 AM-9 PM" },
+    { label: "Hours", value: "10 am – 10 pm daily" },
   ],
   body: `
 Life around Reddiarpalayam rarely leaves a whole day empty. Work, errands and family plans often run along Villianur Main Road and the streets around it. A tattoo deserves its own space within that routine. Give yourself time to discuss the artwork, check the placement and return in clothing that will not rub the fresh tattoo.
 
 Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
 
-For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We open from **10 am to 8 pm Monday through Thursday** and **10 am to 9 pm Friday through Sunday**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
+For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We are open from **10 am to 10 pm every day**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
 
 ## Choosing a tattoo studio when you live in Reddiarpalayam
 
@@ -111,7 +111,7 @@ A little planning keeps your appointment from competing with the rest of your da
 - **Plan for the real session.** Do not promise a return time based on another person's tattoo. Detail, placement and changes to the drawing can affect the schedule. Ask what can be confirmed once your design is understood.
 - **Think about the next few days.** A fresh tattoo may affect fitted uniforms, safety gear, outdoor work, exercise and chores that cause rubbing or heavy sweating. Mention those conditions during the consultation.
 
-If weekdays are crowded, the Friday through Sunday closing time is 9 pm rather than 8 pm. That extra opening hour does not guarantee a same-day session. Contact the studio to ask about availability, especially for detailed custom work. Walk-ins remain welcome during opening hours.
+If weekdays are crowded, you can also visit in the evening. We’re open until 10 pm every day. Contact the studio to ask about availability, especially for detailed custom work. Walk-ins remain welcome during opening hours.
 
 ## Coastal Puducherry aftercare
 
@@ -151,7 +151,7 @@ Visit Spiritual Tattoo Art Studio at our one White Town address, walk in during 
     },
     {
       q: "Can I visit after work without an appointment?",
-      a: "Walk-ins are welcome. The studio is open 10 am to 8 pm Monday through Thursday and 10 am to 9 pm Friday through Sunday. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion.",
+      a: "Walk-ins are welcome. The studio is open 10 am to 10 pm every day. Walk-in capacity varies, so ask about current availability if your schedule is tight or your design needs a longer discussion.",
     },
     {
       q: "How long does the trip from Reddiarpalayam take?",

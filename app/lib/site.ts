@@ -30,18 +30,9 @@ export const site = {
   },
   hours: [
     {
-      label: "Monday – Thursday",
-      time: "10 am – 8 pm",
-      days: ["Monday", "Tuesday", "Wednesday", "Thursday"],
+      days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       opens: "10:00",
-      closes: "20:00",
-    },
-    {
-      label: "Friday – Sunday",
-      time: "10 am – 9 pm",
-      days: ["Friday", "Saturday", "Sunday"],
-      opens: "10:00",
-      closes: "21:00",
+      closes: "22:00",
     },
   ],
 } as const;

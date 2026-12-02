@@ -64,21 +64,34 @@ console.log(`French dictionary, ${services.length} services, ${Object.keys(areas
 
 const base = process.argv[2];
 if (base) {
-  const routes = ["/", "/contact", "/studio", "/services", ...Object.keys(articles).map((slug) => `/services/${slug}`), ...Object.keys(areas).map((slug) => `/tattoo-shop-near/${slug}`)];
+  const routes = ["/", "/about-us", "/contact", "/studio", "/services", "/tattoo-shop-near", ...Object.keys(articles).map((slug) => `/services/${slug}`), ...Object.keys(areas).map((slug) => `/tattoo-shop-near/${slug}`)];
   for (const lang of ["en", "fr"]) {
     for (const route of routes) {
       const localized = localePath(lang, route);
       const response = await fetch(new URL(localized, base));
       assert.equal(response.status, 200, `${localized}: HTTP 200`);
       const html = await response.text();
+      const markup = html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/g, "");
+      assert(markup.includes(site.address), `${localized}: visible studio address`);
+      assert(!html.includes("{studioAddress}") && !html.includes("{studioDirections}"), `${localized}: studio details resolved`);
+      const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+        .flatMap((match) => JSON.parse(match[1])["@graph"]);
+      const studio = nodes.find((node) => node["@id"] === businessId && node.address);
+      assert.equal([
+        studio?.address.streetAddress, studio?.address.addressLocality, studio?.address.postalCode,
+      ].join(", "), site.address, `${localized}: business schema address`);
       if (route === "/" || route === "/services") {
         const directory = html.match(/<section id="service-directory"[\s\S]*?<\/section>/)?.[0];
         assert(directory, `${localized}: service directory`);
         for (const { slug } of services) {
           assert(directory.includes(`href="${localePath(lang, `/services/${slug}`)}"`), `${localized}: directory link for ${slug}`);
         }
+        const nav = markup.match(/<header class="landing-nav[^"]*">[\s\S]*?<\/header>/)?.[0];
+        assert(nav, `${localized}: navigation menu`);
+        for (const target of ["/services/tattoos", "/services/piercings", "/services#service-directory"]) {
+          assert.equal(nav.split(`href="${localePath(lang, target)}"`).length - 1, 2, `${localized}: desktop and mobile links to ${target}`);
+        }
         for (const category of ["tattoos", "piercings"]) {
-          assert(html.includes(`href="${localePath(lang, `/services#${category}`)}"`), `${localized}: navigation link for ${category}`);
           assert(directory.includes(`id="${category}"`), `${localized}: directory target for ${category}`);
         }
       }
@@ -87,23 +100,28 @@ if (base) {
       assert(canonical, `${localized}: canonical metadata`);
       assert.equal(new URL(canonical[1]).pathname, localized, `${localized}: localized canonical`);
       if (route.startsWith("/services")) {
-        const nodes = [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
-          .flatMap((match) => JSON.parse(match[1])["@graph"]);
         const url = `${site.url}${localized}`;
-        const studio = nodes.find((node) => node["@id"] === businessId);
         const page = nodes.find((node) => node["@id"] === `${url}#webpage`);
         const trail = nodes.find((node) => node["@id"] === page?.breadcrumb?.["@id"]);
         assert.equal(studio?.["@type"], "TattooParlor", `${localized}: studio type`);
         assert.equal(page?.about?.["@id"], businessId, `${localized}: studio reference`);
         assert.equal(trail?.itemListElement.at(-1)?.item, url, `${localized}: breadcrumb destination`);
-        if (route === "/services") {
+        if (["/services", "/services/tattoos", "/services/piercings"].includes(route)) {
           assert.equal(page["@type"], "CollectionPage");
           const list = nodes.find((node) => node["@id"] === page.mainEntity["@id"]);
           const { tattoo, piercing } = getServiceGroups(lang);
+          const expected = route === "/services" ? [...tattoo, ...piercing]
+            : (route === "/services/tattoos" ? tattoo : piercing).filter(({ slug }) => route !== `/services/${slug}`);
+          if (route !== "/services") {
+            const section = markup.match(/<section id="category-services"[\s\S]*?<\/section>/)?.[0];
+            assert(section, `${localized}: category list in main content`);
+            const links = [...section.matchAll(/href="((?:\/fr)?\/services\/[^"]+)"/g)].map((match) => match[1]);
+            assert.deepEqual(links, expected.map(({ slug }) => localePath(lang, `/services/${slug}`)));
+          }
           assert.equal(list?.["@type"], "ItemList");
-          assert.equal(list?.numberOfItems, services.length);
+          assert.equal(list?.numberOfItems, expected.length);
           assert.deepEqual(list.itemListElement.map(({ item }) => item.url),
-            [...tattoo, ...piercing].map(({ slug }) => `${site.url}${localePath(lang, `/services/${slug}`)}`));
+            expected.map(({ slug }) => `${site.url}${localePath(lang, `/services/${slug}`)}`));
         } else {
           const service = nodes.find((node) => node["@type"] === "Service");
           const slug = route.split("/").at(-1);

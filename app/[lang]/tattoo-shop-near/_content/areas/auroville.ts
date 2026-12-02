@@ -31,7 +31,7 @@ export const auroville: AreaPage = {
       "Mukhilan reviewing a personal tattoo sketch across the White Town consultation desk",
       "Custom botanical tattoo concept arranged beside a Puducherry travel notebook",
       "Fine line personal symbol drawn on white paper beside botanical references",
-      "Mukhilan drawing original tattoo artwork at No. 34 Law De Lauriston Street",
+      "Mukhilan drawing original tattoo artwork at {studioAddress}",
       "Loose cotton sleeve protecting a healing forearm tattoo from coastal sunlight",
       "Exterior of the White Town tattoo studio near Central Bank of India in Puducherry",
     ],
@@ -39,7 +39,7 @@ export const auroville: AreaPage = {
   h1: { lead: "Tattoo shop near", accent: "Auroville" },
   kicker: "Personal artwork at our independent studio in White Town, Puducherry.",
   lede:
-    "A stay in or around Auroville can give you time to think about the experiences, people and ideas you want to carry forward. If that thought becomes a tattoo, plan it as personal artwork rather than a rushed souvenir. Spiritual Tattoo Art Studio is an independent studio with no official connection to Auroville. Our only location is at No. 34 Law De Lauriston Street near Central Bank of India in White Town, Puducherry 605001. Mukhilan has more than eight years of tattooing experience, has made art since childhood and brings international experience to custom design conversations with visitors from different backgrounds.",
+    "A stay in or around Auroville can give you time to think about the experiences, people and ideas you want to carry forward. If that thought becomes a tattoo, plan it as personal artwork rather than a rushed souvenir. Spiritual Tattoo Art Studio is an independent studio with no official connection to Auroville. Our only location is at {studioAddress}. Mukhilan has more than eight years of tattooing experience, has made art since childhood and brings international experience to custom design conversations with visitors from different backgrounds.",
   facts: [
     { label: "Location", value: "One studio in White Town, Puducherry" },
     { label: "Artist", value: "Mukhilan, 8+ years' experience" },
@@ -146,7 +146,7 @@ Healing does not follow your checkout date. If a planned activity conflicts with
 
 ## Visiting the single White Town studio
 
-The destination is **Spiritual Tattoo Art Studio, No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. This is the only studio location. It is not in Auroville, and the business has no official Auroville connection.
+The destination is **Spiritual Tattoo Art Studio, {studioAddress}**. This is the only studio location. It is not in Auroville, and the business has no official Auroville connection.
 
 Auroville's official information places it roughly 10 to 15 kilometres north of Puducherry town, but that distance is not a travel-time promise. Your starting point, transport choice and current conditions determine the trip. Check a live route for the White Town address and leave a practical margin for a consultation or appointment. Use official Auroville sources for transport and visitor questions related to Auroville itself.
 
@@ -162,7 +162,7 @@ Walk in at the White Town studio, [contact us](/contact) about an appointment, o
   faqs: [
     {
       q: "Is Spiritual Tattoo Art Studio located in Auroville?",
-      a: "No. The studio's only location is No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. There is no Auroville branch, and the independent studio has no official connection to Auroville.",
+      a: "No. The studio's only location is {studioAddress}. There is no Auroville branch, and the independent studio has no official connection to Auroville.",
     },
     {
       q: "Can the studio arrange my Auroville visit or Matrimandir access?",

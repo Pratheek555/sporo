@@ -1,3 +1,4 @@
+import { withStudioDetails } from "../../../services/_content/studio-details";
 import type { AreaPage } from "../types";
 import { whiteTown } from "./white-town";
 import { frenchQuarter } from "./french-quarter";
@@ -24,7 +25,7 @@ export const areas: Record<string, AreaPage> = Object.fromEntries(
     kottakuppam,
     reddiarpalayam,
     auroville,
-  ].map((page) => [page.slug, page]),
+  ].map((page) => [page.slug, withStudioDetails(page)]),
 );
 
 export const areaHref = (slug: string) => `/tattoo-shop-near/${slug}`;

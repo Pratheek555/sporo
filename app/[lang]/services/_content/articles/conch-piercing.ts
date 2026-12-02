@@ -158,7 +158,7 @@ The conch is the natural centrepiece of a curated ear. Lobes stack below it, a h
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying up the coast and looking for the best piercing shop near Serenity Beach, ride south down the ECR into the French Quarter. We're also a short walk from the Promenade, and easy to reach from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
+We're at {studioAddress}. If you're staying up the coast and looking for the best piercing shop near Serenity Beach, ride south down the ECR into the French Quarter. We're also a short walk from the Promenade, and easy to reach from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
 
 ## Ready for a statement ear?
 

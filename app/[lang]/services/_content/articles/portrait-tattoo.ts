@@ -141,7 +141,7 @@ If you're travelling soon after your session, plan ahead. Take clear photos of t
 
 ## Visit us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town, Puducherry. It's a short walk from the Promenade. Locals from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam reach us easily, and visitors staying in Auroville, Kottakuppam or along the ECR can ride straight down into town.
+Spiritual Tattoo Art Studio is at {studioAddress}. It's a short walk from the Promenade. Locals from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam reach us easily, and visitors staying in Auroville, Kottakuppam or along the ECR can ride straight down into town.
 
 ## Bring their photo, and their story
 

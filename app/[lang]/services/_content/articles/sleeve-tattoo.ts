@@ -143,7 +143,7 @@ A well-planned sleeve ages as a whole. Strong contrast keeps the main shapes rea
 
 ## Find the studio
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. It's a short walk from the Promenade and easy to reach from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam. From Auroville, Kottakuppam and the ECR, head south into the French Quarter.
+We're at {studioAddress}. It's a short walk from the Promenade and easy to reach from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam. From Auroville, Kottakuppam and the ECR, head south into the French Quarter.
 
 ## Let's plan your sleeve
 

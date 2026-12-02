@@ -38,9 +38,9 @@ export const kottakuppam: AreaPage = {
   h1: { lead: "Tattoo shop near", accent: "Kottakuppam." },
   kicker: "Cross into Puducherry for one studio, one artist and a custom plan.",
   lede:
-    "Kottakuppam is in Tamil Nadu, and our studio is across the boundary in White Town, Puducherry. We do not have a Kottakuppam branch. Visit Mukhilan at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001 for custom tattoo art, a free consultation, walk-ins or appointments.",
+    "Kottakuppam is in Tamil Nadu, and our studio is across the boundary in White Town, Puducherry. We do not have a Kottakuppam branch. Visit Mukhilan at {studioAddress} for custom tattoo art, a free consultation, walk-ins or appointments.",
   facts: [
-    { label: "Studio address", value: "No. 34, Law De Lauriston Street, near Central Bank of India" },
+    { label: "Studio address", value: "{studioAddress}" },
     { label: "From Kottakuppam", value: "Visit the single Puducherry location" },
     { label: "Consultation", value: "Free" },
     { label: "Hours", value: "10 am – 10 pm daily" },
@@ -49,7 +49,7 @@ export const kottakuppam: AreaPage = {
 
 Kottakuppam is a municipality in Viluppuram district, Tamil Nadu, beside the Union Territory of Puducherry. The boundary matters when you search for a nearby tattoo shop. Our studio is not a Kottakuppam or Tamil Nadu branch. It has one address in White Town, Puducherry.
 
-That single location is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Kottakuppam residents who already travel into Puducherry for work, education, appointments or shopping can plan a consultation around the same kind of day. Allow room for traffic, the conversation and your return journey. Check a current map or transport service before leaving.
+That single location is **{studioAddress}**. Kottakuppam residents who already travel into Puducherry for work, education, appointments or shopping can plan a consultation around the same kind of day. Allow room for traffic, the conversation and your return journey. Check a current map or transport service before leaving.
 
 You can begin with a free consultation. This gives you time to explain the idea, meet Mukhilan and understand what the design may require before choosing a tattoo date.
 
@@ -146,7 +146,7 @@ Watch the area and how you feel. Worsening redness, heat, swelling, pain, discha
 
 ## Address, hours and appointment choices
 
-The one studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
+The one studio address is **{studioAddress}**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
 
 Opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
 
@@ -161,7 +161,7 @@ Bring the real idea rather than a polished pitch. Tell Mukhilan what the tattoo 
 Walk in during opening hours, message the studio, or use the [contact page](/contact). Learn more about [Mukhilan's work](/services/tattoo-artist) or what to expect at the [White Town tattoo studio](/services/tattoo-studio). One clear trip for planning is better than a rushed tattoo based on a search result.`,
   faqTitle: { lead: "From Kottakuppam to White Town,", accent: "what to know." },
   faqs: [
-    { q: "Do you have a tattoo shop in Kottakuppam?", a: "No. We have one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001." },
+    { q: "Do you have a tattoo shop in Kottakuppam?", a: "No. We have one studio at {studioAddress}." },
     { q: "Is Kottakuppam part of Puducherry?", a: "No. Kottakuppam is a municipality in Viluppuram district, Tamil Nadu, near the Union Territory of Puducherry." },
     { q: "Can Kottakuppam clients book a consultation first?", a: "Yes. The consultation is free and can cover design direction, placement and scheduling before you commit to a tattoo date." },
     { q: "Are walk-ins accepted?", a: "Yes, subject to availability during opening hours. Book when you need a specific time or have a detailed custom project." },

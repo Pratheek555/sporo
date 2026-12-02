@@ -166,7 +166,7 @@ If your septum feels heavy, sore or sits awkwardly at any point, even months lat
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're looking for the best piercing shop in White Town, you're likely within walking distance already. We're a short stroll from the Promenade, a quick ride from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and easy to reach from Auroville and the ECR.
+We're at {studioAddress}. If you're looking for the best piercing shop in White Town, you're likely within walking distance already. We're a short stroll from the Promenade, a quick ride from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and easy to reach from Auroville and the ECR.
 
 ## Ready to find your sweet spot?
 

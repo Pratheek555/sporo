@@ -54,7 +54,7 @@ Mission Street doesn't do quiet. Textile shops spill bright fabric onto the pave
 
 If you live, work or shop around Mission Street, the White Town address may fit into a town-centre visit. This page explains the studio's one location and the decisions to make before booking.
 
-Usually because the tattoo matters. A parent's name, a child's birth date, a symbol of faith, or the cover-up of something you got years ago and regret every time you roll your sleeves up. When it matters, you want an artist who listens and a studio that's spotless. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, White Town.** It's our only studio, with no branch on Mission Street or anywhere else, where consultations and tattoo appointments take place.
+Usually because the tattoo matters. A parent's name, a child's birth date, a symbol of faith, or the cover-up of something you got years ago and regret every time you roll your sleeves up. When it matters, you want an artist who listens and a studio that's spotless. **Spiritual Tattoo Art Studio is at {studioAddress}.** It's our only studio, with no branch on Mission Street or anywhere else, where consultations and tattoo appointments take place.
 
 ## What to consider before crossing the canal
 
@@ -131,16 +131,16 @@ If you notice spreading redness, fever or increasing pain, see a doctor promptly
 
 Mission Street sits west of the canal, and White Town sits east of it, between the canal and the sea. Getting from one to the other is simple.
 
-- **On foot:** use live directions from your part of Mission Street to No. 34, Law De Lauriston Street. Your starting shop, crossings and the current route determine the walk. Allow time for the consultation as well as the journey.
+- **On foot:** use live directions from your part of Mission Street to {studioAddress}. Your starting shop, crossings and the current route determine the walk. Allow time for the consultation as well as the journey.
 - **By auto:** a short ride. Tell the driver "Law De Lauriston Street, near Central Bank of India, White Town."
 - **By two-wheeler:** follow the one-way signs into White Town and park in a side street.
 - **From the Goubert Market side:** the same route works; head east towards the sea and cross the canal.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for live directions, or call us and we'll guide you in.
+[Open the map]({studioDirections}) for live directions, or call us and we'll guide you in.
 
 ## Turn an errand-day idea into a considered design
 
-Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
+Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **{studioAddress}**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
 
 Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
 
@@ -171,7 +171,7 @@ Want a look first? [Step inside the studio](/studio) or [read about Mukhilan](/s
   faqs: [
     {
       q: "How do I get from Mission Street to the studio?",
-      a: "Use current directions from your starting point on Mission Street to No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio.",
+      a: "Use current directions from your starting point on Mission Street to {studioAddress}. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio.",
     },
     {
       q: "Can I get a small tattoo during my lunch break?",

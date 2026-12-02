@@ -112,7 +112,6 @@ const en = {
 
   location: {
     label: "{FIND THE STUDIO}",
-    address: ["34 Law De Lauriston Street", "Near Central Bank of India, 605001"],
     callAria: "Call {name} at {phone}",
     call: "Call ↗",
     maps: "Open in Google Maps",
@@ -164,7 +163,6 @@ const en = {
     emailLabel: "Prefer a letter?",
     visitLabel: "{COME FIND US}",
     visitTitle: ["Visit", "the studio."],
-    landmark: "Near Central Bank of India",
     directions: "Get directions",
     hoursTitle: "Operating hours",
     walkIns: "Walk-ins are welcome. For larger pieces, message us first so we can set aside enough time.",

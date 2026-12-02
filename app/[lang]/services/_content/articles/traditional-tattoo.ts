@@ -165,7 +165,7 @@ Traditional pieces are a popular travel souvenir. If you're leaving Pondicherry 
 
 ## Find us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying by the sea and looking for the best tattoo shop near Promenade Beach, it's a short walk through the French Quarter. We're also easy to reach from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and from Auroville and the ECR down the coast.
+We're at {studioAddress}. If you're staying by the sea and looking for the best tattoo shop near Promenade Beach, it's a short walk through the French Quarter. We're also easy to reach from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and from Auroville and the ECR down the coast.
 
 ## Let's make something that holds
 

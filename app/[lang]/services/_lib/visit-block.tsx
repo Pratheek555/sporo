@@ -19,11 +19,7 @@ export default async function VisitBlock({ topic }: { topic?: string }) {
       <div className={styles.visitInfo}>
         <span className={styles.eyebrow}>{t.label}</span>
         <h2 id="visit-block-title">{t.title[0]}<br /><span>{t.title[1]}</span></h2>
-        <address>
-          {site.address.street}<br />
-          {site.address.locality}, {site.address.city} {site.address.postalCode}<br />
-          <small>{dictionary.contact.landmark}</small>
-        </address>
+        <address>{site.address}</address>
         <a className={styles.lineLink} href={site.directionsUrl} target="_blank" rel="noreferrer">
           {t.directions} <span aria-hidden="true">↗</span>
         </a>

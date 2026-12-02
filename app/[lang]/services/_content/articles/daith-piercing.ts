@@ -157,7 +157,7 @@ Once healed, a daith is one of the easiest cartilage piercings to live with. It'
 
 ## Finding us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying in Auroville and searching for the best piercing shop near Auroville, it's an easy ride down the ECR into the French Quarter. We're a short walk from the Promenade, and easy to reach from Lawspet, Muthialpet, Reddiarpalayam, Kottakuppam and Ariyankuppam.
+Spiritual Tattoo Art Studio is at {studioAddress}. If you're staying in Auroville and searching for the best piercing shop near Auroville, it's an easy ride down the ECR into the French Quarter. We're a short walk from the Promenade, and easy to reach from Lawspet, Muthialpet, Reddiarpalayam, Kottakuppam and Ariyankuppam.
 
 ## Ready for a daith?
 

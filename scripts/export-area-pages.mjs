@@ -14,8 +14,7 @@ const directory = path.resolve("app/[lang]/tattoo-shop-near/_content/areas");
 const { site, businessId, siteJsonLd } = readModule(path.resolve("app/lib/site.ts"));
 const { meta } = readModule(path.resolve("app/lib/i18n/dictionaries/en.ts")).default;
 const studio = siteJsonLd({ description: meta.description })["@graph"].find((node) => node["@id"] === businessId);
-const pages = fs.readdirSync(directory).filter((name) => name.endsWith(".ts") && name !== "index.ts")
-  .flatMap((name) => Object.values(readModule(path.join(directory, name))));
+const pages = Object.values(readModule(path.join(directory, "index.ts")).areas);
 pages.sort((a, b) => a.slug === "white-town" ? -1 : b.slug === "white-town" ? 1 : a.area.localeCompare(b.area));
 const plain = (text) => text.replace(/\*\*([^*]+)\*\*/g, "$1").replace(/\*([^*]+)\*/g, "$1").replace(/\[([^\]]+)\]\([^)]*\)/g, "$1");
 const code = (data) => `\`\`\`json\n${JSON.stringify(data, null, 2)}\n\`\`\``;

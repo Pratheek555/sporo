@@ -171,7 +171,7 @@ Whatever the words, the same rules apply: check them carefully, size them genero
 
 ## Visit us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying by the sea and looking for the best tattoo shop near Promenade Beach, we're a short walk away. Locals from Mission Street, Lawspet and Muthialpet are a quick ride from us, and Auroville and ECR visitors can head straight down into town.
+We're at {studioAddress}. If you're staying by the sea and looking for the best tattoo shop near Promenade Beach, we're a short walk away. Locals from Mission Street, Lawspet and Muthialpet are a quick ride from us, and Auroville and ECR visitors can head straight down into town.
 
 ## Let's write it right
 

@@ -167,7 +167,7 @@ Minimalist tattoos are usually among the more affordable pieces we do, but we st
 
 ## Where to find us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town, Puducherry. If you're staying out in Auroville or along the ECR and looking for the best tattoo shop near Auroville, it's an easy ride down into town. A minimalist piece and a long lunch in the French Quarter make a pretty great day. Locals from Lawspet, Muthialpet and Reddiarpalayam are a short ride away.
+Spiritual Tattoo Art Studio is at {studioAddress}. If you're staying out in Auroville or along the ECR and looking for the best tattoo shop near Auroville, it's an easy ride down into town. A minimalist piece and a long lunch in the French Quarter make a pretty great day. Locals from Lawspet, Muthialpet and Reddiarpalayam are a short ride away.
 
 ## Keep it simple, make it count
 

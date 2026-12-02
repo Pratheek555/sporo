@@ -54,7 +54,7 @@ export const goubertAvenue: AreaPage = {
 
 You may have an idea that relates to movement, a personal milestone or simply an image you enjoy. Bring the reason behind it to the consultation. The artwork does not have to describe a sport or the seafront to belong to your own routine.
 
-Spiritual Tattoo Art Studio is an art-centred studio at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town**. It is our only location. Use current directions from the avenue and ask about appointment availability. After a morning workout, allow time to rest, eat and arrive clean before the consultation.
+Spiritual Tattoo Art Studio is an art-centred studio at **{studioAddress}**. It is our only location. Use current directions from the avenue and ask about appointment availability. After a morning workout, allow time to rest, eat and arrive clean before the consultation.
 
 ## What active visitors can ask at consultation
 
@@ -137,18 +137,18 @@ This is a general guide, not a medical rule. Everyone heals differently. If you 
 
 ## From the seafront to our door
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
-- **On foot from Goubert Avenue:** use walking directions inland from the seafront to No. 34, Law De Lauriston Street.
+- **The address:** {studioAddress}.
+- **On foot from Goubert Avenue:** use walking directions inland from the seafront to {studioAddress}.
 - **From the Gandhi statue end:** head inland through White Town; Central Bank of India is your landmark.
 - **From the Old Lighthouse or the War Memorial:** use live directions inland to the full studio address rather than assuming a set walking time.
 - **Before setting off:** check current seafront access and route directions. Walking and vehicle routes can differ when traffic arrangements change.
 - **By two-wheeler:** use the side streets, follow the one-way signs and park considerately.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for the quickest route from wherever you finished your loop.
+[Open the map]({studioDirections}) for the quickest route from wherever you finished your loop.
 
 ## Schedule the session around movement and recovery
 
-Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
+Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **{studioAddress}**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
 
 The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
 
@@ -195,7 +195,7 @@ Prefer to look around first? [See inside the studio](/studio) or [meet Mukhilan]
     },
     {
       q: "Is the studio walkable from Goubert Avenue?",
-      a: "Our only studio is inland from Goubert Avenue at No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Check walking directions from your position on the avenue before setting off.",
+      a: "Our only studio is inland from Goubert Avenue at {studioAddress}. Check walking directions from your position on the avenue before setting off.",
     },
     {
       q: "Can I come in early, straight after my morning walk?",

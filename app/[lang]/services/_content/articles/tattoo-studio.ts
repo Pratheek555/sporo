@@ -129,7 +129,7 @@ Everyone heals a little differently. If something looks or feels wrong, message 
 
 ## Finding us from around Pondicherry
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. That makes us a short walk from the Promenade and Beach Road, and an easy ride from the rest of Puducherry.
+We're at {studioAddress}. That makes us a short walk from the Promenade and Beach Road, and an easy ride from the rest of Puducherry.
 
 - **From the French Quarter and Promenade Beach:** a few minutes' walk through the heritage lanes. If you're searching for the best tattoo shop near Promenade Beach, you're practically here.
 - **From Mission Street and the town centre:** a quick walk or auto ride east towards the sea.
@@ -172,7 +172,7 @@ Whether you're a local planning your first piece or a traveller who just fell in
     },
     {
       q: "Where exactly is the studio?",
-      a: "No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. It's a short walk from the Promenade.",
+      a: "{studioAddress}. It's a short walk from the Promenade.",
     },
   ],
   related: ["custom-tattoo-design", "tattoo-artist", "fine-line-tattoo", "cover-up-tattoo"],

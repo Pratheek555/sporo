@@ -162,7 +162,7 @@ Many clients get tattooed in Pondicherry and head home a day or two later. That'
 
 ## Where to find us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town, Puducherry. Many people searching for the best tattoo shop in White Town are already within walking distance. From Mission Street, Muthialpet, Lawspet or Reddiarpalayam it's a short ride. From Auroville and the ECR, head south into the French Quarter.
+We're at {studioAddress}. Many people searching for the best tattoo shop in White Town are already within walking distance. From Mission Street, Muthialpet, Lawspet or Reddiarpalayam it's a short ride. From Auroville and the ECR, head south into the French Quarter.
 
 ## Let's shade something beautiful
 

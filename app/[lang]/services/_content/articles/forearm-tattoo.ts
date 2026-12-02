@@ -163,7 +163,7 @@ Flying home soon? Wear a loose long-sleeved shirt on the flight to protect the t
 
 ## Find us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you live inland and are searching for the best tattoo shop near Lawspet, it's a straightforward ride into the French Quarter, as it is from Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors staying near the Promenade can walk over, and Auroville and ECR travellers can ride straight down into town.
+We're at {studioAddress}. If you live inland and are searching for the best tattoo shop near Lawspet, it's a straightforward ride into the French Quarter, as it is from Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors staying near the Promenade can walk over, and Auroville and ECR travellers can ride straight down into town.
 
 ## Let's design your everyday tattoo
 

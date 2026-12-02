@@ -146,7 +146,7 @@ Small bumps near a nose piercing are common and usually caused by irritation: kn
 
 ## Finding us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying in Auroville and looking for the best piercing shop near Auroville, it's a straightforward ride down the ECR into the French Quarter. We're also a short walk from the Promenade, and an easy ride from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
+Spiritual Tattoo Art Studio is at {studioAddress}. If you're staying in Auroville and looking for the best piercing shop near Auroville, it's a straightforward ride down the ECR into the French Quarter. We're also a short walk from the Promenade, and an easy ride from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
 
 ## Ready to sparkle?
 

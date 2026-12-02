@@ -38,7 +38,7 @@ export const serenityBeach: AreaPage = {
   h1: { lead: "Tattoo shop near", accent: "Serenity Beach." },
   kicker: "Surf first. Tattoo after. Give the skin time to heal.",
   lede:
-    "A Serenity Beach visit can inspire a tattoo, but fresh ink and a beach schedule do not work well together. Swim, surf and spend your time in the sun before the appointment. Then visit our only studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001 for a free consultation or booked session with Mukhilan.",
+    "A Serenity Beach visit can inspire a tattoo, but fresh ink and a beach schedule do not work well together. Swim, surf and spend your time in the sun before the appointment. Then visit our only studio at {studioAddress} for a free consultation or booked session with Mukhilan.",
   facts: [
     { label: "Location", value: "One studio in White Town, Puducherry" },
     { label: "Artist", value: "Mukhilan, 8+ years of experience" },
@@ -51,7 +51,7 @@ Serenity Beach draws people for the coast, the surf and time outdoors. Those are
 
 The simplest plan is to finish your swimming and surfing before the tattoo appointment. Schedule the tattoo near the end of the coastal part of your stay, with enough quiet time afterward to follow the artist's instructions. If your next days still include lessons, long sessions in the water or sunbathing, keep the idea and move the tattoo date.
 
-Our studio is not on Serenity Beach. We have one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. You can walk in during opening hours or arrange an appointment. The consultation is free.
+Our studio is not on Serenity Beach. We have one location at **{studioAddress}**. You can walk in during opening hours or arrange an appointment. The consultation is free.
 
 ## Why Serenity Beach visitors choose the White Town studio
 
@@ -146,7 +146,7 @@ Watch for worsening redness, heat, swelling, pain, discharge or fever. Seek heal
 
 ## Visiting the single White Town location
 
-Use the full address when planning the visit: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
+Use the full address when planning the visit: **{studioAddress}**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
 
 The studio is open from **10 am to 10 pm every day**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
 
@@ -159,7 +159,7 @@ Finish the swim. Let the sunburn risk pass. Bring the photograph, sketch or stor
 Walk in, message the studio, or use the [contact page](/contact) to book. You can also learn more about [Mukhilan](/services/tattoo-artist) and the [tattoo studio](/services/tattoo-studio) before you visit. The best souvenir from Serenity Beach is one you had time to design and time to heal.`,
   faqTitle: { lead: "Serenity Beach and fresh ink,", accent: "planned properly." },
   faqs: [
-    { q: "Is the tattoo studio at Serenity Beach?", a: "No. There is one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001." },
+    { q: "Is the tattoo studio at Serenity Beach?", a: "No. There is one studio at {studioAddress}." },
     { q: "Should I get tattooed before surfing?", a: "Plan surfing and swimming before the tattoo. Afterward, stay out of the sea and other shared water until the tattoo is fully healed." },
     { q: "Can I visit for only a consultation?", a: "Yes. The consultation is free. Bring the idea and your trip schedule, then decide on a suitable tattoo date." },
     { q: "Do you accept walk-ins from Serenity Beach?", a: "Yes. Walk-ins are welcome during opening hours, subject to availability. An appointment is better when your trip has a fixed schedule." },

@@ -166,7 +166,7 @@ Plenty of our piercing clients are visitors, so here's the short version for any
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying by the sea and searching for the best piercing shop near Promenade Beach, you're a short walk through the French Quarter's heritage lanes. Locals come in from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors from Auroville and the ECR stretch can ride straight down into town.
+We're at {studioAddress}. If you're staying by the sea and searching for the best piercing shop near Promenade Beach, you're a short walk through the French Quarter's heritage lanes. Locals come in from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors from Auroville and the ECR stretch can ride straight down into town.
 
 ## Ready for something new?
 

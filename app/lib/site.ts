@@ -4,6 +4,16 @@
 
 import { localeMeta, localePath, locales, type Locale } from "./i18n/config";
 
+const postalAddress = {
+  streetAddress: "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+  addressLocality: "Puducherry",
+  addressRegion: "Puducherry",
+  postalCode: "605001",
+  addressCountry: "IN",
+} as const;
+
+const address = [postalAddress.streetAddress, postalAddress.addressLocality, postalAddress.postalCode].join(", ");
+
 export const site = {
   name: "Spiritual Tattoo Art Studio",
   shortName: "Spiritual Tattoo Art",
@@ -17,17 +27,8 @@ export const site = {
   instagramUrl: "https://www.instagram.com/spiritualart3/",
   // Google Maps share link for the studio's Business Profile (from spiritualart3.com).
   googleMapsUrl: "https://maps.app.goo.gl/qH8T8PGZXNAxRiDe8",
-  directionsUrl:
-    "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001",
-  address: {
-    street: "No. 34, Law De Lauriston Street",
-    landmark: "Near Central Bank of India",
-    locality: "White Town",
-    city: "Puducherry",
-    region: "Puducherry",
-    postalCode: "605001",
-    country: "IN",
-  },
+  address,
+  directionsUrl: `https://www.google.com/maps?q=${encodeURIComponent(address)}`,
   hours: [
     {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
@@ -92,11 +93,7 @@ export function siteJsonLd({ description }: SchemaOptions) {
         founder: { "@id": founderId },
         address: {
           "@type": "PostalAddress",
-          streetAddress: `${site.address.street}, ${site.address.landmark}`,
-          addressLocality: `${site.address.locality}, ${site.address.city}`,
-          addressRegion: site.address.region,
-          postalCode: site.address.postalCode,
-          addressCountry: site.address.country,
+          ...postalAddress,
         },
         hasMap: site.googleMapsUrl,
         sameAs: [site.instagramUrl, site.googleMapsUrl],

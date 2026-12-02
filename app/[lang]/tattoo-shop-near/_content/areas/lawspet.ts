@@ -54,7 +54,7 @@ Somewhere in your phone there's a note. Maybe it's a screenshot of a tiny moon, 
 
 Lawspet is full of people in exactly that position. It's a busy, leafy residential neighbourhood, home to Tagore Arts College and the Kanchi Mamunivar Centre for postgraduate studies, with the airport just up the road. Students, young professionals and families have lived here for generations. Plenty of them have a tattoo idea saved somewhere.
 
-When you're ready to act on yours, here's where we are. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town.** We don't have a branch in Lawspet. White Town is our one and only studio, where all consultations and appointments take place.
+When you're ready to act on yours, here's where we are. **Spiritual Tattoo Art Studio is at {studioAddress}.** We don't have a branch in Lawspet. White Town is our one and only studio, where all consultations and appointments take place.
 
 ## What first-timers can ask before making the trip
 
@@ -144,11 +144,11 @@ White Town is south-east of Lawspet, between the canal and the sea.
 - **Parking:** check current signs and use a permitted parking space. Allow time to walk from wherever you legally park to the studio entrance.
 - **Coming from Pondicherry University in Kalapet?** Come down the ECR into town; the route through Lawspet works well too.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for live directions from your doorstep.
+[Open the map]({studioDirections}) for live directions from your doorstep.
 
 ## Make the first visit about decisions, not pressure
 
-The studio has one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
+The studio has one location at **{studioAddress}**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
 
 Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
 
@@ -189,7 +189,7 @@ Want to see where you'd be sitting? [Have a look inside the studio](/studio), or
     },
     {
       q: "How do I get to the studio from Lawspet?",
-      a: "Ride or take an auto into town towards the sea and the White Town grid. We're at No. 34, Law De Lauriston Street, near Central Bank of India. It's a variable trip, depending on traffic. We don't have a branch in Lawspet.",
+      a: "Ride or take an auto into town towards the sea and the White Town grid. We're at {studioAddress}. It's a variable trip, depending on traffic. We don't have a branch in Lawspet.",
     },
     {
       q: "I'm on a student budget. Can I still get something good?",

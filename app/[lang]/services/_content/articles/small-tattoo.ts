@@ -151,7 +151,7 @@ If you notice spreading redness, increasing pain or fever, see a doctor promptly
 
 ## Find us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. That's a short walk from the Promenade and the heritage streets, a quick ride from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and an easy trip down the coast from Auroville, Kottakuppam and the ECR beaches.
+We're at {studioAddress}. That's a short walk from the Promenade and the heritage streets, a quick ride from Mission Street, Lawspet, Muthialpet and Reddiarpalayam, and an easy trip down the coast from Auroville, Kottakuppam and the ECR beaches.
 
 ## Start small, start well
 

@@ -157,7 +157,7 @@ A great artist can only do half the job. The other half happens on your sofa, at
 
 ## Where to find him
 
-Mukhilan works out of the studio at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. It's a short walk from the Promenade, and an easy ride in from Lawspet, Muthialpet and Reddiarpalayam. Many clients come down the ECR from Auroville and Kottakuppam, which makes this a convenient pick if you're after the best tattoo shop near Auroville without heading into a crowded commercial strip.
+Mukhilan works out of the studio at {studioAddress}. It's a short walk from the Promenade, and an easy ride in from Lawspet, Muthialpet and Reddiarpalayam. Many clients come down the ECR from Auroville and Kottakuppam, which makes this a convenient pick if you're after the best tattoo shop near Auroville without heading into a crowded commercial strip.
 
 ## Come and say hello
 

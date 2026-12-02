@@ -112,7 +112,6 @@ const fr: Dictionary = {
 
   location: {
     label: "{TROUVER LE STUDIO}",
-    address: ["34 Law De Lauriston Street", "Près de la Central Bank of India, 605001"],
     callAria: "Appeler {name} au {phone}",
     call: "Appeler ↗",
     maps: "Ouvrir dans Google Maps",
@@ -164,7 +163,6 @@ const fr: Dictionary = {
     emailLabel: "Plutôt une lettre ?",
     visitLabel: "{VENEZ NOUS VOIR}",
     visitTitle: ["Venez", "au studio."],
-    landmark: "Près de la Central Bank of India",
     directions: "Itinéraire",
     hoursTitle: "Horaires d’ouverture",
     walkIns:

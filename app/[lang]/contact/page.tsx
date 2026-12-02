@@ -21,7 +21,6 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/contact">)
 const instagramUrl = site.instagramUrl;
 const calendlyUrl = "https://calendly.com/spiritualtattooart/consultation";
 const whatsappUrl = "https://wa.me/918124259830";
-const directionsUrl = "https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001";
 
 function ContactIcon({ kind }: { kind: "whatsapp" | "instagram" | "calendar" }) {
   return (
@@ -112,8 +111,8 @@ export default async function ContactPage() {
           <div className={styles.visitInfo}>
             <span className={styles.eyebrow}>{t.visitLabel}</span>
             <h2 id="visit-title">{t.visitTitle[0]}<br /><span>{t.visitTitle[1]}</span></h2>
-            <address>34 Law De Lauriston Street<br />White Town, Puducherry 605001<br /><small>{t.landmark}</small></address>
-            <a className={styles.directions} href={directionsUrl} target="_blank" rel="noreferrer">{t.directions} <span aria-hidden="true">↗</span></a>
+            <address>{site.address}</address>
+            <a className={styles.directions} href={site.directionsUrl} target="_blank" rel="noreferrer">{t.directions} <span aria-hidden="true">↗</span></a>
             <div className={styles.hours}>
               <h3>{t.hoursTitle}</h3>
               <dl className={styles.hoursList}>
@@ -127,7 +126,7 @@ export default async function ContactPage() {
           </div>
           <div className={styles.map}>
             <div className={styles.mapCaption}><span>{t.mapCaption[0]}</span><span>{t.mapCaption[1]}</span></div>
-            <DeferredMap src={`${directionsUrl}&output=embed`} title={t.mapTitle} />
+            <DeferredMap src={`${site.directionsUrl}&output=embed`} title={t.mapTitle} />
             <p>{t.mapTagline}</p>
           </div>
         </section>

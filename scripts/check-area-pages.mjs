@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
-import vm from "node:vm";
+import { createRequire } from "node:module";
 import ts from "typescript";
 
 const root = process.cwd();
@@ -18,13 +18,14 @@ const questions = new Set();
 const headings = new Map();
 const results = [];
 
-function loadPage(slug) {
-  const source = fs.readFileSync(path.join(directory, `${slug}.ts`), "utf8");
+const readModule = createRequire(import.meta.url);
+readModule.extensions[".ts"] = (module, filename) => {
+  const source = fs.readFileSync(filename, "utf8");
   const compiled = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2020 } }).outputText;
-  const exports = {};
-  vm.runInNewContext(compiled, { exports }, { filename: `${slug}.ts` });
-  return Object.values(exports).find((value) => value?.slug === slug);
-}
+  module._compile(compiled, filename);
+};
+const { areas } = readModule(path.join(directory, "index.ts"));
+const { site } = readModule(path.join(root, "app/lib/site.ts"));
 
 function plain(text) {
   return text.replace(/!\[[^\]]*\]\([^)]*\)/g, "")
@@ -33,7 +34,7 @@ function plain(text) {
 }
 
 for (const slug of expected) {
-  const page = loadPage(slug);
+  const page = areas[slug];
   assert(page, `${slug} exports its area article`);
   assert(index.includes(`from "./${slug}"`), `${slug} is registered`);
   const text = [page.lede, page.body, ...page.faqs.flatMap((faq) => [faq.q, faq.a])].join(" ");
@@ -46,7 +47,7 @@ for (const slug of expected) {
   assert(!descriptions.has(page.seo.description), `${slug} has a unique description`);
   titles.add(page.seo.title);
   descriptions.add(page.seo.description);
-  assert(text.includes("White Town") && text.includes("Law De Lauriston Street"), `${slug} identifies the White Town address`);
+  assert(text.includes(site.address), `${slug} identifies the White Town address`);
   assert(!text.includes("[PLACEHOLDER"), `${slug} has no unresolved public placeholders`);
   assert(page.body.includes("### ") && page.body.includes("|---"), `${slug} has subheadings and a table`);
   for (const faq of page.faqs) {
@@ -81,8 +82,8 @@ for (const slug of expected) {
     for (const item of faq.mainEntity) assert(html.includes(item.name.replaceAll("&", "&amp;").replaceAll("'", "&#x27;").replaceAll('"', "&quot;")) || html.includes(item.name), `${slug} renders schema question ${item.name}`);
     assert(nodes.some((node) => node["@type"] === "BreadcrumbList"), `${slug} has breadcrumb schema`);
     const studio = nodes.find((node) => node.address?.streetAddress);
-    assert(studio?.address.streetAddress.includes("No. 34, Law De Lauriston Street"), `${slug} shares the studio address`);
-    assert.equal(studio.openingHoursSpecification.length, 2, `${slug} has studio opening hours`);
+    assert.equal([studio?.address.streetAddress, studio?.address.addressLocality, studio?.address.postalCode].join(", "), site.address, `${slug} shares the studio address`);
+    assert.equal(studio.openingHoursSpecification.length, site.hours.length, `${slug} has studio opening hours`);
     assert.equal(new Set(nodes.filter((node) => String(node["@type"]).includes("TattooParlor")).map((node) => node["@id"])).size, 1, `${slug} references one business identity`);
     assert(html.includes('href="/tattoo-shop-near"'), `${slug} links back to the area directory`);
     assert(html.includes('href="/services"'), `${slug} links to the services directory`);

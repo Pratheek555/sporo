@@ -5,16 +5,13 @@ import { getDictionaryFor, getLang } from "../lib/i18n/get-dictionary";
 import { site } from "../lib/site";
 import ServiceDirectory from "./service-directory";
 
-const studioAddress =
-  "34 Law De Lauriston Street, White Town, Puducherry 605001";
-
 export default async function LandingFooter({ showDirectory = true }: { showDirectory?: boolean }) {
   const lang = await getLang();
   const t = (await getDictionaryFor(lang)).footer;
 
   const studioDetails = [
     { key: "studio", label: t.studio, value: site.name },
-    { key: "address", label: t.address, value: studioAddress, href: site.directionsUrl },
+    { key: "address", label: t.address, value: site.address, href: site.directionsUrl },
     { key: "phone", label: t.phone, value: site.phone, href: site.phoneHref },
   ];
 

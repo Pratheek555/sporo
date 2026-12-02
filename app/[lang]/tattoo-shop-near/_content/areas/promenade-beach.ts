@@ -54,7 +54,7 @@ Pondicherry's Promenade has two personalities. At dawn it draws walkers and jogg
 
 Perhaps that view has given you a tattoo idea, or a conversation on the walk has finally brought an old one back. Save the reference before the ice cream distracts you. You can bring it to a free consultation at our White Town studio, inland from the seafront on Law De Lauriston Street.
 
-**Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town.** We have one location, inland from the beach. Bring the idea from your seafront walk to a free consultation, and use current directions from your starting point to plan the visit.
+**Spiritual Tattoo Art Studio is at {studioAddress}.** We have one location, inland from the beach. Bring the idea from your seafront walk to a free consultation, and use current directions from your starting point to plan the visit.
 
 ## Why beach walkers end up in our chair
 
@@ -143,17 +143,17 @@ If redness spreads, you develop a fever, or pain gets worse instead of better, s
 
 ## From the Promenade to our door
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
-- **From the Gandhi statue or the Old Lighthouse:** use walking directions to No. 34, Law De Lauriston Street, rather than assuming the same route from every point on the seafront.
+- **The address:** {studioAddress}.
+- **From the Gandhi statue or the Old Lighthouse:** use walking directions to {studioAddress}, rather than assuming the same route from every point on the seafront.
 - **From the French War Memorial or the Dupleix statue:** same idea, head inland through the grid.
 - **Check access before leaving:** seafront traffic arrangements may affect your route. Use current walking or vehicle directions to the studio address.
 - **Driving or riding:** park in one of the side streets and walk the last stretch. White Town's lanes are narrow and many are one-way.
 
-Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) while you still can.
+Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [open the map]({studioDirections}) while you still can.
 
 ## Make the sea plan before tattoo day
 
-Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
+Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **{studioAddress}**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
 
 The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
 
@@ -184,7 +184,7 @@ Want a look inside first? [Visit the studio page](/studio) or [meet Mukhilan](/s
   faqs: [
     {
       q: "How far is the studio from Promenade Beach?",
-      a: "nearby in White Town inland. We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. We're not on the beach itself, and this is our only studio.",
+      a: "nearby in White Town inland. We're at {studioAddress}. We're not on the beach itself, and this is our only studio.",
     },
     {
       q: "When can I go back in the sea after a tattoo?",

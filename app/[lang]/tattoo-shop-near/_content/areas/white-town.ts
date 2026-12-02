@@ -44,7 +44,7 @@ export const whiteTown: AreaPage = {
   lede:
     "Spiritual Tattoo Art Studio is an art-first custom tattoo studio in White Town, Puducherry. The studio maintains extremely high sterilisation standards, uses premium equipment and offers a free consultation before you decide.",
   facts: [
-    { label: "Address", value: "34, Law De Lauriston St" },
+    { label: "Address", value: "{studioAddress}" },
     { label: "Landmark", value: "Near Central Bank of India" },
     { label: "Visits", value: "Walk-ins & appointments" },
     { label: "Open late", value: "10 am – 10 pm daily" },
@@ -54,7 +54,7 @@ White Town runs on its own clock. Mornings belong to walkers on the Promenade an
 
 It also has a long habit of attracting people who make things: painters, writers, designers, cooks. That's partly why people come to White Town for a tattoo, even when there are studios closer to home. They want ink done with the same care as the buildings around it, by someone who treats skin as a canvas rather than a production line.
 
-Spiritual Tattoo Art Studio sits right inside the grid at **No. 34, Law De Lauriston Street, near Central Bank of India**. This is our only studio. We don't have a branch anywhere else. If you live in White Town, work in one of the heritage offices, or are staying in a guesthouse two lanes away, you're our neighbour. Come say hello.
+Spiritual Tattoo Art Studio sits right inside the grid at **{studioAddress}**. This is our only studio. We don't have a branch anywhere else. If you live in White Town, work in one of the heritage offices, or are staying in a guesthouse two lanes away, you're our neighbour. Come say hello.
 
 ## What the White Town studio offers
 
@@ -140,17 +140,17 @@ Everyone heals a little differently. If something looks wrong, message us. If re
 
 White Town is compact. Most of the quarter is inside the White Town grid, which makes the studio easy to reach from almost anywhere in it.
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+- **The address:** {studioAddress}.
 - **On foot:** the best option. From Bharathi Park, Raj Nivas, Notre Dame des Anges on Rue Dumas, or the cafés on Rue Suffren and Rue Romain Rolland, it's a short stroll through the grid.
 - **From the Promenade:** follow live walking directions inland from Beach Road to the full Law De Lauriston Street address.
 - **From the Sri Aurobindo Ashram side:** head south through the quarter. Easy walking, lots of shade.
 - **By scooter:** White Town's lanes are narrow and many are one-way, so follow the signs. Parking a scooter is much easier than parking a car.
 
-If you get turned around among the yellow walls (everyone does once), [open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) or call us and we'll guide you in.
+If you get turned around among the yellow walls (everyone does once), [open the map]({studioDirections}) or call us and we'll guide you in.
 
 ## Plan a White Town visit without guessing
 
-The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
+The studio address is **{studioAddress}**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
 
 White Town is a grid, but street names and one-way traffic can still make the last part of a trip confusing. Use the Central Bank landmark and the live map link rather than relying on a claimed walking time. Your route changes with your starting street, road closures, weather and traffic. If you arrive early, keep the skin shaded and avoid turning the wait into a beach stop before the session.
 
@@ -177,7 +177,7 @@ Want a closer look first? [Step inside the studio](/studio) or [read more about 
   faqs: [
     {
       q: "Is Spiritual Tattoo Art Studio actually in White Town?",
-      a: "Yes. We're at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. It's our one and only studio. We don't have branches elsewhere.",
+      a: "Yes. We're at {studioAddress}. It's our one and only studio. We don't have branches elsewhere.",
     },
     {
       q: "Can I walk in after an evening on the Promenade?",

@@ -38,9 +38,9 @@ export const muthialpet: AreaPage = {
   h1: { lead: "Tattoo shop near", accent: "Muthialpet." },
   kicker: "Your idea. One White Town studio. A plan that fits the day.",
   lede:
-    "Muthialpet days often spill into the centre for class, work, shopping or an evening with friends. Bring the tattoo idea along on a day you can give it proper attention. Our only studio is at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. Mukhilan creates custom art that suits your body and routine. Consultations are free, with walk-ins and appointments welcome.",
+    "Muthialpet days often spill into the centre for class, work, shopping or an evening with friends. Bring the tattoo idea along on a day you can give it proper attention. Our only studio is at {studioAddress}. Mukhilan creates custom art that suits your body and routine. Consultations are free, with walk-ins and appointments welcome.",
   facts: [
-    { label: "Studio", value: "No. 34, Law De Lauriston Street, near Central Bank of India" },
+    { label: "Studio", value: "{studioAddress}" },
     { label: "Artist", value: "Mukhilan, 8+ years of experience" },
     { label: "Consultation", value: "Free" },
     { label: "Hours", value: "10 am – 10 pm daily" },
@@ -49,7 +49,7 @@ export const muthialpet: AreaPage = {
 
 In Muthialpet, an ordinary day can include an early class, a shop stop, time with family and a run into central Puducherry. A tattoo deserves its own calm place in that rhythm. Choose a day when you can talk through the design, sit without watching the clock and keep the hours afterward clear for careful aftercare.
 
-Our studio has one location. It is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Muthialpet branch. This page helps you decide whether the White Town studio and Mukhilan's approach suit you before you visit.
+Our studio has one location. It is at **{studioAddress}**. There is no Muthialpet branch. This page helps you decide whether the White Town studio and Mukhilan's approach suit you before you visit.
 
 You can visit for a free consultation without committing to a tattoo that day. Bring a rough sketch, a reference image, a line from your notes, or only the story behind the idea. Mukhilan has made art since childhood, has more than eight years of tattoo experience, and has international experience. He uses that background to draw custom work around the person rather than copy a picture without considering placement.
 
@@ -143,7 +143,7 @@ Some redness or tenderness can occur after tattooing, but worsening redness, hea
 
 ## Visiting from Muthialpet and planning your return
 
-Set your destination to **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check your preferred map or transport service on the day because traffic and routes can change. We do not quote a fixed travel time.
+Set your destination to **{studioAddress}**. Check your preferred map or transport service on the day because traffic and routes can change. We do not quote a fixed travel time.
 
 For a small idea, start with a consultation and ask whether the design and tattoo can reasonably happen in one visit. For a detailed piece, portrait, cover up or sleeve, expect more planning and possibly more than one appointment. The artist will explain what your specific project requires.
 
@@ -151,14 +151,14 @@ If you rely on work breaks or college hours, book a time rather than assuming im
 
 ## Start with a free consultation
 
-You do not need a finished drawing. You need the idea, the reason behind it and enough time for a real conversation. Visit the one studio at No. 34, Law De Lauriston Street in White Town, message us, or [contact the studio](/contact) to arrange your free consultation.
+You do not need a finished drawing. You need the idea, the reason behind it and enough time for a real conversation. Visit the one studio at {studioAddress}, message us, or [contact the studio](/contact) to arrange your free consultation.
 
 Mukhilan will help you test the design against the placement, simplify what needs clarity and build detail where the piece has room. If you are still comparing options, meet the [tattoo artist](/services/tattoo-artist) and read what to expect from the [tattoo studio](/services/tattoo-studio). Bring the thought you have been carrying around Muthialpet. Leave with a plan made for you.`,
   faqTitle: { lead: "Muthialpet tattoo plans,", accent: "answered clearly." },
   faqs: [
     {
       q: "Is there a tattoo studio branch in Muthialpet?",
-      a: "No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.",
+      a: "No. The studio has one location at {studioAddress}.",
     },
     {
       q: "Can I walk in from Muthialpet without an appointment?",

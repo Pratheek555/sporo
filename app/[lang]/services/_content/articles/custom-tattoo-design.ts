@@ -142,7 +142,7 @@ A few practical tips while you wander:
 
 ## Where your design comes to life
 
-The studio sits at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. It's art-filled, red-walled and calm, a good room for thinking. If you're comparing options for the best tattoo shop in White Town, come and sit with us for a consultation before deciding. Locals drop in from Mission Street, Lawspet and Muthialpet. Visitors come from across the French Quarter, Auroville and the ECR.
+The studio sits at {studioAddress}. It's art-filled, red-walled and calm, a good room for thinking. If you're comparing options for the best tattoo shop in White Town, come and sit with us for a consultation before deciding. Locals drop in from Mission Street, Lawspet and Muthialpet. Visitors come from across the French Quarter, Auroville and the ECR.
 
 ## Let's draw something that's only yours
 

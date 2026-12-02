@@ -150,7 +150,7 @@ Once fully healed, and checked by us, navel piercings open up a world of jewelle
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying up the coast and searching for the best piercing shop near Serenity Beach, it's a straightforward ride down the ECR into the French Quarter. From Lawspet, Muthialpet, Reddiarpalayam or Ariyankuppam it's a quick trip, and we're a short walk from the Promenade.
+We're at {studioAddress}. If you're staying up the coast and searching for the best piercing shop near Serenity Beach, it's a straightforward ride down the ECR into the French Quarter. From Lawspet, Muthialpet, Reddiarpalayam or Ariyankuppam it's a quick trip, and we're a short walk from the Promenade.
 
 ## Ready for your navel piercing?
 

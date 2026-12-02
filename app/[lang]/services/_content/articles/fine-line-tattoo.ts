@@ -145,7 +145,7 @@ Fine line looks beautiful on every skin tone, but it reads a little differently 
 
 ## Find the studio
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying by the sea and searching for the best tattoo shop near Promenade Beach, you're a short stroll away. Clients also come in regularly from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam, and down the ECR from Auroville and Kottakuppam.
+We're at {studioAddress}. If you're staying by the sea and searching for the best tattoo shop near Promenade Beach, you're a short stroll away. Clients also come in regularly from Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam, and down the ECR from Auroville and Kottakuppam.
 
 ## Let's draw something delicate
 

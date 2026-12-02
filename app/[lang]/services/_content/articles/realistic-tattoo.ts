@@ -151,7 +151,7 @@ Realism pieces are often large, and plenty of our clients fly home within days. 
 
 ## Finding us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying near the seafront and looking for the best tattoo shop near Promenade Beach, it's a short, pleasant walk through the French Quarter's heritage lanes. From Auroville or the ECR, ride south into town. From Lawspet, Muthialpet or Ariyankuppam, an auto or scooter gets you here easily.
+Spiritual Tattoo Art Studio is at {studioAddress}. If you're staying near the seafront and looking for the best tattoo shop near Promenade Beach, it's a short, pleasant walk through the French Quarter's heritage lanes. From Auroville or the ECR, ride south into town. From Lawspet, Muthialpet or Ariyankuppam, an auto or scooter gets you here easily.
 
 ## Ready to make it real?
 

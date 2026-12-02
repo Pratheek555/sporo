@@ -149,7 +149,7 @@ It's reassuring to know what "good" looks like. Healthy healing usually means te
 
 ## Finding us
 
-Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're inland and searching for the best piercing shop near Lawspet, it's a short ride into the French Quarter, as it is from Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors staying by the Promenade can walk over, and Auroville and ECR visitors can ride straight down the coast.
+Spiritual Tattoo Art Studio is at {studioAddress}. If you're inland and searching for the best piercing shop near Lawspet, it's a short ride into the French Quarter, as it is from Muthialpet, Reddiarpalayam and Ariyankuppam. Visitors staying by the Promenade can walk over, and Auroville and ECR visitors can ride straight down the coast.
 
 ## Ready for your first (or fifth) lobe?
 

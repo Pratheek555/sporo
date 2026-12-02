@@ -32,15 +32,15 @@ export const reddiarpalayam: AreaPage = {
       "Artist preparing premium tattoo equipment before an appointment in Puducherry",
       "Loose sleeve rolled above a fresh upper-arm tattoo during an aftercare explanation",
       "Black and grey custom tattoo drawing beside pencils and reference photographs",
-      "Entrance to the tattoo studio at No. 34 Law De Lauriston Street near Central Bank of India",
+      "Entrance to the tattoo studio at {studioAddress}",
     ],
   },
   h1: { lead: "Tattoo shop near", accent: "Reddiarpalayam" },
   kicker: "Custom work in White Town, planned around your day in western Puducherry.",
   lede:
-    "If you live or work in Reddiarpalayam, a tattoo appointment should feel considered rather than squeezed between obligations. Spiritual Tattoo Art Studio has one location, at No. 34 Law De Lauriston Street near Central Bank of India in White Town, Puducherry 605001. Mukhilan brings more than eight years of tattooing experience, a lifelong background in art and international experience to each custom piece. Visit for a free consultation, as a walk-in or with an appointment, and leave enough room in your day for careful decisions about the design, placement and scale.",
+    "If you live or work in Reddiarpalayam, a tattoo appointment should feel considered rather than squeezed between obligations. Spiritual Tattoo Art Studio has one location, at {studioAddress}. Mukhilan brings more than eight years of tattooing experience, a lifelong background in art and international experience to each custom piece. Visit for a free consultation, as a walk-in or with an appointment, and leave enough room in your day for careful decisions about the design, placement and scale.",
   facts: [
-    { label: "Studio", value: "No. 34, Law De Lauriston Street, White Town" },
+    { label: "Studio", value: "{studioAddress}" },
     { label: "Landmark", value: "Near Central Bank of India" },
     { label: "Consultation", value: "Free" },
     { label: "Hours", value: "10 am – 10 pm daily" },
@@ -48,7 +48,7 @@ export const reddiarpalayam: AreaPage = {
   body: `
 Life around Reddiarpalayam rarely leaves a whole day empty. Work, errands and family plans often run along Villianur Main Road and the streets around it. A tattoo deserves its own space within that routine. Give yourself time to discuss the artwork, check the placement and return in clothing that will not rub the fresh tattoo.
 
-Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
+Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **{studioAddress}**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
 
 For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We are open from **10 am to 10 pm every day**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
 
@@ -131,7 +131,7 @@ Once the tattoo has fully healed, protect it from ultraviolet light. The America
 
 ## Planning the visit from Reddiarpalayam
 
-Start with the full destination: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Reddiarpalayam covers more than one cluster of streets, so your route depends on where you begin. Current traffic, road work and your mode of travel can also change the trip. Check a live map when you leave rather than treating a fixed commute estimate as a promise.
+Start with the full destination: **{studioAddress}**. Reddiarpalayam covers more than one cluster of streets, so your route depends on where you begin. Current traffic, road work and your mode of travel can also change the trip. Check a live map when you leave rather than treating a fixed commute estimate as a promise.
 
 If you are coming directly from work, bring any reference images and exact lettering on your phone or in print. Carry a clean change of loose clothing if your workwear presses on the planned placement. Leave enough time to read the design, check spelling and discuss placement calmly. If you arrive early or late, contact the studio rather than assuming how that affects the booking.
 
@@ -147,7 +147,7 @@ Visit Spiritual Tattoo Art Studio at our one White Town address, walk in during 
   faqs: [
     {
       q: "Is there a Spiritual Tattoo Art Studio branch in Reddiarpalayam?",
-      a: "No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch.",
+      a: "No. The studio has one location at {studioAddress}. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch.",
     },
     {
       q: "Can I visit after work without an appointment?",

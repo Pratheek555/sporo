@@ -11,8 +11,9 @@ import { format } from "../../../lib/i18n/text";
 import { areasServed, businessId, founderId, jsonLdScript, site, webPageJsonLd } from "../../../lib/site";
 import { articles } from "../_content/articles";
 import { getArticle } from "../_content/get-article";
-import { getServiceSummary, serviceHref } from "../_content/registry";
+import { getServiceGroups, getServiceSummary, serviceHref } from "../_content/registry";
 import { extractHeadings, renderInline, renderMarkdown } from "../_lib/markdown";
+import { serviceListJsonLd } from "../_lib/service-list-json-ld";
 import VisitBlock, { whatsappLink } from "../_lib/visit-block";
 import styles from "../services.module.css";
 
@@ -72,16 +73,24 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
   const path = localePath(lang, serviceHref(slug));
   const url = `${site.url}${path}`;
   const headings = extractHeadings(article.body);
-  const related = article.related.map((relatedSlug) => getServiceSummary(relatedSlug, lang)).filter((item) => item !== undefined);
+  const isCategoryPage = slug === "tattoos" || slug === "piercings";
+  const linkedServices = isCategoryPage
+    ? getServiceGroups(lang)[summary.category].filter((service) => service.slug !== slug)
+    : article.related.map((relatedSlug) => getServiceSummary(relatedSlug, lang)).filter((item) => item !== undefined);
   const categoryLabel = summary.category === "tattoo" ? d.tattooCategory : d.piercingCategory;
+  const servicesHeading = isCategoryPage
+    ? (summary.category === "tattoo" ? d.hub.tattooHeading : d.hub.piercingHeading).join("")
+    : a.exploreHeading;
   const contentLang = translated ? lang : defaultLocale;
   // Only mark the article body's language when it differs from the page (untranslated fallback).
   const bodyLang = translated ? undefined : contentLang;
 
   const serviceId = `${site.url}${serviceHref(slug)}#service`;
-  const mainEntity = slug === "tattoo-studio" ? businessId
-    : slug === "tattoo-artist" ? founderId
-      : informationPages.has(slug) ? undefined : serviceId;
+  const listId = `${url}#category-services`;
+  const mainEntity = isCategoryPage ? listId
+    : slug === "tattoo-studio" ? businessId
+      : slug === "tattoo-artist" ? founderId
+        : informationPages.has(slug) ? undefined : serviceId;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -91,6 +100,7 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
         name: article.seo.title,
         description: article.seo.description,
         lang,
+        type: isCategoryPage ? "CollectionPage" : "WebPage",
         mainEntity,
         crumbs: {
           home: d.home,
@@ -100,6 +110,7 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
           ],
         },
       }),
+      ...(isCategoryPage ? [serviceListJsonLd(lang, linkedServices, listId)] : []),
       ...(mainEntity === serviceId ? [{
         "@type": "Service",
         "@id": serviceId,
@@ -151,6 +162,11 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
             <h1>{article.h1.lead}{article.h1.accent && <> <span>{article.h1.accent}</span></>}</h1>
             <p className={styles.lede}>{renderInline(article.lede, "lede", contentLang)}</p>
             <div className={styles.heroActions} lang={lang}>
+              {isCategoryPage && (
+                <a className={styles.buttonLine} href="#category-services">
+                  {d.hub.browse} <span aria-hidden="true">↓</span>
+                </a>
+              )}
               <a className={styles.buttonInk} href={whatsappLink(dictionary.whatsapp, summary.name)} target="_blank" rel="noreferrer">
                 {a.consultation} <span aria-hidden="true">↗</span>
               </a>
@@ -211,16 +227,16 @@ export default async function ServicePage({ params }: PageProps<"/[lang]/service
           </div>
         </section>
 
-        {related.length > 0 && (
-          <section className={styles.related} aria-labelledby="related-title">
+        {linkedServices.length > 0 && (
+          <section id={isCategoryPage ? "category-services" : undefined} className={styles.related} aria-labelledby="related-title">
             <div className={styles.sectionLabel}>
-              <h2 id="related-title">{a.exploreHeading}</h2>
+              <h2 id="related-title">{servicesHeading}</h2>
               <Link href={localePath(lang, "/services")}>{a.allServices}</Link>
             </div>
             <ul>
-              {related.map((item, index) => (
+              {linkedServices.map((item, index) => (
                 <li key={item.slug}>
-                  <Link href={localePath(lang, serviceHref(item.slug))}>
+                  <Link href={localePath(lang, serviceHref(item.slug))} prefetch={false}>
                     <small>{String(index + 1).padStart(2, "0")} / {item.category === "tattoo" ? d.cardTattoo : d.cardPiercing}</small>
                     <strong>{item.name}</strong>
                     <span>{item.blurb}</span>

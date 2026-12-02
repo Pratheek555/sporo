@@ -73,13 +73,13 @@ export default function SiteNavClient({ t }: { t: Dictionary["nav"] }) {
   };
 
   const directoryLinks = [
-    { id: "tattoos", label: t.tattoos },
-    { id: "piercings", label: t.piercings },
-    { id: "service-directory", label: t.allServices },
-  ].map(({ id, label }) => (
-    <a key={id} href={href(`/services#${id}`)} onClick={closeAll}>
+    { path: "/services/tattoos", label: t.tattoos },
+    { path: "/services/piercings", label: t.piercings },
+    { path: "/services#service-directory", label: t.allServices },
+  ].map(({ path, label }) => (
+    <Link key={path} href={href(path)} onClick={closeAll} prefetch={false}>
       <span>{label}</span><i aria-hidden="true">↗</i>
-    </a>
+    </Link>
   ));
 
   return (

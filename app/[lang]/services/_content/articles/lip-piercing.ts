@@ -155,7 +155,7 @@ Once your lip piercing has fully healed and been downsized, there's plenty of ro
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying in Auroville and looking for the best piercing shop near Auroville, it's an easy ride down the ECR into the French Quarter. We're a short walk from the Promenade, and a quick ride from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
+We're at {studioAddress}. If you're staying in Auroville and looking for the best piercing shop near Auroville, it's an easy ride down the ECR into the French Quarter. We're a short walk from the Promenade, and a quick ride from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam.
 
 ## Ready to find your lip look?
 

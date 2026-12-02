@@ -1,3 +1,4 @@
+import { withStudioDetails } from "../studio-details";
 import type { ServiceArticle } from "../types";
 import { catalogArticles } from "../catalog-articles";
 import { tattooStudio } from "./tattoo-studio";
@@ -52,5 +53,5 @@ export const articles: Record<string, ServiceArticle> = Object.fromEntries(
     conchPiercing,
     daithPiercing,
     ...catalogArticles("en"),
-  ].map((article) => [article.slug, article]),
+  ].map((article) => [article.slug, withStudioDetails(article)]),
 );

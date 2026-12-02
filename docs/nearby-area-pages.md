@@ -33,7 +33,7 @@ White Town runs on its own clock. Mornings belong to walkers on the Promenade an
 
 It also has a long habit of attracting people who make things: painters, writers, designers, cooks. That's partly why people come to White Town for a tattoo, even when there are studios closer to home. They want ink done with the same care as the buildings around it, by someone who treats skin as a canvas rather than a production line.
 
-Spiritual Tattoo Art Studio sits right inside the grid at **No. 34, Law De Lauriston Street, near Central Bank of India**. This is our only studio. We don't have a branch anywhere else. If you live in White Town, work in one of the heritage offices, or are staying in a guesthouse two lanes away, you're our neighbour. Come say hello.
+Spiritual Tattoo Art Studio sits right inside the grid at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. This is our only studio. We don't have a branch anywhere else. If you live in White Town, work in one of the heritage offices, or are staying in a guesthouse two lanes away, you're our neighbour. Come say hello.
 
 ## What the White Town studio offers
 
@@ -119,17 +119,17 @@ Everyone heals a little differently. If something looks wrong, message us. If re
 
 White Town is compact. Most of the quarter is inside the White Town grid, which makes the studio easy to reach from almost anywhere in it.
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+- **The address:** No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 - **On foot:** the best option. From Bharathi Park, Raj Nivas, Notre Dame des Anges on Rue Dumas, or the cafés on Rue Suffren and Rue Romain Rolland, it's a short stroll through the grid.
 - **From the Promenade:** follow live walking directions inland from Beach Road to the full Law De Lauriston Street address.
 - **From the Sri Aurobindo Ashram side:** head south through the quarter. Easy walking, lots of shade.
 - **By scooter:** White Town's lanes are narrow and many are one-way, so follow the signs. Parking a scooter is much easier than parking a car.
 
-If you get turned around among the yellow walls (everyone does once), [open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) or call us and we'll guide you in.
+If you get turned around among the yellow walls (everyone does once), [open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) or call us and we'll guide you in.
 
 ## Plan a White Town visit without guessing
 
-The studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
+The studio address is **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Spiritual Tattoo Art Studio has one location. The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. An appointment is useful when you want protected time for a detailed consultation or a larger custom piece.
 
 White Town is a grid, but street names and one-way traffic can still make the last part of a trip confusing. Use the Central Bank landmark and the live map link rather than relying on a claimed walking time. Your route changes with your starting street, road closures, weather and traffic. If you arrive early, keep the skin shaded and avoid turning the wait into a beach stop before the session.
 
@@ -156,7 +156,7 @@ Want a closer look first? [Step inside the studio](/studio) or [read more about 
 
 ### Is Spiritual Tattoo Art Studio actually in White Town?
 
-Yes. We're at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. It's our one and only studio. We don't have branches elsewhere.
+Yes. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. It's our one and only studio. We don't have branches elsewhere.
 
 ### Can I walk in after an evening on the Promenade?
 
@@ -223,7 +223,7 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
       "name": "Is Spiritual Tattoo Art Studio actually in White Town?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. We're at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. It's our one and only studio. We don't have branches elsewhere."
+        "text": "Yes. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. It's our one and only studio. We don't have branches elsewhere."
       }
     },
     {
@@ -305,8 +305,8 @@ Yes. We offer professional piercings in the same studio. Start with our [ear pie
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -410,7 +410,7 @@ A visitor-planning page for people staying in or around Auroville who want consi
 
 # Tattoo shop near Auroville
 
-A stay in or around Auroville can give you time to think about the experiences, people and ideas you want to carry forward. If that thought becomes a tattoo, plan it as personal artwork rather than a rushed souvenir. Spiritual Tattoo Art Studio is an independent studio with no official connection to Auroville. Our only location is at No. 34 Law De Lauriston Street near Central Bank of India in White Town, Puducherry 605001. Mukhilan has more than eight years of tattooing experience, has made art since childhood and brings international experience to custom design conversations with visitors from different backgrounds.
+A stay in or around Auroville can give you time to think about the experiences, people and ideas you want to carry forward. If that thought becomes a tattoo, plan it as personal artwork rather than a rushed souvenir. Spiritual Tattoo Art Studio is an independent studio with no official connection to Auroville. Our only location is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Mukhilan has more than eight years of tattooing experience, has made art since childhood and brings international experience to custom design conversations with visitors from different backgrounds.
 
 Auroville's official visitor information places the township in Tamil Nadu, north of Puducherry, and helps guests arrange visits and stays through its own services. Spiritual Tattoo Art Studio is separate from those services. We are not an Auroville unit, do not operate a branch there and cannot advise on access to Auroville sites. We are a tattoo studio in White Town, Puducherry, for people who choose to include a custom tattoo in their own plans.
 
@@ -511,7 +511,7 @@ Healing does not follow your checkout date. If a planned activity conflicts with
 
 ## Visiting the single White Town studio
 
-The destination is **Spiritual Tattoo Art Studio, No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. This is the only studio location. It is not in Auroville, and the business has no official Auroville connection.
+The destination is **Spiritual Tattoo Art Studio, No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. This is the only studio location. It is not in Auroville, and the business has no official Auroville connection.
 
 Auroville's official information places it roughly 10 to 15 kilometres north of Puducherry town, but that distance is not a travel-time promise. Your starting point, transport choice and current conditions determine the trip. Check a live route for the White Town address and leave a practical margin for a consultation or appointment. Use official Auroville sources for transport and visitor questions related to Auroville itself.
 
@@ -527,7 +527,7 @@ Walk in at the White Town studio, [contact us](/contact) about an appointment, o
 
 ### Is Spiritual Tattoo Art Studio located in Auroville?
 
-No. The studio's only location is No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. There is no Auroville branch, and the independent studio has no official connection to Auroville.
+No. The studio's only location is No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. There is no Auroville branch, and the independent studio has no official connection to Auroville.
 
 ### Can the studio arrange my Auroville visit or Matrimandir access?
 
@@ -573,7 +573,7 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
 - Mukhilan reviewing a personal tattoo sketch across the White Town consultation desk
 - Custom botanical tattoo concept arranged beside a Puducherry travel notebook
 - Fine line personal symbol drawn on white paper beside botanical references
-- Mukhilan drawing original tattoo artwork at No. 34 Law De Lauriston Street
+- Mukhilan drawing original tattoo artwork at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001
 - Loose cotton sleeve protecting a healing forearm tattoo from coastal sunlight
 - Exterior of the White Town tattoo studio near Central Bank of India in Puducherry
 
@@ -602,7 +602,7 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
       "name": "Is Spiritual Tattoo Art Studio located in Auroville?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The studio's only location is No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. There is no Auroville branch, and the independent studio has no official connection to Auroville."
+        "text": "No. The studio's only location is No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. There is no Auroville branch, and the independent studio has no official connection to Auroville."
       }
     },
     {
@@ -700,8 +700,8 @@ Seek medical care for spreading redness, marked swelling, pus, fever, worsening 
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -814,7 +814,7 @@ Ask a local for directions to the French Quarter and you might get a polite smil
 
 People come for the cafés, the cycling, the sunrise on the Promenade and the feeling of being somewhere unhurried. Quite a few of them also leave with a tattoo. A good tattoo from a trip works like a bookmark. Years later you look at it and you're back on Rue Suffren with sand in your sandals.
 
-That is where Spiritual Tattoo Art Studio fits into the visit. **Our only studio is at No. 34, Law De Lauriston Street, near Central Bank of India, inside White Town, Puducherry.** Check the full address against your guesthouse location when planning a consultation. Bring your travel dates as well as your design idea.
+That is where Spiritual Tattoo Art Studio fits into the visit. **Our only studio is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.** Check the full address against your guesthouse location when planning a consultation. Bring your travel dates as well as your design idea.
 
 ## Why travellers in the French Quarter trust us with something permanent
 
@@ -906,17 +906,17 @@ If you notice spreading redness, fever, discharge or worsening pain after leavin
 
 The French Quarter is compact, and most of it is inside the White Town grid of the studio.
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+- **The address:** No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 - **From Rue Suffren, Rue Romain Rolland or Rue Dumas:** check walking directions to the Law De Lauriston Street address from your particular starting point.
 - **From the Promenade:** use live directions inland from Beach Road to the numbered studio entrance.
 - **From the Sri Aurobindo Ashram area:** an easy, mostly shaded walk south through the Quarter.
 - **On a rented bicycle or scooter:** watch for one-way lanes and park considerately; the lanes are narrow.
 
-Lost among the yellow walls? It happens to everyone. [Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) or call us and we'll talk you in.
+Lost among the yellow walls? It happens to everyone. [Open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) or call us and we'll talk you in.
 
 ## Put the tattoo in the right part of your itinerary
 
-Spiritual Tattoo Art Studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
+Spiritual Tattoo Art Studio is at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
 
 The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
 
@@ -945,7 +945,7 @@ Curious first? [Have a look inside the studio](/studio) or [read about Mukhilan]
 
 ### Is the studio really inside the French Quarter?
 
-Yes. The French Quarter and White Town are the same neighbourhood. We're at No. 34, Law De Lauriston Street, near Central Bank of India. That's our only studio; we don't have branches anywhere else.
+Yes. The French Quarter and White Town are the same neighbourhood. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. That's our only studio; we don't have branches anywhere else.
 
 ### I'm only in Pondicherry for a weekend. Is that enough time?
 
@@ -1012,7 +1012,7 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
       "name": "Is the studio really inside the French Quarter?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. The French Quarter and White Town are the same neighbourhood. We're at No. 34, Law De Lauriston Street, near Central Bank of India. That's our only studio; we don't have branches anywhere else."
+        "text": "Yes. The French Quarter and White Town are the same neighbourhood. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. That's our only studio; we don't have branches anywhere else."
       }
     },
     {
@@ -1094,8 +1094,8 @@ Before travelling home, ask how routine aftercare follow-up works and keep your 
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -1208,7 +1208,7 @@ Spiritual Tattoo Art Studio welcomes visitors from Goubert Avenue at our one Whi
 
 You may have an idea that relates to movement, a personal milestone or simply an image you enjoy. Bring the reason behind it to the consultation. The artwork does not have to describe a sport or the seafront to belong to your own routine.
 
-Spiritual Tattoo Art Studio is an art-centred studio at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town**. It is our only location. Use current directions from the avenue and ask about appointment availability. After a morning workout, allow time to rest, eat and arrive clean before the consultation.
+Spiritual Tattoo Art Studio is an art-centred studio at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. It is our only location. Use current directions from the avenue and ask about appointment availability. After a morning workout, allow time to rest, eat and arrive clean before the consultation.
 
 ## What active visitors can ask at consultation
 
@@ -1291,18 +1291,18 @@ This is a general guide, not a medical rule. Everyone heals differently. If you 
 
 ## From the seafront to our door
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
-- **On foot from Goubert Avenue:** use walking directions inland from the seafront to No. 34, Law De Lauriston Street.
+- **The address:** No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
+- **On foot from Goubert Avenue:** use walking directions inland from the seafront to No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 - **From the Gandhi statue end:** head inland through White Town; Central Bank of India is your landmark.
 - **From the Old Lighthouse or the War Memorial:** use live directions inland to the full studio address rather than assuming a set walking time.
 - **Before setting off:** check current seafront access and route directions. Walking and vehicle routes can differ when traffic arrangements change.
 - **By two-wheeler:** use the side streets, follow the one-way signs and park considerately.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for the quickest route from wherever you finished your loop.
+[Open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) for the quickest route from wherever you finished your loop.
 
 ## Schedule the session around movement and recovery
 
-Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
+Goubert Avenue is the seafront road also called Beach Road in official Puducherry records. Spiritual Tattoo Art Studio is inland at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Check a live route from your actual point on the avenue rather than relying on a fixed walking estimate.
 
 The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. Tell the artist about a race, swim, gym block, yoga retreat or long ride before choosing the date and placement. The consultation can help you avoid placing the healing period inside a commitment you cannot change.
 
@@ -1349,7 +1349,7 @@ Placement affects rubbing, bending, clothing and training. Tell Mukhilan how you
 
 ### Is the studio walkable from Goubert Avenue?
 
-Our only studio is inland from Goubert Avenue at No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Check walking directions from your position on the avenue before setting off.
+Our only studio is inland from Goubert Avenue at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Check walking directions from your position on the avenue before setting off.
 
 ### Can I come in early, straight after my morning walk?
 
@@ -1425,7 +1425,7 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
       "name": "Is the studio walkable from Goubert Avenue?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Our only studio is inland from Goubert Avenue at No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Check walking directions from your position on the avenue before setting off."
+        "text": "Our only studio is inland from Goubert Avenue at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Check walking directions from your position on the avenue before setting off."
       }
     },
     {
@@ -1467,8 +1467,8 @@ We open at 10 am every day. Have breakfast and a shower after your walk, then co
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -1571,13 +1571,13 @@ A cross-border local page for Kottakuppam residents who travel into Puducherry f
 
 # Tattoo shop near Kottakuppam.
 
-Kottakuppam is in Tamil Nadu, and our studio is across the boundary in White Town, Puducherry. We do not have a Kottakuppam branch. Visit Mukhilan at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001 for custom tattoo art, a free consultation, walk-ins or appointments.
+Kottakuppam is in Tamil Nadu, and our studio is across the boundary in White Town, Puducherry. We do not have a Kottakuppam branch. Visit Mukhilan at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001 for custom tattoo art, a free consultation, walk-ins or appointments.
 
 ## A White Town studio for clients from Kottakuppam
 
 Kottakuppam is a municipality in Viluppuram district, Tamil Nadu, beside the Union Territory of Puducherry. The boundary matters when you search for a nearby tattoo shop. Our studio is not a Kottakuppam or Tamil Nadu branch. It has one address in White Town, Puducherry.
 
-That single location is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Kottakuppam residents who already travel into Puducherry for work, education, appointments or shopping can plan a consultation around the same kind of day. Allow room for traffic, the conversation and your return journey. Check a current map or transport service before leaving.
+That single location is **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Kottakuppam residents who already travel into Puducherry for work, education, appointments or shopping can plan a consultation around the same kind of day. Allow room for traffic, the conversation and your return journey. Check a current map or transport service before leaving.
 
 You can begin with a free consultation. This gives you time to explain the idea, meet Mukhilan and understand what the design may require before choosing a tattoo date.
 
@@ -1674,7 +1674,7 @@ Watch the area and how you feel. Worsening redness, heat, swelling, pain, discha
 
 ## Address, hours and appointment choices
 
-The one studio address is **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
+The one studio address is **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. There is no Kottakuppam outlet. Use the full address in your map and check the route on the day.
 
 Opening hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. Walk-ins suit a flexible day and a consultation. An appointment suits commuters who need a reliable time or clients whose design has already been planned.
 
@@ -1692,7 +1692,7 @@ Walk in during opening hours, message the studio, or use the [contact page](/con
 
 ### Do you have a tattoo shop in Kottakuppam?
 
-No. We have one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+No. We have one studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 
 ### Is Kottakuppam part of Puducherry?
 
@@ -1775,7 +1775,7 @@ Every day from 10 am to 10 pm.
       "name": "Do you have a tattoo shop in Kottakuppam?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. We have one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001."
+        "text": "No. We have one studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001."
       }
     },
     {
@@ -1881,8 +1881,8 @@ Every day from 10 am to 10 pm.
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -1995,7 +1995,7 @@ Somewhere in your phone there's a note. Maybe it's a screenshot of a tiny moon, 
 
 Lawspet is full of people in exactly that position. It's a busy, leafy residential neighbourhood, home to Tagore Arts College and the Kanchi Mamunivar Centre for postgraduate studies, with the airport just up the road. Students, young professionals and families have lived here for generations. Plenty of them have a tattoo idea saved somewhere.
 
-When you're ready to act on yours, here's where we are. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town.** We don't have a branch in Lawspet. White Town is our one and only studio, where all consultations and appointments take place.
+When you're ready to act on yours, here's where we are. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.** We don't have a branch in Lawspet. White Town is our one and only studio, where all consultations and appointments take place.
 
 ## What first-timers can ask before making the trip
 
@@ -2085,11 +2085,11 @@ White Town is south-east of Lawspet, between the canal and the sea.
 - **Parking:** check current signs and use a permitted parking space. Allow time to walk from wherever you legally park to the studio entrance.
 - **Coming from Pondicherry University in Kalapet?** Come down the ECR into town; the route through Lawspet works well too.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for live directions from your doorstep.
+[Open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) for live directions from your doorstep.
 
 ## Make the first visit about decisions, not pressure
 
-The studio has one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
+The studio has one location at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Lawspet is north of the boulevard town, but a fixed road time can be wrong as soon as the starting street, weather or traffic changes. Check live directions before leaving and allow enough time to arrive without rushing.
 
 Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome, subject to availability. An appointment can help you plan time for a custom design discussion. Use the free consultation to ask about the idea, the proposed session and any booking arrangements before deciding.
 
@@ -2130,7 +2130,7 @@ Ask before arriving whether a friend can join the consultation and where they ma
 
 ### How do I get to the studio from Lawspet?
 
-Ride or take an auto into town towards the sea and the White Town grid. We're at No. 34, Law De Lauriston Street, near Central Bank of India. It's a variable trip, depending on traffic. We don't have a branch in Lawspet.
+Ride or take an auto into town towards the sea and the White Town grid. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. It's a variable trip, depending on traffic. We don't have a branch in Lawspet.
 
 ### I'm on a student budget. Can I still get something good?
 
@@ -2203,7 +2203,7 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
       "name": "How do I get to the studio from Lawspet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ride or take an auto into town towards the sea and the White Town grid. We're at No. 34, Law De Lauriston Street, near Central Bank of India. It's a variable trip, depending on traffic. We don't have a branch in Lawspet."
+        "text": "Ride or take an auto into town towards the sea and the White Town grid. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. It's a variable trip, depending on traffic. We don't have a branch in Lawspet."
       }
     },
     {
@@ -2253,8 +2253,8 @@ Ask about a multi-session plan during the free consultation. Mukhilan can explai
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -2367,7 +2367,7 @@ Mission Street doesn't do quiet. Textile shops spill bright fabric onto the pave
 
 If you live, work or shop around Mission Street, the White Town address may fit into a town-centre visit. This page explains the studio's one location and the decisions to make before booking.
 
-Usually because the tattoo matters. A parent's name, a child's birth date, a symbol of faith, or the cover-up of something you got years ago and regret every time you roll your sleeves up. When it matters, you want an artist who listens and a studio that's spotless. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, White Town.** It's our only studio, with no branch on Mission Street or anywhere else, where consultations and tattoo appointments take place.
+Usually because the tattoo matters. A parent's name, a child's birth date, a symbol of faith, or the cover-up of something you got years ago and regret every time you roll your sleeves up. When it matters, you want an artist who listens and a studio that's spotless. **Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.** It's our only studio, with no branch on Mission Street or anywhere else, where consultations and tattoo appointments take place.
 
 ## What to consider before crossing the canal
 
@@ -2444,16 +2444,16 @@ If you notice spreading redness, fever or increasing pain, see a doctor promptly
 
 Mission Street sits west of the canal, and White Town sits east of it, between the canal and the sea. Getting from one to the other is simple.
 
-- **On foot:** use live directions from your part of Mission Street to No. 34, Law De Lauriston Street. Your starting shop, crossings and the current route determine the walk. Allow time for the consultation as well as the journey.
+- **On foot:** use live directions from your part of Mission Street to No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Your starting shop, crossings and the current route determine the walk. Allow time for the consultation as well as the journey.
 - **By auto:** a short ride. Tell the driver "Law De Lauriston Street, near Central Bank of India, White Town."
 - **By two-wheeler:** follow the one-way signs into White Town and park in a side street.
 - **From the Goubert Market side:** the same route works; head east towards the sea and cross the canal.
 
-[Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) for live directions, or call us and we'll guide you in.
+[Open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) for live directions, or call us and we'll guide you in.
 
 ## Turn an errand-day idea into a considered design
 
-Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
+Mission Street and Law De Lauriston Street sit in different parts of central Puducherry. The studio is at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Cross-town traffic, the exact starting shop and one-way streets make fixed travel times unreliable. Use live directions and allow room for a consultation instead of planning around an advertised "lunch-break tattoo."
 
 Spiritual Tattoo Art Studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. A walk-in can start the design conversation. An appointment gives lettering, cover-up and larger custom work the time it needs.
 
@@ -2484,7 +2484,7 @@ Want a look first? [Step inside the studio](/studio) or [read about Mukhilan](/s
 
 ### How do I get from Mission Street to the studio?
 
-Use current directions from your starting point on Mission Street to No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio.
+Use current directions from your starting point on Mission Street to No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio.
 
 ### Can I get a small tattoo during my lunch break?
 
@@ -2545,7 +2545,7 @@ Feeling nervous is understandable. Bring your questions to the free consultation
       "name": "How do I get from Mission Street to the studio?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Use current directions from your starting point on Mission Street to No. 34, Law De Lauriston Street, near Central Bank of India, White Town. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio."
+        "text": "Use current directions from your starting point on Mission Street to No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Walking and road routes vary with the starting point and access. All consultations take place at this one White Town studio."
       }
     },
     {
@@ -2619,8 +2619,8 @@ Feeling nervous is understandable. Bring your questions to the free consultation
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -2723,13 +2723,13 @@ A practical page for Muthialpet residents fitting a tattoo around work, college,
 
 # Tattoo shop near Muthialpet.
 
-Muthialpet days often spill into the centre for class, work, shopping or an evening with friends. Bring the tattoo idea along on a day you can give it proper attention. Our only studio is at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. Mukhilan creates custom art that suits your body and routine. Consultations are free, with walk-ins and appointments welcome.
+Muthialpet days often spill into the centre for class, work, shopping or an evening with friends. Bring the tattoo idea along on a day you can give it proper attention. Our only studio is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Mukhilan creates custom art that suits your body and routine. Consultations are free, with walk-ins and appointments welcome.
 
 ## A tattoo appointment that fits a Muthialpet day
 
 In Muthialpet, an ordinary day can include an early class, a shop stop, time with family and a run into central Puducherry. A tattoo deserves its own calm place in that rhythm. Choose a day when you can talk through the design, sit without watching the clock and keep the hours afterward clear for careful aftercare.
 
-Our studio has one location. It is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. There is no Muthialpet branch. This page helps you decide whether the White Town studio and Mukhilan's approach suit you before you visit.
+Our studio has one location. It is at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. There is no Muthialpet branch. This page helps you decide whether the White Town studio and Mukhilan's approach suit you before you visit.
 
 You can visit for a free consultation without committing to a tattoo that day. Bring a rough sketch, a reference image, a line from your notes, or only the story behind the idea. Mukhilan has made art since childhood, has more than eight years of tattoo experience, and has international experience. He uses that background to draw custom work around the person rather than copy a picture without considering placement.
 
@@ -2823,7 +2823,7 @@ Some redness or tenderness can occur after tattooing, but worsening redness, hea
 
 ## Visiting from Muthialpet and planning your return
 
-Set your destination to **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check your preferred map or transport service on the day because traffic and routes can change. We do not quote a fixed travel time.
+Set your destination to **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Check your preferred map or transport service on the day because traffic and routes can change. We do not quote a fixed travel time.
 
 For a small idea, start with a consultation and ask whether the design and tattoo can reasonably happen in one visit. For a detailed piece, portrait, cover up or sleeve, expect more planning and possibly more than one appointment. The artist will explain what your specific project requires.
 
@@ -2831,7 +2831,7 @@ If you rely on work breaks or college hours, book a time rather than assuming im
 
 ## Start with a free consultation
 
-You do not need a finished drawing. You need the idea, the reason behind it and enough time for a real conversation. Visit the one studio at No. 34, Law De Lauriston Street in White Town, message us, or [contact the studio](/contact) to arrange your free consultation.
+You do not need a finished drawing. You need the idea, the reason behind it and enough time for a real conversation. Visit the one studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001, message us, or [contact the studio](/contact) to arrange your free consultation.
 
 Mukhilan will help you test the design against the placement, simplify what needs clarity and build detail where the piece has room. If you are still comparing options, meet the [tattoo artist](/services/tattoo-artist) and read what to expect from the [tattoo studio](/services/tattoo-studio). Bring the thought you have been carrying around Muthialpet. Leave with a plan made for you.
 
@@ -2839,7 +2839,7 @@ Mukhilan will help you test the design against the placement, simplify what need
 
 ### Is there a tattoo studio branch in Muthialpet?
 
-No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+No. The studio has one location at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 
 ### Can I walk in from Muthialpet without an appointment?
 
@@ -2922,7 +2922,7 @@ The studio is open daily from 10 am to 10 pm.
       "name": "Is there a tattoo studio branch in Muthialpet?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001."
+        "text": "No. The studio has one location at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001."
       }
     },
     {
@@ -3028,8 +3028,8 @@ The studio is open daily from 10 am to 10 pm.
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -3142,7 +3142,7 @@ Pondicherry's Promenade has two personalities. At dawn it draws walkers and jogg
 
 Perhaps that view has given you a tattoo idea, or a conversation on the walk has finally brought an old one back. Save the reference before the ice cream distracts you. You can bring it to a free consultation at our White Town studio, inland from the seafront on Law De Lauriston Street.
 
-**Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town.** We have one location, inland from the beach. Bring the idea from your seafront walk to a free consultation, and use current directions from your starting point to plan the visit.
+**Spiritual Tattoo Art Studio is at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.** We have one location, inland from the beach. Bring the idea from your seafront walk to a free consultation, and use current directions from your starting point to plan the visit.
 
 ## Why beach walkers end up in our chair
 
@@ -3231,17 +3231,17 @@ If redness spreads, you develop a fever, or pain gets worse instead of better, s
 
 ## From the Promenade to our door
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
-- **From the Gandhi statue or the Old Lighthouse:** use walking directions to No. 34, Law De Lauriston Street, rather than assuming the same route from every point on the seafront.
+- **The address:** No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
+- **From the Gandhi statue or the Old Lighthouse:** use walking directions to No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001, rather than assuming the same route from every point on the seafront.
 - **From the French War Memorial or the Dupleix statue:** same idea, head inland through the grid.
 - **Check access before leaving:** seafront traffic arrangements may affect your route. Use current walking or vehicle directions to the studio address.
 - **Driving or riding:** park in one of the side streets and walk the last stretch. White Town's lanes are narrow and many are one-way.
 
-Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) while you still can.
+Phone battery at 4%? Find Central Bank of India and you're nearly there. Or [open the map](https://www.google.com/maps?q=No.%2034%2C%20Law%20De%20Lauriston%20St%2C%20near%20Central%20Bank%20of%20india%2C%20White%20Town%2C%20Puducherry%2C%20605001) while you still can.
 
 ## Make the sea plan before tattoo day
 
-Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
+Promenade Beach, Rock Beach and Beach Road are common search terms for the seafront. The studio is inland at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Use live directions from your exact point on the seafront. A phrase such as "near the Promenade" is more reliable than a fixed walking time.
 
 The hours are **10 am to 10 pm every day**. Walk-ins and appointments are both welcome. If you want a sea-related design, bring your own photograph, sketch or memory. Mukhilan can use it as the start of a custom design rather than copying a tattoo found online.
 
@@ -3272,7 +3272,7 @@ Want a look inside first? [Visit the studio page](/studio) or [meet Mukhilan](/s
 
 ### How far is the studio from Promenade Beach?
 
-nearby in White Town inland. We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. We're not on the beach itself, and this is our only studio.
+nearby in White Town inland. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. We're not on the beach itself, and this is our only studio.
 
 ### When can I go back in the sea after a tattoo?
 
@@ -3335,7 +3335,7 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
       "name": "How far is the studio from Promenade Beach?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "nearby in White Town inland. We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. We're not on the beach itself, and this is our only studio."
+        "text": "nearby in White Town inland. We're at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. We're not on the beach itself, and this is our only studio."
       }
     },
     {
@@ -3409,8 +3409,8 @@ No. Keep fresh ink covered with clothing instead. Start using sunscreen only aft
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -3513,11 +3513,11 @@ A practical page for Reddiarpalayam residents who are comparing tattoo studios a
 
 # Tattoo shop near Reddiarpalayam
 
-If you live or work in Reddiarpalayam, a tattoo appointment should feel considered rather than squeezed between obligations. Spiritual Tattoo Art Studio has one location, at No. 34 Law De Lauriston Street near Central Bank of India in White Town, Puducherry 605001. Mukhilan brings more than eight years of tattooing experience, a lifelong background in art and international experience to each custom piece. Visit for a free consultation, as a walk-in or with an appointment, and leave enough room in your day for careful decisions about the design, placement and scale.
+If you live or work in Reddiarpalayam, a tattoo appointment should feel considered rather than squeezed between obligations. Spiritual Tattoo Art Studio has one location, at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. Mukhilan brings more than eight years of tattooing experience, a lifelong background in art and international experience to each custom piece. Visit for a free consultation, as a walk-in or with an appointment, and leave enough room in your day for careful decisions about the design, placement and scale.
 
 Life around Reddiarpalayam rarely leaves a whole day empty. Work, errands and family plans often run along Villianur Main Road and the streets around it. A tattoo deserves its own space within that routine. Give yourself time to discuss the artwork, check the placement and return in clothing that will not rub the fresh tattoo.
 
-Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
+Spiritual Tattoo Art Studio is **not a branch in Reddiarpalayam**. Our only studio is at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. That is where every consultation and tattoo session takes place. Plan from your own street and use the complete address when you check the route.
 
 For working residents, the main question is often how to fit a serious creative decision around a normal week. We welcome walk-ins and appointments. We are open from **10 am to 10 pm every day**. A walk-in can work when you want to discuss an idea or when the artist has space. An appointment gives you a defined time to arrive and is the better starting point when your workday, clothing or travel needs tighter planning. Ask us about current availability because the time required depends on the actual design.
 
@@ -3600,7 +3600,7 @@ Once the tattoo has fully healed, protect it from ultraviolet light. The America
 
 ## Planning the visit from Reddiarpalayam
 
-Start with the full destination: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Reddiarpalayam covers more than one cluster of streets, so your route depends on where you begin. Current traffic, road work and your mode of travel can also change the trip. Check a live map when you leave rather than treating a fixed commute estimate as a promise.
+Start with the full destination: **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Reddiarpalayam covers more than one cluster of streets, so your route depends on where you begin. Current traffic, road work and your mode of travel can also change the trip. Check a live map when you leave rather than treating a fixed commute estimate as a promise.
 
 If you are coming directly from work, bring any reference images and exact lettering on your phone or in print. Carry a clean change of loose clothing if your workwear presses on the planned placement. Leave enough time to read the design, check spelling and discuss placement calmly. If you arrive early or late, contact the studio rather than assuming how that affects the booking.
 
@@ -3616,7 +3616,7 @@ Visit Spiritual Tattoo Art Studio at our one White Town address, walk in during 
 
 ### Is there a Spiritual Tattoo Art Studio branch in Reddiarpalayam?
 
-No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch.
+No. The studio has one location at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch.
 
 ### Can I visit after work without an appointment?
 
@@ -3664,7 +3664,7 @@ Get medical help for possible infection symptoms such as spreading redness, mark
 - Artist preparing premium tattoo equipment before an appointment in Puducherry
 - Loose sleeve rolled above a fresh upper-arm tattoo during an aftercare explanation
 - Black and grey custom tattoo drawing beside pencils and reference photographs
-- Entrance to the tattoo studio at No. 34 Law De Lauriston Street near Central Bank of India
+- Entrance to the tattoo studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001
 
 ### Suggested internal links
 
@@ -3692,7 +3692,7 @@ Get medical help for possible infection symptoms such as spreading redness, mark
       "name": "Is there a Spiritual Tattoo Art Studio branch in Reddiarpalayam?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. The studio has one location at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch."
+        "text": "No. The studio has one location at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001. This page helps Reddiarpalayam residents plan a visit to that address and does not represent a local branch."
       }
     },
     {
@@ -3790,8 +3790,8 @@ Get medical help for possible infection symptoms such as spreading redness, mark
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"
@@ -3894,7 +3894,7 @@ A scheduling page for surfers, beach visitors and nearby residents who are tempt
 
 # Tattoo shop near Serenity Beach.
 
-A Serenity Beach visit can inspire a tattoo, but fresh ink and a beach schedule do not work well together. Swim, surf and spend your time in the sun before the appointment. Then visit our only studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001 for a free consultation or booked session with Mukhilan.
+A Serenity Beach visit can inspire a tattoo, but fresh ink and a beach schedule do not work well together. Swim, surf and spend your time in the sun before the appointment. Then visit our only studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001 for a free consultation or booked session with Mukhilan.
 
 ## Put the tattoo after the beach part of your trip
 
@@ -3902,7 +3902,7 @@ Serenity Beach draws people for the coast, the surf and time outdoors. Those are
 
 The simplest plan is to finish your swimming and surfing before the tattoo appointment. Schedule the tattoo near the end of the coastal part of your stay, with enough quiet time afterward to follow the artist's instructions. If your next days still include lessons, long sessions in the water or sunbathing, keep the idea and move the tattoo date.
 
-Our studio is not on Serenity Beach. We have one location at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. You can walk in during opening hours or arrange an appointment. The consultation is free.
+Our studio is not on Serenity Beach. We have one location at **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. You can walk in during opening hours or arrange an appointment. The consultation is free.
 
 ## Why Serenity Beach visitors choose the White Town studio
 
@@ -3997,7 +3997,7 @@ Watch for worsening redness, heat, swelling, pain, discharge or fever. Seek heal
 
 ## Visiting the single White Town location
 
-Use the full address when planning the visit: **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
+Use the full address when planning the visit: **No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001**. Check a current map or transport provider on the day. Leave room for traffic and arrange the return journey too, especially if you have other bookings later that evening.
 
 The studio is open from **10 am to 10 pm every day**. Walk-ins are accepted, but an appointment gives a beach visitor a dependable place in the day. Detailed custom work may need planning before the tattoo appointment.
 
@@ -4013,7 +4013,7 @@ Walk in, message the studio, or use the [contact page](/contact) to book. You ca
 
 ### Is the tattoo studio at Serenity Beach?
 
-No. There is one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+No. There is one studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001.
 
 ### Should I get tattooed before surfing?
 
@@ -4096,7 +4096,7 @@ Every day from 10 am to 10 pm.
       "name": "Is the tattoo studio at Serenity Beach?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. There is one studio at No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001."
+        "text": "No. There is one studio at No. 34, Law De Lauriston St, near Central Bank of india, White Town, Puducherry, 605001."
       }
     },
     {
@@ -4202,8 +4202,8 @@ Every day from 10 am to 10 pm.
   },
   "address": {
     "@type": "PostalAddress",
-    "streetAddress": "No. 34, Law De Lauriston Street, Near Central Bank of India",
-    "addressLocality": "White Town, Puducherry",
+    "streetAddress": "No. 34, Law De Lauriston St, near Central Bank of india, White Town",
+    "addressLocality": "Puducherry",
     "addressRegion": "Puducherry",
     "postalCode": "605001",
     "addressCountry": "IN"

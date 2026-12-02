@@ -10,7 +10,8 @@ import { isLocale, localeMeta, localePath, pageAlternates } from "../../lib/i18n
 import { getDictionaryFor } from "../../lib/i18n/get-dictionary";
 import { format } from "../../lib/i18n/text";
 import { jsonLdScript, site, webPageJsonLd } from "../../lib/site";
-import { getServiceGroups, serviceHref } from "./_content/registry";
+import { getServiceGroups } from "./_content/registry";
+import { serviceListJsonLd } from "./_lib/service-list-json-ld";
 import VisitBlock, { whatsappLink } from "./_lib/visit-block";
 import { renderInline } from "./_lib/markdown";
 import styles from "./services.module.css";
@@ -62,19 +63,7 @@ export default async function ServicesPage({ params }: PageProps<"/[lang]/servic
         mainEntity: `${url}#service-directory`,
         crumbs: { home: d.home, trail: [[dictionary.nav.services, url]] },
       }),
-      {
-        "@type": "ItemList",
-        "@id": `${url}#service-directory`,
-        numberOfItems: services.length,
-        itemListElement: services.map((service, index) => {
-          const itemUrl = `${site.url}${localePath(lang, serviceHref(service.slug))}`;
-          return {
-            "@type": "ListItem",
-            position: index + 1,
-            item: { "@id": `${itemUrl}#webpage`, name: service.name, url: itemUrl },
-          };
-        }),
-      },
+      serviceListJsonLd(lang, services, `${url}#service-directory`),
     ],
   };
 

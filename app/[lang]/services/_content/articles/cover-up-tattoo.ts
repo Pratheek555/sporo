@@ -143,7 +143,7 @@ Cover-ups are often bigger pieces, so healing on the road needs a little more th
 
 ## Finding us
 
-The studio is at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. Plenty of our cover-up clients are locals. If you're searching for the best tattoo shop near Lawspet, Muthialpet or Reddiarpalayam, it's a short ride into the French Quarter. Visitors staying near the Promenade, in Auroville or along the ECR find us easily too.
+The studio is at {studioAddress}. Plenty of our cover-up clients are locals. If you're searching for the best tattoo shop near Lawspet, Muthialpet or Reddiarpalayam, it's a short ride into the French Quarter. Visitors staying near the Promenade, in Auroville or along the ECR find us easily too.
 
 ## Your next chapter starts with a chat
 

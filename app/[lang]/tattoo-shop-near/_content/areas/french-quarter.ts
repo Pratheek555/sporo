@@ -54,7 +54,7 @@ Ask a local for directions to the French Quarter and you might get a polite smil
 
 People come for the cafés, the cycling, the sunrise on the Promenade and the feeling of being somewhere unhurried. Quite a few of them also leave with a tattoo. A good tattoo from a trip works like a bookmark. Years later you look at it and you're back on Rue Suffren with sand in your sandals.
 
-That is where Spiritual Tattoo Art Studio fits into the visit. **Our only studio is at No. 34, Law De Lauriston Street, near Central Bank of India, inside White Town, Puducherry.** Check the full address against your guesthouse location when planning a consultation. Bring your travel dates as well as your design idea.
+That is where Spiritual Tattoo Art Studio fits into the visit. **Our only studio is at {studioAddress}.** Check the full address against your guesthouse location when planning a consultation. Bring your travel dates as well as your design idea.
 
 ## Why travellers in the French Quarter trust us with something permanent
 
@@ -146,17 +146,17 @@ If you notice spreading redness, fever, discharge or worsening pain after leavin
 
 The French Quarter is compact, and most of it is inside the White Town grid of the studio.
 
-- **The address:** No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001.
+- **The address:** {studioAddress}.
 - **From Rue Suffren, Rue Romain Rolland or Rue Dumas:** check walking directions to the Law De Lauriston Street address from your particular starting point.
 - **From the Promenade:** use live directions inland from Beach Road to the numbered studio entrance.
 - **From the Sri Aurobindo Ashram area:** an easy, mostly shaded walk south through the Quarter.
 - **On a rented bicycle or scooter:** watch for one-way lanes and park considerately; the lanes are narrow.
 
-Lost among the yellow walls? It happens to everyone. [Open the map](https://www.google.com/maps?q=34+Law+De+Lauriston+St+Near+Central+Bank+of+India+White+Town+Puducherry+605001) or call us and we'll talk you in.
+Lost among the yellow walls? It happens to everyone. [Open the map]({studioDirections}) or call us and we'll talk you in.
 
 ## Put the tattoo in the right part of your itinerary
 
-Spiritual Tattoo Art Studio is at **No. 34, Law De Lauriston Street, near Central Bank of India, White Town, Puducherry 605001**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
+Spiritual Tattoo Art Studio is at **{studioAddress}**. The French Quarter is another name used for this part of the boulevard town. Check your route from the exact hotel, guesthouse or landmark on the day, allowing for the weather and your other plans.
 
 The studio is open **10 am to 10 pm every day**. Walk-ins and appointments are welcome. If your stay is short, send references before you travel and reserve an appointment. A walk-in still works well for an initial conversation, especially when the design needs another drawing pass.
 
@@ -185,7 +185,7 @@ Curious first? [Have a look inside the studio](/studio) or [read about Mukhilan]
   faqs: [
     {
       q: "Is the studio really inside the French Quarter?",
-      a: "Yes. The French Quarter and White Town are the same neighbourhood. We're at No. 34, Law De Lauriston Street, near Central Bank of India. That's our only studio; we don't have branches anywhere else.",
+      a: "Yes. The French Quarter and White Town are the same neighbourhood. We're at {studioAddress}. That's our only studio; we don't have branches anywhere else.",
     },
     {
       q: "I'm only in Pondicherry for a weekend. Is that enough time?",

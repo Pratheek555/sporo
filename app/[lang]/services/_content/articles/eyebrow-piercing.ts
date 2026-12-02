@@ -163,7 +163,7 @@ Once fully healed, an eyebrow piercing can be styled to suit your mood: tiny bal
 
 ## Finding us
 
-We're at No. 34, Law De Lauriston Street, near Central Bank of India, in White Town. If you're staying by the sea and looking for the best piercing shop near Promenade Beach, it's a short walk through the French Quarter. We're easy to reach from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam, and from Auroville and the ECR down the coast.
+We're at {studioAddress}. If you're staying by the sea and looking for the best piercing shop near Promenade Beach, it's a short walk through the French Quarter. We're easy to reach from Mission Street, Lawspet, Muthialpet, Reddiarpalayam and Ariyankuppam, and from Auroville and the ECR down the coast.
 
 ## Ready to raise an eyebrow?
 

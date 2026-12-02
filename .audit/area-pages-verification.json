@@ -1,75 +1,75 @@
 [
   {
     "slug": "white-town",
-    "words": 2156,
+    "words": 2160,
     "titleCharacters": 74,
     "descriptionCharacters": 158,
     "faqs": 7,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "french-quarter",
-    "words": 2132,
+    "words": 2136,
     "titleCharacters": 76,
     "descriptionCharacters": 155,
     "faqs": 7,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "promenade-beach",
-    "words": 2095,
+    "words": 2106,
     "titleCharacters": 75,
     "descriptionCharacters": 135,
     "faqs": 6,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "mission-street",
-    "words": 2095,
+    "words": 2108,
     "titleCharacters": 74,
     "descriptionCharacters": 163,
     "faqs": 6,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "goubert-avenue",
-    "words": 1992,
+    "words": 2005,
     "titleCharacters": 82,
     "descriptionCharacters": 153,
     "faqs": 6,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "lawspet",
-    "words": 2091,
+    "words": 2096,
     "titleCharacters": 76,
     "descriptionCharacters": 146,
     "faqs": 6,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "muthialpet",
-    "words": 1993,
+    "words": 1999,
     "titleCharacters": 69,
     "descriptionCharacters": 153,
     "faqs": 10,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "reddiarpalayam",
-    "words": 2382,
+    "words": 2381,
     "titleCharacters": 62,
     "descriptionCharacters": 155,
     "faqs": 9,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "auroville",
-    "words": 2691,
+    "words": 2690,
     "titleCharacters": 57,
     "descriptionCharacters": 159,
     "faqs": 9,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "serenity-beach",
@@ -77,7 +77,7 @@
     "titleCharacters": 65,
     "descriptionCharacters": 154,
     "faqs": 10,
-    "httpChecked": false
+    "httpChecked": true
   },
   {
     "slug": "kottakuppam",
@@ -85,6 +85,6 @@
     "titleCharacters": 66,
     "descriptionCharacters": 150,
     "faqs": 10,
-    "httpChecked": false
+    "httpChecked": true
   }
 ]

@@ -1,3 +1,4 @@
+import { withStudioDetails } from "../studio-details";
 import type { ServiceArticle } from "../types";
 import { catalogArticles } from "../catalog-articles";
 import page0 from "./black-and-grey-tattoo.json";
@@ -26,5 +27,5 @@ import page22 from "./tattoo-studio.json";
 import page23 from "./traditional-tattoo.json";
 
 export const articlesFr: Record<string, ServiceArticle> = Object.fromEntries(
-  [page0, page1, page2, page3, page4, page5, page6, page7, page8, page9, page10, page11, page12, page13, page14, page15, page16, page17, page18, page19, page20, page21, page22, page23, ...catalogArticles("fr")].map((page) => [page.slug, page]),
+  [page0, page1, page2, page3, page4, page5, page6, page7, page8, page9, page10, page11, page12, page13, page14, page15, page16, page17, page18, page19, page20, page21, page22, page23, ...catalogArticles("fr")].map((page) => [page.slug, withStudioDetails(page)]),
 );

@@ -6,6 +6,7 @@ import { isLocale, localeMeta, locales } from "../lib/i18n/config";
 import { getDictionaryFor } from "../lib/i18n/get-dictionary";
 import { LocaleProvider } from "../lib/i18n/locale-context";
 import { jsonLdScript, site, siteJsonLd } from "../lib/site";
+import ReadingProgress from "../components/reading-progress";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -69,6 +70,7 @@ export default async function RootLayout({ children, params }: LayoutProps<"/[la
         )}
       </head>
       <body>
+        <ReadingProgress />
         <LocaleProvider lang={lang}>{children}</LocaleProvider>
         <script type="application/ld+json" dangerouslySetInnerHTML={jsonLdScript(siteJsonLd({ description: meta.description }))} />
       </body>

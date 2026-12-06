@@ -102,8 +102,7 @@
 .layout {
   display: grid;
   grid-template-columns: minmax(200px, 260px) minmax(0, 760px);
-  justify-content: space-between;
-  gap: 6vw;
+  gap: clamp(32px, 6vw, 96px);
   padding: 90px 6vw 100px;
 }
 .tocColumn { min-width: 0; }

@@ -36,6 +36,8 @@ const fr: Dictionary = {
     mobileLabel: "Navigation mobile",
     services: "Services",
     toggleServices: "Ouvrir ou fermer le menu des services",
+    toggleTattoos: "Ouvrir ou fermer le menu des tatouages",
+    togglePiercings: "Ouvrir ou fermer le menu des piercings",
     toggleCategories: "Ouvrir ou fermer les catégories de services",
     tattoos: "Tatouages",
     piercings: "Piercings",

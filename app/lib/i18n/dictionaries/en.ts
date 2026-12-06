@@ -36,6 +36,8 @@ const en = {
     mobileLabel: "Mobile navigation",
     services: "Services",
     toggleServices: "Toggle services menu",
+    toggleTattoos: "Toggle tattoos menu",
+    togglePiercings: "Toggle piercings menu",
     toggleCategories: "Toggle service categories",
     tattoos: "Tattoos",
     piercings: "Piercings",
